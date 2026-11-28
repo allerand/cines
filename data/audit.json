@@ -1912,6 +1912,12 @@
     "titulo": "Centro Cultural 25 de Mayo: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
     "efimero": false
    },
+   "categorias/ba/titulo-con-etiqueta/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (3 casos) en Cinema Club Lomas de Zamora,…",
+    "efimero": false
+   },
    "categorias/ba/titulo-gritado/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1922,6 +1928,12 @@
     "desde": "2026-11-25",
     "sev": "ERROR",
     "titulo": "Cacodelphia: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
+    "efimero": false
+   },
+   "categorias/ba/titulo-parece-ciclo/Centro Cultural 25 de Mayo": {
+    "desde": "2026-11-28",
+    "sev": "ERROR",
+    "titulo": "Centro Cultural 25 de Mayo: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
     "efimero": false
    },
    "categorias/ba/titulo-parece-ciclo/Cine Gaumont": {
@@ -1942,22 +1954,16 @@
     "titulo": "Títulos que quizás traen al director pegado (terminan en «de Nombre Apellido») (1 caso) en Cacodelphia.…",
     "efimero": false
    },
-   "categorias/madrid/director-con-numeros/-": {
-    "desde": "2026-11-27",
+   "categorias/madrid/ciclo-escrito-distinto/-": {
+    "desde": "2026-11-28",
     "sev": "AVISO",
-    "titulo": "Directores con años o duraciones adentro (1 caso) en Cine Doré. El scraper leyó la ficha entera. Por…",
+    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la…",
     "efimero": false
    },
    "categorias/madrid/director-relleno/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "Directores de relleno («Desconocido», «Varios») (2 casos) en Cineteca Madrid (2). Mejor vacío. Por…",
-    "efimero": false
-   },
-   "categorias/madrid/titulo-con-ciclo/Cines Ideal": {
-    "desde": "2026-11-25",
-    "sev": "ERROR",
-    "titulo": "Cines Ideal: el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y…",
     "efimero": false
    },
    "categorias/madrid/titulo-con-ciclo/Cineteca Madrid": {
@@ -2074,6 +2080,12 @@
     "titulo": "Biblioteca del Congreso: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
     "efimero": false
    },
+   "fichas/ba/titulo-que-son-varias-peliculas/Centro Cultural Recoleta": {
+    "desde": "2026-11-28",
+    "sev": "ERROR",
+    "titulo": "Centro Cultural Recoleta: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
+    "efimero": false
+   },
    "fichas/madrid/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2128,22 +2140,16 @@
     "titulo": "Atlas Caballito está por debajo de lo habitual: 52 funciones de 48 películas, contra ~161 de siempre.",
     "efimero": false
    },
-   "fuentes/ba/floja/Club Lucero": {
-    "desde": "2026-11-27",
+   "fuentes/ba/floja/Espacio INCAA Morón": {
+    "desde": "2026-11-28",
     "sev": "AVISO",
-    "titulo": "Club Lucero está por debajo de lo habitual: 1 función de 1 película, contra ~6 de siempre.",
+    "titulo": "Espacio INCAA Morón está por debajo de lo habitual: 1 función de 1 película, contra ~5 de siempre.",
     "efimero": false
    },
    "fuentes/ba/floja/La Tomada": {
     "desde": "2026-11-24",
     "sev": "AVISO",
     "titulo": "La Tomada está por debajo de lo habitual: 3 funciones de 3 películas, contra ~17 de siempre.",
-    "efimero": false
-   },
-   "fuentes/ba/floja/Universidad del Cine": {
-    "desde": "2026-11-26",
-    "sev": "AVISO",
-    "titulo": "Universidad del Cine está por debajo de lo habitual: 10 funciones de 10 películas, contra ~26 de siempre.",
     "efimero": false
    },
    "fuentes/ba/horizonte/-": {
@@ -2156,12 +2162,6 @@
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "Casa del Bicentenario publica 9 funciones, pero su scraper avisa: el listado no contesta (HTTP Error 403:…",
-    "efimero": false
-   },
-   "fuentes/ba/scraper-avisa/Cine Gaumont": {
-    "desde": "2026-11-25",
-    "sev": "AVISO",
-    "titulo": "Cine Gaumont publica 123 funciones, pero su scraper avisa: la API no contestó el 05/12.",
     "efimero": false
    },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
@@ -2186,6 +2186,18 @@
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Centro Cultural de la Cooperación: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Cineclub Turdera": {
+    "desde": "2026-11-28",
+    "sev": "AVISO",
+    "titulo": "Cineclub Turdera lleva 1 día sin ninguna función (traía ~1 por día); entra y sale del cero seguido, puede…",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Club Lucero": {
+    "desde": "2026-11-28",
+    "sev": "ERROR",
+    "titulo": "Club Lucero: lleva 1 día sin ninguna función (traía ~6 por día), pero la fuente publica 1 entradas por venir en la…",
     "efimero": false
    },
    "fuentes/madrid/de-cache/Cines Ideal": {
@@ -2231,26 +2243,12 @@
     "efimero": false,
     "cerrado": "2026-11-20"
    },
-   "categorias/ba/titulo-con-etiqueta/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Cine York. Limpiar en el…",
-    "efimero": false,
-    "cerrado": "2026-11-26"
-   },
    "categorias/ba/titulo-no-es-pelicula/Amorina": {
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Amorina: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por…",
     "efimero": false,
     "cerrado": "2026-11-21"
-   },
-   "categorias/ba/titulo-parece-ciclo/Centro Cultural 25 de Mayo": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "Centro Cultural 25 de Mayo: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
-    "efimero": false,
-    "cerrado": "2026-11-16"
    },
    "categorias/madrid/director-con-de/-": {
     "desde": "2026-11-16",
@@ -2259,12 +2257,26 @@
     "efimero": false,
     "cerrado": "2026-11-25"
    },
+   "categorias/madrid/director-con-numeros/-": {
+    "desde": "2026-11-27",
+    "sev": "AVISO",
+    "titulo": "Directores con años o duraciones adentro (1 caso) en Cine Doré. El scraper leyó la ficha entera. Por…",
+    "efimero": false,
+    "cerrado": "2026-11-28"
+   },
    "categorias/madrid/titulo-con-ciclo/Cine Estudio": {
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Cine Estudio: el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y…",
     "efimero": false,
     "cerrado": "2026-11-24"
+   },
+   "categorias/madrid/titulo-con-ciclo/Cines Ideal": {
+    "desde": "2026-11-25",
+    "sev": "ERROR",
+    "titulo": "Cines Ideal: el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y…",
+    "efimero": false,
+    "cerrado": "2026-11-28"
    },
    "categorias/madrid/titulo-con-ciclo/Embajadores Ercilla": {
     "desde": "2026-11-16",
@@ -2476,6 +2488,20 @@
     "efimero": false,
     "cerrado": "2026-11-21"
    },
+   "fuentes/ba/floja/Club Lucero": {
+    "desde": "2026-11-27",
+    "sev": "AVISO",
+    "titulo": "Club Lucero está por debajo de lo habitual: 1 función de 1 película, contra ~6 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-11-28"
+   },
+   "fuentes/ba/floja/Universidad del Cine": {
+    "desde": "2026-11-26",
+    "sev": "AVISO",
+    "titulo": "Universidad del Cine está por debajo de lo habitual: 10 funciones de 10 películas, contra ~26 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-11-28"
+   },
    "fuentes/ba/fuente-inestable/Casa del Bicentenario": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2489,6 +2515,13 @@
     "titulo": "Cine Cosmos publica 24 funciones, pero su scraper avisa: cosmos.uba.ar no contesta (HTTP Error 503:…",
     "efimero": false,
     "cerrado": "2026-11-19"
+   },
+   "fuentes/ba/scraper-avisa/Cine Gaumont": {
+    "desde": "2026-11-25",
+    "sev": "AVISO",
+    "titulo": "Cine Gaumont publica 123 funciones, pero su scraper avisa: la API no contestó el 05/12.",
+    "efimero": false,
+    "cerrado": "2026-11-28"
    },
    "fuentes/ba/sin-funciones/Biblioteca Nacional": {
     "desde": "2026-11-20",
