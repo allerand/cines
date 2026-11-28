@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T05:06:18",
+  "updated": "2026-11-28T12:45:36",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 16,
@@ -27,7 +27,8 @@
     },
     "CCK": {
       "scrapeadas": 0,
-      "publicadas": 5
+      "publicadas": 5,
+      "fuente_caida": "no se pudo leer palaciolibertad.gob.ar/cine/"
     },
     "CEA": {
       "scrapeadas": 2,
@@ -52,7 +53,8 @@
     },
     "Centro Cultural Borges": {
       "scrapeadas": 0,
-      "publicadas": 4
+      "publicadas": 4,
+      "fuente_caida": "la API no contesta; se publica el caché de la última corrida buena"
     },
     "Centro Cultural Munro": {
       "scrapeadas": 11,
@@ -158,8 +160,8 @@
       "publicadas": 311
     },
     "Multiplex Lavalle": {
-      "scrapeadas": 309,
-      "publicadas": 309
+      "scrapeadas": 321,
+      "publicadas": 321
     },
     "Multiplex Pilar": {
       "scrapeadas": 422,
@@ -34457,6 +34459,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
+    },
+    {
       "cine": "Centro Cultural 25 de Mayo",
       "fecha": "2026-12-03",
       "hora": "19:00",
@@ -34598,6 +34616,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-03",
+      "hora": "20:00",
+      "title_es": "One Piece: Doble Aventura",
+      "title_en": "One Piece: Doble Aventura",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://multiplex.com.ar/peliculas/one-piece-doble-aventura/",
       "ciclo": ""
     },
     {
@@ -34793,6 +34827,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-03",
+      "hora": "22:10",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinema Club Lomas de Zamora",
       "fecha": "2026-12-03",
       "hora": "22:15",
@@ -34903,6 +34953,22 @@
       "letterboxd": "https://letterboxd.com/film/the-treasure-of-the-sierra-madre/",
       "ticket_url": "https://entradasba.buenosaires.gob.ar/evento/b1a10d07-57fd-443d-9aca-f72a5cae2c2b",
       "ciclo": "Homenaje a John Huston"
+    },
+    {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-04",
+      "hora": "19:00",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
     },
     {
       "cine": "Multiplex Belgrano",
@@ -35033,6 +35099,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-04",
+      "hora": "20:00",
+      "title_es": "One Piece: Doble Aventura",
+      "title_en": "One Piece: Doble Aventura",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://multiplex.com.ar/peliculas/one-piece-doble-aventura/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine York",
       "fecha": "2026-12-04",
       "hora": "20:30",
@@ -35119,12 +35201,12 @@
       "title_es": "Perfume",
       "title_en": "Perfume",
       "original_title": "",
-      "director": "",
-      "country": "",
-      "year": null,
-      "duration": null,
-      "genre": "",
-      "letterboxd": "",
+      "director": "Philipp Kadelbach",
+      "country": "Alemania",
+      "year": 2018,
+      "duration": 95,
+      "genre": "Crimen",
+      "letterboxd": "https://letterboxd.com/film/perfume-2018/",
       "ticket_url": "https://malba.org.ar/evento/perfume/",
       "ciclo": "Estreno"
     },
@@ -35226,6 +35308,22 @@
     },
     {
       "cine": "Multiplex Belgrano",
+      "fecha": "2026-12-04",
+      "hora": "22:10",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Multiplex Lavalle",
       "fecha": "2026-12-04",
       "hora": "22:10",
       "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
@@ -35369,6 +35467,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Belgrano",
       "fecha": "2026-12-05",
       "hora": "19:10",
@@ -35494,6 +35608,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-05",
+      "hora": "20:00",
+      "title_es": "One Piece: Doble Aventura",
+      "title_en": "One Piece: Doble Aventura",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://multiplex.com.ar/peliculas/one-piece-doble-aventura/",
       "ciclo": ""
     },
     {
@@ -35658,6 +35788,22 @@
     },
     {
       "cine": "Multiplex Belgrano",
+      "fecha": "2026-12-05",
+      "hora": "22:10",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Multiplex Lavalle",
       "fecha": "2026-12-05",
       "hora": "22:10",
       "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
@@ -35865,6 +36011,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-06",
+      "hora": "19:00",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Belgrano",
       "fecha": "2026-12-06",
       "hora": "19:10",
@@ -35990,6 +36152,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Multiplex Lavalle",
+      "fecha": "2026-12-06",
+      "hora": "20:00",
+      "title_es": "One Piece: Doble Aventura",
+      "title_en": "One Piece: Doble Aventura",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://multiplex.com.ar/peliculas/one-piece-doble-aventura/",
       "ciclo": ""
     },
     {
@@ -36186,6 +36364,22 @@
     },
     {
       "cine": "Multiplex Belgrano",
+      "fecha": "2026-12-06",
+      "hora": "22:10",
+      "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
+      "title_en": "Spider-Man: Brand New Day",
+      "original_title": "Spider-Man: Brand New Day",
+      "director": "Destin Daniel Cretton",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Acción",
+      "letterboxd": "https://letterboxd.com/film/spider-man-brand-new-day/",
+      "ticket_url": "https://multiplex.com.ar/peliculas/spiderman-un-nuevo-nuevo-dia/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Multiplex Lavalle",
       "fecha": "2026-12-06",
       "hora": "22:10",
       "title_es": "Spiderman: Un (nuevo) Nuevo Dia",
