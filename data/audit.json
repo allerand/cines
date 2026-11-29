@@ -1888,12 +1888,6 @@
     "titulo": "Biblioteca del Congreso: la columna Ciclo trae el tipo de actividad («Cine») (1 caso). No es un ciclo: va vacío. Por ejemplo:…",
     "efimero": false
    },
-   "categorias/ba/ciclo-mal-escrito/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Ciclos con la puntuación rota (2 casos, 4 funciones) en CCK, Sala Lúcida. Arreglar la escritura en el…",
-    "efimero": false
-   },
    "categorias/ba/director-con-numeros/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1996,12 +1990,6 @@
     "titulo": "Títulos con un tramo en mayúsculas (3 casos, 6 funciones) en Artistic Metropol (3). Pasarlos por…",
     "efimero": false
    },
-   "festivales/-/sin-lista/Buenos Aires Rojo Sangre": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Buenos Aires Rojo Sangre: 7 programas sin lista de películas («Fin de semana sangriento: bloque 1», «Fin…",
-    "efimero": false
-   },
    "festivales/-/sin-lista/Infinito Super 8": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2019,12 +2007,6 @@
     "sev": "AVISO",
     "titulo": "Semana del Festival de Biarritz en Buenos Aires (6 funciones en Sala Lugones) aparece en la pestaña…",
     "efimero": false
-   },
-   "festivales/-/web-cambio/MASS": {
-    "desde": "2026-11-17",
-    "sev": "ERROR",
-    "titulo": "MASS: su web cambió desde el 24/11: 7 líneas nuevas y 8 que ya no están. Lo nuevo: «04/12/2026». Revisar la…",
-    "efimero": true
    },
    "festivales/-/web-no-abre/Festival de Cine Indígena BAIn": {
     "desde": "2026-11-18",
@@ -2128,10 +2110,10 @@
     "titulo": "Espacio INCAA Morón: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
     "efimero": false
    },
-   "fuentes/ba/floja/Arthaus": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "Arthaus está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
+   "fuentes/ba/faltantes/MALBA": {
+    "desde": "2026-11-29",
+    "sev": "ERROR",
+    "titulo": "MALBA: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
     "efimero": false
    },
    "fuentes/ba/floja/Atlas Caballito": {
@@ -2140,16 +2122,22 @@
     "titulo": "Atlas Caballito está por debajo de lo habitual: 52 funciones de 48 películas, contra ~161 de siempre.",
     "efimero": false
    },
+   "fuentes/ba/floja/Centro Cultural 25 de Mayo": {
+    "desde": "2026-11-29",
+    "sev": "AVISO",
+    "titulo": "Centro Cultural 25 de Mayo está por debajo de lo habitual: 3 funciones de 3 películas, contra ~8 de siempre.",
+    "efimero": false
+   },
    "fuentes/ba/floja/Espacio INCAA Morón": {
     "desde": "2026-11-28",
     "sev": "AVISO",
     "titulo": "Espacio INCAA Morón está por debajo de lo habitual: 1 función de 1 película, contra ~5 de siempre.",
     "efimero": false
    },
-   "fuentes/ba/floja/La Tomada": {
-    "desde": "2026-11-24",
+   "fuentes/ba/floja/MALBA": {
+    "desde": "2026-11-29",
     "sev": "AVISO",
-    "titulo": "La Tomada está por debajo de lo habitual: 3 funciones de 3 películas, contra ~17 de siempre.",
+    "titulo": "MALBA está por debajo de lo habitual: 5 funciones de 5 películas, contra ~16 de siempre.",
     "efimero": false
    },
    "fuentes/ba/horizonte/-": {
@@ -2180,6 +2168,18 @@
     "desde": "2026-11-26",
     "sev": "AVISO",
     "titulo": "Cinema Club Recoleta publica 4 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper…",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Bellas Artes": {
+    "desde": "2026-11-29",
+    "sev": "AVISO",
+    "titulo": "Bellas Artes lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que…",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Biblioteca Nacional": {
+    "desde": "2026-11-29",
+    "sev": "AVISO",
+    "titulo": "Biblioteca Nacional lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido,…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
@@ -2228,6 +2228,13 @@
     "titulo": "Funciones cuyo ciclo es el mismo título (1 caso) en Amorina. El ciclo va vacío. Por ejemplo: 20/11 20:00:…",
     "efimero": false,
     "cerrado": "2026-11-21"
+   },
+   "categorias/ba/ciclo-mal-escrito/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Ciclos con la puntuación rota (2 casos, 4 funciones) en CCK, Sala Lúcida. Arreglar la escritura en el…",
+    "efimero": false,
+    "cerrado": "2026-11-29"
    },
    "categorias/ba/titulo-con-ciclo/Centro Cultural Borges": {
     "desde": "2026-11-16",
@@ -2369,6 +2376,13 @@
     "efimero": false,
     "cerrado": "2026-11-18"
    },
+   "festivales/-/sin-lista/Buenos Aires Rojo Sangre": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Buenos Aires Rojo Sangre: 7 programas sin lista de películas («Fin de semana sangriento: bloque 1», «Fin…",
+    "efimero": false,
+    "cerrado": "2026-11-29"
+   },
    "festivales/-/suelto/Semana del 41° Festival Internacional MDQ en Gaumont": {
     "desde": "2026-11-19",
     "sev": "AVISO",
@@ -2396,6 +2410,13 @@
     "titulo": "Infinito Super 8: su web cambió desde el 17/11: 1 línea nueva. Lo nuevo: «DEL MÁS ALLÁ». Revisar la grilla…",
     "efimero": true,
     "cerrado": "2026-11-24"
+   },
+   "festivales/-/web-cambio/MASS": {
+    "desde": "2026-11-17",
+    "sev": "ERROR",
+    "titulo": "MASS: su web cambió desde el 24/11: 7 líneas nuevas y 8 que ya no están. Lo nuevo: «04/12/2026». Revisar la…",
+    "efimero": true,
+    "cerrado": "2026-11-29"
    },
    "fichas/ba/titulo-que-son-varias-peliculas/Filo Cine": {
     "desde": "2026-11-16",
@@ -2460,6 +2481,13 @@
     "efimero": false,
     "cerrado": "2026-11-24"
    },
+   "fuentes/ba/floja/Arthaus": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "Arthaus está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-11-29"
+   },
    "fuentes/ba/floja/Centro Cultural Borges": {
     "desde": "2026-11-24",
     "sev": "AVISO",
@@ -2495,6 +2523,13 @@
     "efimero": false,
     "cerrado": "2026-11-28"
    },
+   "fuentes/ba/floja/La Tomada": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "La Tomada está por debajo de lo habitual: 3 funciones de 3 películas, contra ~17 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-11-29"
+   },
    "fuentes/ba/floja/Universidad del Cine": {
     "desde": "2026-11-26",
     "sev": "AVISO",
@@ -2522,13 +2557,6 @@
     "titulo": "Cine Gaumont publica 123 funciones, pero su scraper avisa: la API no contestó el 05/12.",
     "efimero": false,
     "cerrado": "2026-11-28"
-   },
-   "fuentes/ba/sin-funciones/Biblioteca Nacional": {
-    "desde": "2026-11-20",
-    "sev": "ERROR",
-    "titulo": "Biblioteca Nacional: lleva 1 día sin ninguna función (traía ~1 por día), pero la fuente publica 2 ítems en la listing. El…",
-    "efimero": false,
-    "cerrado": "2026-11-21"
    },
    "fuentes/ba/sin-funciones/CEA": {
     "desde": "2026-11-16",
