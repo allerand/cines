@@ -37687,7 +37687,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-11-26",
+    "fecha": "2026-11-30",
     "con_duracion": true,
     "desempate": ""
   },
@@ -39537,7 +39537,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna se llama así y lo que aparece no es estreno: One Piece: Clockwork Island Adventure (2001), One Piece: Dead End Adventure (2003), One Piece: Adventure of Nebulandia (2015), One Piece: Episode of Luffy - Hand Island Adventure (2012)",
-    "fecha": "2026-11-29",
+    "fecha": "2026-11-30",
     "con_duracion": false,
     "desempate": ""
   },
@@ -39549,7 +39549,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 163 min: Spider-Man: Brand New Day (2026, 145 min)",
-    "fecha": "2026-11-26",
+    "fecha": "2026-11-30",
     "con_duracion": true,
     "desempate": ""
   },
@@ -41086,5 +41086,35 @@
     "country": "",
     "year": null,
     "duration": null
+  },
+  "phantom thread|2017": {
+    "url": "https://letterboxd.com/film/phantom-thread/",
+    "title_en": "Phantom Thread",
+    "director": "Paul Thomas Anderson",
+    "country": "USA",
+    "year": 2017,
+    "duration": 130,
+    "genre": "Drama, Romance",
+    "title_es": "El hilo invisible",
+    "original_title": "Phantom Thread"
+  },
+  "41° festival internacional mdq en gaumont - el pez que fuma": {
+    "url": "",
+    "title_en": "41° Festival Internacional MDQ en Gaumont - EL PEZ QUE FUMA",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "nmixx 1st world tour〈episode 1: zero frontier〉finale in incheon live viewing": {
+    "url": "",
+    "title_en": "Nmixx 1st world tour〈episode 1: zero frontier〉finale in incheon live viewing",
+    "director": "Yoon Dong Oh",
+    "country": "South Korea",
+    "year": 2026,
+    "duration": 180,
+    "genre": "Música",
+    "original_title": "NMIXX 1ST WORLD TOUR 〈EPISODE 1: ZERO FRONTIER〉 FINALE IN INCHEON LIVE VIEWING",
+    "sin_hints": "título"
   }
 }
