@@ -2074,12 +2074,20 @@ function mostrarTabla(desdeHash) {
 let seccion = 'cartelera';   // 'cartelera' | 'festivales'
 let festivalActivo = null;   // el festival de afuera abierto; null si no hay
 let registroFestivales = [];
+// Ciclos que dicen "Festival" pero no van a la pestaña (data/festivales.json,
+// `no_son_festivales`): la muestra del Mar del Plata en el Gaumont, por
+// ejemplo. Siguen en la cartelera con su ciclo, sin link a un festival.
+let noSonFestivales = [];
 let listo = false;           // ya se mostró algo: de acá en adelante manda el hash
 
 function cargarRegistroFestivales() {
   return fetch('data/festivales.json?t=' + Date.now())
     .then(r => (r.ok ? r.json() : {}))
-    .then(d => { registroFestivales = (d.festivales || []).filter(f => f.slug && f.nombre); })
+    .then(d => {
+      registroFestivales = (d.festivales || []).filter(f => f.slug && f.nombre);
+      noSonFestivales = (d.no_son_festivales || [])
+        .map(x => String((x && x.ciclo) || '').trim().toLowerCase()).filter(Boolean);
+    })
     .catch(() => {});
 }
 
@@ -2115,6 +2123,7 @@ function festivalSuelto(ciclo) {
 function festivalDeFuncion(s) {
   if (!s.ciclo) return null;
   const ciclo = s.ciclo.toLowerCase();
+  if (noSonFestivales.some(x => ciclo.includes(x))) return null;
   return registroFestivales.find(f => !f.archivo && busquedaDe(f) && ciclo.includes(busquedaDe(f)))
     || (/\bfestival\b/i.test(s.ciclo) ? festivalSuelto(s.ciclo) : null);
 }

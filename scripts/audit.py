@@ -1590,7 +1590,13 @@ def check_festivales(rep: Report, screenings: list[dict], today: date, registro:
             rep.cronicar(f"**{n.nombre}**: {n.msg}", cine=n.nombre, regla=n.regla,
                          efimero=n.efimera, ciudad="")
 
-    for ciclo, n, salas in monitor.sueltos(registro, fut):
+    try:
+        excluidos = [x.get("ciclo", "") for x in json.loads(
+            (ROOT / "data" / "festivales.json").read_text(encoding="utf-8")
+        ).get("no_son_festivales", []) if isinstance(x, dict)]
+    except Exception:
+        excluidos = []
+    for ciclo, n, salas in monitor.sueltos(registro, fut, excluidos):
         rep.cronicar(f"**{ciclo}** ({n} funciones en {', '.join(salas)}) aparece en la "
                      f"pestaña Festivales con el nombre del ciclo, porque dice «festival» y "
                      f"no está en data/festivales.json. Si es un festival, registrarlo con "

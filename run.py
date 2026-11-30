@@ -655,6 +655,7 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
         "belgium": "Bélgica", "belgica": "Bélgica",
         "netherlands": "Países Bajos", "holland": "Países Bajos",
         "paisesbajos": "Países Bajos",
+        "holandapaisesbajos": "Países Bajos",
         "portugal": "Portugal",
         "switzerland": "Suiza", "suiza": "Suiza",
         "sweden": "Suecia", "suecia": "Suecia",

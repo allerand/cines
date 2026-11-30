@@ -270,15 +270,19 @@ def revisar_registro(registro: list, filas: list, hoy: date, manual: Optional[di
     return fichas, notas
 
 
-def sueltos(registro: list, filas: list) -> list:
+def sueltos(registro: list, filas: list, excluidos: Optional[list] = None) -> list:
     """Ciclos que dicen "festival" y no son de ninguno del registro. La web
     los lista igual en la pestaña Festivales, con el nombre del ciclo tal cual
-    lo escribe la sala: [(ciclo, funciones, salas)]."""
+    lo escribe la sala: [(ciclo, funciones, salas)]. `excluidos` son los
+    `no_son_festivales` de data/festivales.json, que la web tampoco lista."""
     conocidos = [k for f in registro if not f.get("archivo") for k in _claves(f)]
+    fuera = [str(x).strip().lower() for x in (excluidos or []) if str(x).strip()]
     vistos: dict = {}
     for s in filas:
         ciclo = s.get("ciclo") or ""
         if not re.search(r"\bfestival\b", ciclo, re.IGNORECASE) or _nombra(ciclo, conocidos):
+            continue
+        if any(x in ciclo.lower() for x in fuera):
             continue
         base = ciclo_base(ciclo)
         n, salas = vistos.get(base, (0, set()))

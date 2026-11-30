@@ -50,7 +50,7 @@
     },
     "Cine Gaumont": {
       "scrapeadas": 39,
-      "publicadas": 40
+      "publicadas": 39
     },
     "Cine Lorca": {
       "scrapeadas": 30,
@@ -4619,22 +4619,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cine Gaumont",
-      "fecha": "2026-11-30",
-      "hora": "19:00",
-      "title_es": "41° Festival Internacional MDQ en Gaumont - EL PEZ QUE FUMA",
-      "title_en": "41° Festival Internacional MDQ en Gaumont - EL PEZ QUE FUMA",
-      "original_title": "",
-      "director": "",
-      "country": "Argentina",
-      "year": null,
-      "duration": 120,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6426",
-      "ciclo": ""
-    },
-    {
       "cine": "Cinépolis Houssay",
       "fecha": "2026-11-30",
       "hora": "19:00",
@@ -4702,17 +4686,17 @@
       "cine": "Cine Gaumont",
       "fecha": "2026-11-30",
       "hora": "19:00",
-      "title_es": "41° Festival Internacional MDQ en Gaumont - CEBAR, FRENAR, LLORAR",
-      "title_en": "41° Festival Internacional MDQ en Gaumont - CEBAR, FRENAR, LLORAR",
-      "original_title": "",
-      "director": "",
-      "country": "Argentina",
-      "year": null,
-      "duration": 120,
+      "title_es": "El pez que fuma",
+      "title_en": "The Smoking Fish",
+      "original_title": "El pez que fuma",
+      "director": "Luis Fernández",
+      "country": "España, Venezuela",
+      "year": 2026,
+      "duration": 108,
       "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6426",
-      "ciclo": ""
+      "letterboxd": "https://letterboxd.com/film/el-pez-que-fuma/",
+      "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6431",
+      "ciclo": "41° Festival Internacional MDQ en Gaumont"
     },
     {
       "cine": "Showcase Belgrano",
@@ -11579,22 +11563,6 @@
       "ciclo": "Peña sin cadenas"
     },
     {
-      "cine": "Cine Gaumont",
-      "fecha": "2026-12-01",
-      "hora": "19:00",
-      "title_es": "41° Festival Internacional MDQ en Gaumont - EL PEZ QUE FUMA",
-      "title_en": "41° Festival Internacional MDQ en Gaumont - EL PEZ QUE FUMA",
-      "original_title": "",
-      "director": "",
-      "country": "Argentina",
-      "year": null,
-      "duration": 120,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6426",
-      "ciclo": ""
-    },
-    {
       "cine": "Cacodelphia",
       "fecha": "2026-12-01",
       "hora": "19:00",
@@ -11609,6 +11577,22 @@
       "letterboxd": "https://letterboxd.com/film/pray-for-me-pope-francis-story/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/d6ba37fe2594b1cacb40d84113f4e478",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2026-12-01",
+      "hora": "19:00",
+      "title_es": "Truly Naked",
+      "title_en": "Truly Naked",
+      "original_title": "Truly Naked",
+      "director": "Muriel d’Ansembourg",
+      "country": "Bélgica, Francia, Países Bajos",
+      "year": 2026,
+      "duration": 102,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/truly-naked/",
+      "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6432",
+      "ciclo": "41° Festival Internacional MDQ en Gaumont"
     },
     {
       "cine": "Hoyts Abasto",
@@ -17838,17 +17822,17 @@
       "cine": "Cine Gaumont",
       "fecha": "2026-12-02",
       "hora": "19:00",
-      "title_es": "41° Festival Internacional MDQ en Gaumont - EL PEZ QUE FUMA",
-      "title_en": "41° Festival Internacional MDQ en Gaumont - EL PEZ QUE FUMA",
-      "original_title": "",
-      "director": "",
-      "country": "Argentina",
-      "year": null,
-      "duration": 120,
+      "title_es": "Borges and Me",
+      "title_en": "Borges and Me",
+      "original_title": "Borges and Me",
+      "director": "Marc Turtletaub",
+      "country": "Bélgica, Estados Unidos, Países Bajos, Reino Unido",
+      "year": 2026,
+      "duration": 109,
       "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6426",
-      "ciclo": ""
+      "letterboxd": "https://letterboxd.com/film/borges-and-me/",
+      "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6433",
+      "ciclo": "41° Festival Internacional MDQ en Gaumont"
     },
     {
       "cine": "Hoyts Abasto",

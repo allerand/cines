@@ -3370,8 +3370,11 @@ def _gaumont_paises(texto: str) -> str:
 # BRUXELLES": el Gaumont carga las películas de un ciclo con el ciclo adelante
 # (a veces lo llama festival) y el mes atrás. Así salía todo como título, sin
 # ciclo y sin ficha: "Ciclo Caligari Noviembre 2026 - la Conversacion" el 11/11.
+# A veces con la edición adelante: "41° Festival Internacional MDQ en Gaumont -
+# BORGES AND ME" (noviembre de 2026) no entraba y salía entero como título.
 _GAUMONT_CICLO_RE = re.compile(
-    r"^((?:ciclo|festival|muestra|semana|retrospectiva|foco)\b[^-–—]{2,60}?)\s+[-–—]\s+(\S.*)$",
+    r"^((?:\d{1,3}\s*[°ºª.]{0,2}\s*)?(?:ciclo|festival|muestra|semana|retrospectiva|foco)\b"
+    r"[^-–—]{2,60}?)\s+[-–—]\s+(\S.*)$",
     re.IGNORECASE)
 _GAUMONT_MES_RE = re.compile(
     r"\s+(?:de\s+)?(?:enero|febrero|marzo|abril|mayo|junio|julio|agosto|sep?tiembre|octubre|"
@@ -3408,10 +3411,69 @@ def _gaumont_json(url: str, intentos: int = 3) -> Optional[dict]:
     return None
 
 
+def _gaumont_ficha(html: str) -> dict:
+    """País, director y duración de la página de una película, del JSON que
+    Next.js mete en el HTML (con las comillas escapadas). El relleno ("XX" en el
+    elenco, campos vacíos) no cuenta."""
+    i = html.find('\\"film\\":{')
+    trozo = html[i:i + 3000] if i >= 0 else html
+    out = {}
+    for campo in ("paisOrigen", "director", "duracion"):
+        m = re.search(rf'\\"{campo}\\":\\"([^"\\]*)\\"', trozo)
+        if m and re.search(r"[A-Za-zÀ-ÿ0-9]", m.group(1)) and m.group(1).strip().upper() != "XX":
+            out[campo] = m.group(1).strip()
+    return out
+
+
+MDQ_PATH = Path(__file__).parent / "data" / "festival-mar-del-plata.json"
+
+
+def _gaumont_ficha_mdq(titulo: str, director: str, pais: str = "") -> Optional[dict]:
+    """La ficha oficial del Festival de Mar del Plata de una película que el
+    Gaumont da en su muestra del festival. El Gaumont escribe mal los nombres
+    ("MARC TURTLEAUB", "LUIS FERNADEZ", "MURIEL DANSEMBOURG"), deja afuera
+    codirectores y repite la duración del paquete; la web del festival, que ya
+    está bajada en el repo, los trae bien. Tiene que coincidir el apellido del
+    director y, si el festival tiene más de una película suya, también el
+    título; con una sola, el país de la ficha del Gaumont. El apellido solo no
+    alcanza: con la tolerancia a errores de tipeo, "Chantal Akerman" daba
+    British Pool, de Gidi Herman."""
+    if not director:
+        return None
+    try:
+        filas = json.loads(MDQ_PATH.read_text(encoding="utf-8")).get("screenings") or []
+    except Exception:
+        return None
+    from letterboxd import _ascii, _name_overlap
+    def norm(t: str) -> str:
+        return re.sub(r"[^a-z0-9]+", " ", _ascii(t or "")).strip()
+    pelis: dict[str, dict] = {}
+    for r in filas:
+        if r.get("director") and _name_overlap(director, r["director"]):
+            pelis.setdefault(norm(r.get("original_title") or r.get("title_es")), r)
+    t = norm(titulo)
+    if len(pelis) == 1:
+        r = next(iter(pelis.values()))
+        if t in {norm(r.get(k, "")) for k in ("title_es", "title_en", "original_title")}:
+            return r
+        p = norm(pais)
+        return r if p and p in norm(r.get("country", "")) else None
+    for r in pelis.values():
+        if t in {norm(r.get(k, "")) for k in ("title_es", "title_en", "original_title")}:
+            return r
+    return None
+
+
 def scrape_gaumont(semanas: int = 2) -> list[Screening]:
     today = date.today()
-    pelis: dict[str, dict] = {}
-    funciones: list[tuple[str, str, str]] = []   # (codPelicula, fecha ISO, hora)
+    # Un festival puede ser UNA película de la API (codPelicula) con una
+    # película por función (id_sub_pelicula): las siete del 41° Mar del Plata en
+    # el Gaumont comparten el 6426. Con la clave sólo por codPelicula, las siete
+    # funciones salían con el nombre de la primera ("BORGES AND ME", del 2/12).
+    pelis: dict[tuple[str, str], dict] = {}
+    por_cod: dict[str, dict] = {}
+    subs: dict[str, set] = {}
+    funciones: list[tuple[str, str, str, str]] = []   # (codPelicula, sub, fecha ISO, hora)
     vacios = 0
     for k in range(semanas * 7):
         d = today + timedelta(days=k)
@@ -3425,51 +3487,83 @@ def scrape_gaumont(semanas: int = 2) -> list[Screening]:
         if not isinstance(cuerpo, dict):
             cuerpo = {}
         for p in cuerpo.get("datos") or []:
-            pelis.setdefault(str(p.get("peliculas_codigo")), p)
+            cod, sub = str(p.get("peliculas_codigo")), str(p.get("id_sub_pelicula") or "")
+            pelis.setdefault((cod, sub), p)
+            por_cod.setdefault(cod, p)
+            if sub:
+                subs.setdefault(cod, set()).add(sub)
         del_dia = cuerpo.get("funciones") or []
         for f in del_dia:
             m = re.match(r"(\d{1,2}):(\d{2})", f.get("hora") or "")
             if m:
-                funciones.append((str(f.get("codPelicula")), d.isoformat(),
-                                  f"{int(m.group(1)):02d}:{m.group(2)}"))
+                funciones.append((str(f.get("codPelicula")), str(f.get("id_sub_pelicula") or ""),
+                                  d.isoformat(), f"{int(m.group(1)):02d}:{m.group(2)}"))
         # Pasada la semana publicada, la API contesta vacío: con dos días
         # seguidos sin funciones ya no hay más.
         vacios = 0 if del_dia else vacios + 1
         if vacios >= 2:
             break
 
-    paises: dict[str, str] = {}
-    for cod in {c for c, _, _ in funciones}:
+    # Cada función con su película y la página de donde sale su ficha. Un
+    # paquete de varias películas (o uno sin director, como el MDQ el último
+    # día, cuando queda una sola) se lee de la página de cada sub, que es la
+    # que enlaza la portada. El Ciclo Caligari también trae un sub (6408/6407)
+    # pero es una sola película, y ahí la ficha buena es la del cod: la del sub
+    # dice ESTADOS UNIDOS y 120 minutos, contra los 202 de Jeanne Dielman.
+    armadas = []
+    for cod, sub, fecha, hora in funciones:
+        p = pelis.get((cod, sub)) or por_cod.get(cod)
+        if not p:
+            continue
+        paquete = bool(sub) and (len(subs.get(cod, ())) > 1
+                                 or not (p.get("director") or "").strip())
+        armadas.append((p, sub if paquete else cod, paquete, fecha, hora))
+
+    fichas: dict[str, dict] = {}
+    for pagina in {a[1] for a in armadas}:
         try:
             html = urllib.request.urlopen(urllib.request.Request(
-                f"{GAUMONT_WEB}/programacion/{cod}", headers={"User-Agent": UA}), timeout=20
+                f"{GAUMONT_WEB}/programacion/{pagina}", headers={"User-Agent": UA}), timeout=20
             ).read().decode("utf-8", "replace")
-            m = re.search(r'\\"paisOrigen\\":\\"([^"\\]*)\\"', html)
-            if m:
-                paises[cod] = _gaumont_paises(m.group(1))
+            fichas[pagina] = _gaumont_ficha(html)
         except Exception:
             pass
 
     result: list[Screening] = []
-    for cod, fecha, hora in funciones:
-        p = pelis.get(cod)
-        if not p:
-            continue
+    for p, pagina, paquete, fecha, hora in armadas:
         titulo, ciclo = _gaumont_titulo_y_ciclo(p.get("peliculas_nombre") or "")
         if not titulo:
             continue
+        ficha = fichas.get(pagina, {})
         dur = str(p.get("peliculas_duracion") or "").strip()
-        result.append(Screening(
+        director = (p.get("director") or "").strip()
+        if paquete:
+            # Cada película del paquete hereda la duración del paquete (120) y
+            # casi ninguna la corrige: sólo vale si su ficha dice otra. Con 120
+            # de más, el enrichment rechaza la ficha buena por duración.
+            propia = ficha.get("duracion", "")
+            dur = propia if propia.isdigit() and propia != dur else ""
+            director = director or ficha.get("director", "")
+        sc = Screening(
             cine="Cine Gaumont",
             title=titulo,
             fecha=fecha,
             hora=hora,
-            ticket_url=f"{GAUMONT_WEB}/programacion/{cod}",
-            director=re.sub(r"\s+", " ", (p.get("director") or "")).strip(),
-            country=paises.get(cod, ""),
+            ticket_url=f"{GAUMONT_WEB}/programacion/{pagina}",
+            director=re.sub(r"\s+", " ", director).strip(),
+            country=_gaumont_paises(ficha.get("paisOrigen", "")),
             duration=int(dur) if dur.isdigit() and int(dur) > 0 else None,
             ciclo=ciclo,
-        ))
+        )
+        if paquete and re.search(r"\bmdq\b|mar del plata", ciclo, re.IGNORECASE):
+            mdq = _gaumont_ficha_mdq(titulo, sc.director, ficha.get("paisOrigen", ""))
+            if mdq:
+                sc.director = mdq["director"]
+                sc.country = mdq.get("country") or sc.country
+                sc.year = mdq.get("year") or sc.year
+                sc.duration = mdq.get("duration") or sc.duration
+                sc.original_title = mdq.get("original_title") or ""
+        result.append(sc)
     return result
 
 
@@ -5568,6 +5662,31 @@ def _lucida_peliculas(desc, titulos_evento: list[str]) -> list[dict]:
             pais = fm.group("pais").strip()
             anio_ficha = int(fm.group("anio"))
             dur_ficha = int(fm.group("dur")) if fm.group("dur") else None
+        else:
+            # Las fichas del festival de arquitectura (FICAD, noviembre de 2026)
+            # van con guiones: "Dir: Teresa Eça y Pedro Gorski - Brasil - 82 min
+            # - 2026". Sin esto todo eso quedaba de director.
+            partes = [x.strip(" .,;:") for x in re.split(r"\s+[-–—]\s+", m.group(1).strip())]
+            if len(partes) >= 3:
+                resto = {"pais": None, "anio": None, "dur": None}
+                for x in partes[1:]:
+                    if re.fullmatch(r"(?:19|20)\d{2}", x) and not resto["anio"]:
+                        resto["anio"] = int(x)
+                    elif re.fullmatch(r"(\d{1,3})\s*(?:min|')\.?", x, re.IGNORECASE) and not resto["dur"]:
+                        resto["dur"] = int(re.match(r"\d+", x).group())
+                    elif (re.fullmatch(r"[A-ZÁÉÍÓÚÑ][^\d]{2,60}", x) and not resto["pais"]
+                          # Un país, no un género ni una frase de la sinopsis.
+                          and all(len(y.split()) <= 3 for y in re.split(r",|/|\s+y\s+", x))
+                          and not re.search(r"(?i)\b(?:documental|ficci[oó]n|animaci[oó]n|"
+                                            r"experimental|drama|comedia|thriller|"
+                                            r"cortometraje|largometraje)\b", x)):
+                        resto["pais"] = x
+                    else:
+                        resto = None
+                        break
+                if resto and (resto["anio"] or resto["dur"]):
+                    director = partes[0].strip(" .,;:–—-·")
+                    pais, anio_ficha, dur_ficha = resto["pais"], resto["anio"], resto["dur"]
         if len(director) > 80:      # es una frase, no un nombre
             director = ""
 

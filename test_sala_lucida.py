@@ -140,6 +140,26 @@ def main() -> int:
         chequear("todas apuntan al ticket del evento",
                  all(s.ticket_url == url and s.cine == "Sala Lúcida" for s in got))
 
+    # La ficha del festival de arquitectura (FICAD, 28/11/2026) va con guiones:
+    # "Dir: Morrosko Vila-San-Juan - España - 70 min - 2026". Antes todo eso
+    # salía de director, sin país, año ni duración.
+    print("\nsala_lucida_la_ricarda")
+    soup = BeautifulSoup((FIXTURES / "sala_lucida_la_ricarda.html").read_text(encoding="utf-8"),
+                         "html.parser")
+    got = _lucida_parse_evento(soup, "u", date(2026, 11, 24), date(2026, 12, 20))
+    obtenido = [(s.director, s.country, s.year, s.duration, s.fecha, s.hora) for s in got]
+    chequear("la ficha con guiones separa director, país, duración y año",
+             obtenido == [("Morrosko Vila-San-Juan", "España", 2026, 70, "2026-11-28", "18:00")],
+             obtenido)
+
+    # Un género o una frase entre guiones no es un país.
+    html = (FIXTURES / "sala_lucida_la_ricarda.html").read_text(encoding="utf-8")
+    html = html.replace("</strong> - España - 70", "</strong> - Documental - 70")
+    got = _lucida_parse_evento(BeautifulSoup(html, "html.parser"), "u",
+                               date(2026, 11, 24), date(2026, 12, 20))
+    chequear("«Documental» entre guiones no queda de país",
+             all(s.country != "Documental" for s in got), [(s.director, s.country) for s in got])
+
     # Fuera de la ventana no entra nada: el portal publica con meses de
     # anticipación y la cartelera no muestra tan lejos.
     print("\nventana de fechas")

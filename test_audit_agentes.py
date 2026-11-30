@@ -374,6 +374,10 @@ chequear("un festival con grilla a mano y sin registro no aparece en la pestaña
 chequear("un ciclo que dice «festival» y no está en el registro es un festival suelto",
          monitor.sueltos([FIDBA], cartelera + [funcion("MALBA", "2026-11-20", ciclo="Festival de Cine Coreano")])
          == [("Festival de Cine Coreano", 1, ["MALBA"])])
+chequear("un ciclo en no_son_festivales no es un festival suelto",
+         monitor.sueltos([FIDBA], cartelera + [funcion("Cine Gaumont", "2026-11-26",
+                                                        ciclo="41° Festival Internacional MDQ en Gaumont")],
+                         ["41° Festival Internacional MDQ en Gaumont"]) == [])
 
 # El radar
 BARS = {"nombre": "Buenos Aires Rojo Sangre", "alias": ["BARS", "Rojo Sangre"], "meses": [11, 12],
