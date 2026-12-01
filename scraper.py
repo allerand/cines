@@ -9243,11 +9243,11 @@ def _scrape_ba_amigos(hoy: date, fin: date) -> list[Screening]:
     museo no contesta (las dos están detrás de Cloudflare y la IP del runner no
     siempre pasa). No cubre las funciones especiales: ésas están sólo en la
     agenda del museo.
+
+    Si la landing no contesta, la excepción sube: scrape_bellasartes la anota
+    como motivo.
     """
-    try:
-        soup = fetch_html(f"{BA_AMIGOS}/cine/")
-    except Exception:
-        return []
+    soup = fetch_html(f"{BA_AMIGOS}/cine/")
     fichas = _ba_fichas_productos()
 
     out: list[Screening] = []
@@ -9343,15 +9343,28 @@ def scrape_bellasartes(semanas: int = 9) -> list[Screening]:
     # /agenda/AAAA/M/D/ es una vista "desde esa fecha": devuelve las próximas
     # ~45 actividades, no las de ese día. Con un salto semanal se barre toda la
     # ventana sin depender de que la home de la agenda llegue tan lejos.
+    #
+    # Las dos fuentes están detrás de Cloudflare y cualquiera puede no
+    # contestar. Antes eso no dejaba rastro: el cero de un ciclo terminado y el
+    # de una agenda bloqueada se veían igual en el log. Ahora lo que no se pudo
+    # leer queda en FUENTES_CAIDAS con el motivo.
     urls: list[str] = []
     vistos: set[str] = set()
+    agenda_leida = 0
+    motivo_agenda = ""
     d = hoy
     while d <= fin:
         try:
             soup = fetch_html(f"{BA_BASE}/agenda/{d.year}/{d.month}/{d.day}/")
-        except Exception:
+        except Exception as e:
+            motivo_agenda = motivo_agenda or _ba_motivo(e)
             d += timedelta(days=14)
             continue
+        if _CF_CHALLENGE_RE.search(str(soup)[:4000]):
+            motivo_agenda = motivo_agenda or "challenge de Cloudflare"
+            d += timedelta(days=14)
+            continue
+        agenda_leida += 1
         for card in soup.find_all("article", class_="card"):
             badge = card.find("span", class_="badge")
             if not badge or badge.get_text(strip=True).lower() != BA_BADGE:
@@ -9382,6 +9395,10 @@ def scrape_bellasartes(semanas: int = 9) -> list[Screening]:
             seen.add(key)
             out.append(s)
 
+    problemas: list[str] = []
+    if not agenda_leida:
+        problemas.append(f"la agenda del museo no contestó ({motivo_agenda})")
+
     # Red de la grilla de Amigos: agrega lo que la agenda del museo no haya
     # devuelto (una tarjeta que todavía no publicaron, o un día que Cloudflare
     # no nos dejó ver). La agenda manda: acá sólo entra lo que falta.
@@ -9392,9 +9409,19 @@ def scrape_bellasartes(semanas: int = 9) -> list[Screening]:
                 continue
             seen.add(key)
             out.append(s)
-    except Exception:
-        pass
+    except Exception as e:
+        problemas.append(f"la grilla de Amigos no contestó ({_ba_motivo(e)})")
+    if problemas:
+        print(f"[bellas artes: {'; '.join(problemas)}]", end=" ", flush=True)
+        marcar_fuente_caida(BA_CINE, "; ".join(problemas))
     return out
+
+
+def _ba_motivo(e: Exception) -> str:
+    """"HTTP 403" para un rechazo (el challenge de Cloudflare viene así), el
+    tipo de error para lo demás (timeout, DNS)."""
+    code = getattr(e, "code", None)
+    return f"HTTP {code}" if code else type(e).__name__
 
 
 # ---------------------------------------------------------------------------
