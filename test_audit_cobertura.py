@@ -233,6 +233,26 @@ def main() -> int:
         _, n, detalle = audit.probe("Cineclub Farus", *audit.PROBES["Cineclub Farus"])
         chequear("sin catálogo, la sonda no inventa un 0",
                  n is None and "formato" in detalle, f"{n} {detalle}")
+
+        # Morón: la nota del mes resalta los días de cada película. Cuentan
+        # sólo los que vienen: el 24/11/2026 contaba también los que ya habían
+        # pasado (15 contra nuestras 5) y el informe dio un ERROR en falso.
+        from datetime import timedelta
+        nombres = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
+        hoy = date.today()
+        dia = lambda d: f"<mark><strong>{nombres[d.weekday()]} {d.day}</strong></mark> a las 18"
+        nota = (f'<meta property="article:modified_time" content="{(hoy - timedelta(days=2)).isoformat()}T14:41:06+00:00">'
+                f"<p>Ya pasó: {dia(hoy - timedelta(days=5))}</p>"
+                f"<p>Viene: {dia(hoy + timedelta(days=3))}</p>"
+                f"<p>Otra el mismo día: {dia(hoy + timedelta(days=3))}</p>")
+        audit.urllib.request.urlopen = lambda req, timeout=30: _Resp(nota)
+        _, n, detalle = audit.probe("Espacio INCAA Morón", *audit.PROBES["Espacio INCAA Morón"])
+        chequear("la sonda de Morón cuenta sólo los días por venir",
+                 n == 1, f"{n} {detalle}")
+        audit.urllib.request.urlopen = lambda req, timeout=30: _Resp("<p>Noviembre</p>")
+        _, n, detalle = audit.probe("Espacio INCAA Morón", *audit.PROBES["Espacio INCAA Morón"])
+        chequear("sin días resaltados, la de Morón no inventa un 0",
+                 n is None, f"{n} {detalle}")
     finally:
         audit.urllib.request.urlopen = urlopen_real
 

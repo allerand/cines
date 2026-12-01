@@ -150,11 +150,9 @@ PROBES = {
         "https://agendacultural15.com/wp-json/wp/v2/posts?search=cine%20para%20lectores"
         "&per_page=4&_fields=date,title,content", "@lectores"),
     # La nota del mes: cada película es un párrafo con sus días resaltados. Cuenta
-    # películas del mes entero, las que ya pasaron incluidas.
+    # los días por venir. Ver probe(): "@moron".
     "Espacio INCAA Morón":      ("https://ellaferrere.com.ar/2024/08/16/"
-                                 "agenda-espacio-incaa-moron-programacion/",
-                                 r"<mark[^>]*>\s*(?:<[^>]+>\s*)*((?:Lunes|Martes|Mi[ée]rcoles|Jueves|"
-                                 r"Viernes|S[áa]bado|Domingo)\s+\d{1,2}[^<]{0,60})"),
+                                 "agenda-espacio-incaa-moron-programacion/", "@moron"),
     # La cartelera de la boletería (adro.studio). Cuenta películas en cartel, no
     # funciones, y arrastra alguna que ya dio su última: es una cota superior.
     "Cine Helios":              ("https://apiv2.gaf.adro.studio/nowPlaying/45",
@@ -957,6 +955,41 @@ def probe(cine: str, url: str, pattern: str) -> tuple[str, int | None, str]:
                     n += d >= date.today()
                     break
         return cine, n, "funciones por venir en el post del mes"
+
+    if pattern == "@moron":
+        # Los días resaltados de la nota ("<mark>Viernes 28</mark>"). Antes se
+        # contaban todos, los que ya pasaron incluidos: el 24/11/2026 la sonda
+        # vio 15 contra nuestras 5 (las que quedaban) y el informe dio ERROR,
+        # y a fin de mes, con la nota vieja, seguía viendo 15 aunque no quedara
+        # ninguna. El mes no está en el día: es el primero, desde unos días
+        # antes de la última edición de la nota, en que ese número cae en ese
+        # día de la semana.
+        dias = {"lunes": 0, "martes": 1, "miercoles": 2, "miércoles": 2, "jueves": 3,
+                "viernes": 4, "sabado": 5, "sábado": 5, "domingo": 6}
+        marcas = re.findall(r"(?i)<mark[^>]*>\s*(?:<[^>]+>\s*)*(lunes|martes|mi[ée]rcoles|"
+                            r"jueves|viernes|s[áa]bado|domingo)\s+(\d{1,2})\b", body)
+        if not marcas:
+            return cine, None, "la nota ya no resalta los días de cada película"
+        ed = re.search(r'article:modified_time"\s+content="(\d{4}-\d{2}-\d{2})', body)
+        try:
+            base = date.fromisoformat(ed.group(1)) if ed else date.today()
+        except ValueError:
+            base = date.today()
+        base -= timedelta(days=10)
+        hoy = date.today()
+        n = 0
+        for nombre, dia in set((x.lower(), int(d)) for x, d in marcas):
+            for k in range(3):
+                mes = (base.month - 1 + k) % 12 + 1
+                anio = base.year + (base.month - 1 + k) // 12
+                try:
+                    d = date(anio, mes, dia)
+                except ValueError:
+                    continue
+                if d >= base and d.weekday() == dias[nombre]:
+                    n += d >= hoy
+                    break
+        return cine, n, "días con función por venir en la nota del mes"
 
     return cine, len(set(re.findall(pattern, body))), "ítems en la listing"
 
