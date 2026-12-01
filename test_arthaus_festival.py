@@ -206,7 +206,8 @@ print("✓ una ficha con la fecha arriba del título también sale publicada")
 
 
 # --- La página entera, recorriendo secciones como scrape_arthaus. -----------
-# Sin red: se le cambia el fetch_html y el date.today() al módulo.
+# Sin red: se le cambia el fetch_html, el fetch_bytes (la API de la agenda, que
+# acá viene vacía) y el date.today() al módulo.
 import scraper
 
 PAGINA = f"""
@@ -225,14 +226,15 @@ class _Hoy(date):
         return date(2026, 9, 13)
 
 
-_fetch, _date = scraper.fetch_html, scraper.date
+_fetch, _bytes, _date = scraper.fetch_html, scraper.fetch_bytes, scraper.date
 try:
     scraper.fetch_html = lambda url: BeautifulSoup(PAGINA, "html.parser")
+    scraper.fetch_bytes = lambda url, **kw: b"[]"
     scraper.date = _Hoy
     pagina = sorted(scraper.scrape_arthaus(semanas=3),
                     key=lambda s: (s.fecha, s.hora))
 finally:
-    scraper.fetch_html, scraper.date = _fetch, _date
+    scraper.fetch_html, scraper.fetch_bytes, scraper.date = _fetch, _bytes, _date
 
 assert [(s.fecha, s.hora, s.title, s.ciclo) for s in pagina] == [
     ("2026-09-13", "19:30", "Cortos II", "Quizás, quizás, quizás"),

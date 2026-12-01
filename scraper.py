@@ -4937,15 +4937,32 @@ def fetch_lumiton_evento_meta(url: str) -> dict:
 
     return out
 
-ARTHAUS_AGENDA_URL = "https://arthaus.ar/agenda/"
-
-# Día de semana opcional + día(s) + "de" mes + hora. Sirve para las líneas de
-# función que aparecen en el cuerpo de cada detalle, p.ej:
-#   "jueves 18 de junio, 20 H"   /   "jueves 25 de junio 20 H"
-_ARTHAUS_MONTHS = "|".join(MESES_ES.keys())
+# Una línea de función: día(s) + "de" mes + hora. Arthaus la escribe de muchas
+# maneras y la hora va UNA sola vez al final, para todos los días de la línea:
+#
+#   "jueves 18 de junio, 20 H"            "jueves 25 de junio 20 H"
+#   "Viernes 13 y 27 de noviembre, 20.30 H"
+#   "domingo 6, jueves 10 y 17 de diciembre · 20 H"
+#   "Jueves 19 y 26 de noviembre, domingo 29 de noviembre, 20 H"
+#   "domingo 11 de octubre, 19.30 H / sábado 31 de octubre, 20 H"
+#   "viernes 4.12 · 21:30 H"              ← día.mes, en la agenda
+#
+# La versión anterior sólo entendía "N y N de mes, H": con un día de la semana
+# en el medio o con dos grupos de mes en la misma línea se quedaba con el
+# último, y con "·" o "–" antes de la hora no leía nada. Recen por mí daba el
+# 19, el 26 y el 29 de noviembre y salió publicada sólo el 29.
+_ARTHAUS_MONTHS = "|".join(sorted(MESES_ES, key=len, reverse=True))
+_ARTHAUS_WD = r"(?:lunes|martes|mi[ée]rcoles|jueves|viernes|s[áa]bados?|domingos?)"
+_ARTHAUS_DIAS = (rf"(?:{_ARTHAUS_WD}\s+)?\b\d{{1,2}}\b"
+                 rf"(?:\s*(?:,|y)\s*(?:{_ARTHAUS_WD}\s+)?\d{{1,2}}\b)*")
+_ARTHAUS_GRUPO = rf"{_ARTHAUS_DIAS}\s+de\s+(?:{_ARTHAUS_MONTHS})\b"
+_ARTHAUS_GRUPO_RE = re.compile(rf"({_ARTHAUS_DIAS})\s+de\s+({_ARTHAUS_MONTHS})\b", re.IGNORECASE)
+_ARTHAUS_DIA_MES_RE = re.compile(rf"^(?:{_ARTHAUS_WD}\s+)?(\d{{1,2}})[./](\d{{1,2}})$", re.IGNORECASE)
 _ARTHAUS_DATE_RE = re.compile(
-    rf"(?:(?:lunes|martes|miércoles|miercoles|jueves|viernes|sábado|sabado|domingo|sábados|sabados|domingos)\s+)?"
-    rf"((?:\d{{1,2}}(?:\s*y\s*\d{{1,2}})*))\s+de\s+({_ARTHAUS_MONTHS}),?\s+"
+    rf"({_ARTHAUS_GRUPO}(?:\s*(?:,|y|/)\s*{_ARTHAUS_GRUPO})*"
+    rf"|(?:{_ARTHAUS_WD}\s+)?\b\d{{1,2}}[./]\d{{1,2}}\b)"
+    # Entre el mes y la hora puede no haber nada, o una coma, "·" o una raya.
+    rf"\s*[,·•–—/-]?\s*"
     # La hora va con dos puntos o con punto: la web escribe "19.30 H".
     rf"(\d{{1,2}})(?:[.:](\d{{2}}))?\s*(?:h|hs|horas?)\b",
     re.IGNORECASE,
@@ -5000,24 +5017,51 @@ _ARTHAUS_NO_PELICULA_RE = re.compile(
     r"coloquio|presentaci[óo]n|q\s*&\s*a|encuentro)\b", re.IGNORECASE)
 
 
-def _arthaus_fechas(linea: str, today: date, cutoff: date) -> list[tuple[str, str]]:
-    """Fechas de función (YYYY-MM-DD, HH:MM) que trae una línea, ya filtradas
-    por la ventana [today, cutoff]."""
-    out: list[tuple[str, str]] = []
+def _arthaus_dias(linea: str) -> list[tuple[int, int, str]]:
+    """(día, mes, "HH:MM") de cada función que trae una línea, sin año."""
+    out: list[tuple[int, int, str]] = []
     for m in _ARTHAUS_DATE_RE.finditer(linea):
-        month = MESES_ES.get(m.group(2).lower())
-        if not month:
+        hh, mm = int(m.group(2)), int(m.group(3) or 0)
+        if hh > 23 or mm > 59:
             continue
-        hora = f"{int(m.group(3)):02d}:{m.group(4) or '00'}"
-        for day in (int(x) for x in re.findall(r"\d{1,2}", m.group(1))):
-            for y in (today.year, today.year + 1):
-                try:
-                    d = date(y, month, day)
-                except ValueError:
+        hora = f"{hh:02d}:{mm:02d}"
+        dm = _ARTHAUS_DIA_MES_RE.match(m.group(1).strip())
+        if dm:
+            if 1 <= int(dm.group(2)) <= 12:
+                out.append((int(dm.group(1)), int(dm.group(2)), hora))
+            continue
+        for g in _ARTHAUS_GRUPO_RE.finditer(m.group(1)):
+            month = MESES_ES[g.group(2).lower()]
+            out += [(int(x), month, hora) for x in re.findall(r"\d{1,2}", g.group(1))]
+    return out
+
+
+def _arthaus_fechas(linea: str, today: date, cutoff: date,
+                    ancla: Optional[date] = None) -> list[tuple[str, str]]:
+    """Fechas de función (YYYY-MM-DD, HH:MM) que trae una línea, ya filtradas
+    por la ventana [today, cutoff].
+
+    La web no pone el año. Sin `ancla` es el de hoy o el que viene; con
+    `ancla` (el día en que se publicó el evento) es el primero que no deja la
+    función más de un mes antes de esa fecha, así un evento viejo que quedó
+    publicado no vuelve como si fuera de este año."""
+    out: list[tuple[str, str]] = []
+    for day, month, hora in _arthaus_dias(linea):
+        base = ancla or today
+        for y in (base.year, base.year + 1):
+            try:
+                d = date(y, month, day)
+            except ValueError:
+                continue
+            if ancla:
+                if d < ancla - timedelta(days=31):
                     continue
                 if today <= d <= cutoff:
                     out.append((d.isoformat(), hora))
-                    break
+                break
+            if today <= d <= cutoff:
+                out.append((d.isoformat(), hora))
+                break
     return out
 
 
@@ -5027,105 +5071,6 @@ def _arthaus_hora(linea: str) -> Optional[tuple[str, str]]:
     if not m:
         return None
     return f"{int(m.group(1)):02d}:{m.group(2) or '00'}", linea[m.end():].strip()
-
-
-def _arthaus_clean_title(raw: str) -> str:
-    """Quita el prefijo "CINE ARTHAUS." que llevan los títulos de cine."""
-    t = re.sub(r"^\s*cine\s+arthaus\s*[\.\:\-–—]*\s*", "", raw or "", flags=re.IGNORECASE).strip()
-    return t or (raw or "").strip()
-
-
-def _parse_arthaus_detail(title_raw: str, body: str, url: str,
-                          today: date, cutoff: date) -> list[Screening]:
-    """Parsea el texto plano de una página de detalle de arthaus.ar.
-
-    Sólo devuelve funciones si la CATEGORÍA del evento incluye "cine".
-    Extrae director y año desde la descripción ("... Dir. NOMBRE, AÑO ...") y
-    las fechas de función desde las líneas del cuerpo; si no hay, cae al bloque
-    estructurado FECHA / HORA del sidebar.
-    """
-    flat = re.sub(r"[ \t]+", " ", body or "")
-    low = flat.lower()
-
-    # 1) Filtro por categoría: el sidebar lista "CATEGORÍA  Cine  cine-actual".
-    mcat = re.search(r"categor[ií]a\s*(.{0,80})", low, re.DOTALL)
-    cat_blob = mcat.group(1) if mcat else ""
-    is_cine = ("cine" in cat_blob) or bool(re.search(r"\bcine[\s-]?actual\b", low))
-    if not is_cine:
-        return []
-
-    title = _arthaus_clean_title(title_raw)
-    if not title:
-        return []
-
-    # 2) Director + año desde la descripción: "Dir. Manuel Besedovsky, 2024".
-    director = ""
-    year: Optional[int] = None
-    md = re.search(r"dir\.\s*(?:por\s+)?([^,\n.]+?)\s*,?\s*\b((?:19|20)\d{2})\b", flat, re.IGNORECASE)
-    if md:
-        director = md.group(1).strip()
-        year = int(md.group(2))
-    else:
-        md = re.search(r"dir\.\s*(?:por\s+)?([^,\n.]+)", flat, re.IGNORECASE)
-        if md:
-            director = md.group(1).strip()
-        my = re.search(r"\b((?:19|20)\d{2})\b", flat)
-        if my:
-            year = int(my.group(1))
-
-    # 3) Fechas de función. Primero las líneas explícitas del cuerpo.
-    funcs: set[tuple[str, str]] = set()  # (YYYY-MM-DD, HH:MM)
-    for m in _ARTHAUS_DATE_RE.finditer(low):
-        month = MESES_ES.get(m.group(2).lower())
-        if not month:
-            continue
-        hour = int(m.group(3))
-        minute = int(m.group(4)) if m.group(4) else 0
-        hora = f"{hour:02d}:{minute:02d}"
-        for day in (int(x) for x in re.findall(r"\d{1,2}", m.group(1))):
-            for y in (today.year, today.year + 1):
-                try:
-                    d = date(y, month, day)
-                except ValueError:
-                    continue
-                if today <= d <= cutoff:
-                    funcs.add((d.isoformat(), hora))
-                    break
-
-    # 4) Fallback: bloque estructurado del sidebar — "FECHA 18 - 25 06 26" y
-    #    "HORA 20:00 - 20:00". Los números antes de MM YY son los días de función.
-    if not funcs:
-        mh = re.search(r"hora\s*(\d{1,2}:\d{2})", low)
-        mf = re.search(r"fecha\s*([\d\s\-–—]+)", low)
-        if mh and mf:
-            hora = mh.group(1)
-            if len(hora) == 4:
-                hora = "0" + hora
-            nums = [int(x) for x in re.findall(r"\d{1,2}", mf.group(1))]
-            if len(nums) >= 3:
-                month = nums[-2]
-                yy = nums[-1]
-                yr = yy + 2000 if yy < 100 else yy
-                for day in nums[:-2]:
-                    try:
-                        d = date(yr, month, day)
-                    except ValueError:
-                        continue
-                    if today <= d <= cutoff:
-                        funcs.add((d.isoformat(), hora))
-
-    return [
-        Screening(
-            cine="Arthaus",
-            title=title,
-            fecha=f,
-            hora=h,
-            ticket_url=url or ARTHAUS_AGENDA_URL,
-            director=director,
-            year=year,
-        )
-        for (f, h) in sorted(funcs)
-    ]
 
 
 def _parse_arthaus_seccion(lineas: list[str], hrefs: list[str], ciclo_seccion: str,
@@ -5292,6 +5237,226 @@ def _parse_arthaus_seccion(lineas: list[str], hrefs: list[str], ciclo_seccion: s
     return result
 
 
+# La agenda de Arthaus son eventos de WordPress (Modern Events Calendar) y
+# publica el mes que viene antes que /cine/: el 30/11/2026 las funciones de
+# diciembre ya estaban como eventos de la categoría Cine y /cine/ seguía con
+# noviembre (su última edición era del 17/11), así que la sala quedó en cero.
+# Se leen por la API REST del sitio, sin abrir cada evento: los 50 más nuevos
+# de todas las categorías alcanzan para cuatro meses.
+ARTHAUS_EVENTOS_API = ("https://arthaus.ar/wp-json/wp/v2/mec-events?per_page=50"
+                       "&orderby=date&order=desc&_fields=id,date,link,title,content,class_list")
+# "CICLO: CINE EN ASAMBLEA. Por el dinero" → ciclo y película.
+_ARTHAUS_CICLO_TITULO_RE = re.compile(r"^\s*ciclo\s*:\s*(.+?)\.\s+(.+)$", re.IGNORECASE)
+# "CINE. RECEN POR MÍ" / "CINE ARTHAUS. Luciano": el rótulo va afuera.
+_ARTHAUS_ROTULO_CINE_RE = re.compile(r"^\s*cine(?:\s+arthaus)?\s*[.:]\s*", re.IGNORECASE)
+# Las viñetas de las listas de fechas: "– SÁBADO 4 DE JULIO, 20H".
+_ARTHAUS_VINETA_RE = re.compile(r"^[\s–—•·-]+")
+# La duración suelta de los programas: "65 minutos.", "Duración total 52 minutos."
+_ARTHAUS_MINUTOS_RE = re.compile(
+    r"^(?:duraci[óo]n(?:\s+total)?\s*:?\s*)?(\d{1,3})\s*(?:min|minutos)\b\.?$", re.IGNORECASE)
+
+
+def _arthaus_director(raw: str) -> str:
+    """"por Pablo Weber, 2024" → "Pablo Weber": la agenda a veces le pega el
+    "por" y el año a la línea del director."""
+    d = re.sub(r"[\u200b\xa0]", " ", raw or "")
+    d = re.sub(r"^\s*por\s+", "", d, flags=re.IGNORECASE)
+    d = re.sub(r"[\s,]+(?:19|20)\d{2}\W*$", "", d)
+    return re.sub(r"\s+", " ", d).strip(" .,")
+
+
+def _arthaus_solo_fecha(linea: str) -> bool:
+    """¿La línea es una fecha con hora y nada más? ("sábado 19.12 · 20 H")."""
+    l = _ARTHAUS_VINETA_RE.sub("", linea).strip()
+    m = _ARTHAUS_DATE_RE.match(l)
+    return bool(m) and not l[m.end():].strip(" .")
+
+
+def _arthaus_es_titulo(linea: str) -> bool:
+    """¿La línea puede ser el título de la película que va abajo de la fecha?
+
+    Arthaus escribe los títulos en mayúsculas ("LOS DÍAS LIBRES", "CORTOS III:
+    Distopías"); abajo de una fecha también van avisos en minúscula ("Con
+    presencia de su director", "Sinopsis", "Duración total: 105 minutos") y
+    eso no es una película."""
+    primera = re.search(r"[^\W\d_]{2,}", linea)
+    return (3 <= len(linea) <= 100 and bool(primera) and primera.group(0).isupper()
+            and not linea.rstrip().endswith(".") and not linea.startswith(("+", "[", "("))
+            and not _ARTHAUS_DIR_RE.match(linea) and not _ARTHAUS_LINK_RE.match(linea)
+            and not _arthaus_dias(linea) and not _ARTHAUS_NO_PELICULA_RE.match(linea))
+
+
+def _arthaus_programa(lineas: list[str], hrefs: list[str], ciclo: str,
+                      today: date, cutoff: date, link: str = ARTHAUS_CINE_URL,
+                      ancla: Optional[date] = None) -> Optional[list[Screening]]:
+    """Funciones escritas con la fecha ARRIBA del título, una por bloque:
+
+        viernes 4/12 - 21:30 H        (en la agenda: "viernes 4.12 · 21:30 H")
+        PEDRO EN EL PAÍS
+        dir. María Alché y Benjamín Naishtat
+        <sinopsis>
+        65 minutos.
+        entradas
+
+    Así llegó diciembre de 2026, a la agenda y a /cine/. Las fichas de
+    _parse_arthaus_seccion tienen la fecha ABAJO del "Dir." y, leído con
+    ellas, este bloque tomaba la fecha de la película siguiente: Pedro en el
+    país salía el sábado 5 a las 21, con "CORTOS III" de ciclo.
+
+    None si las líneas no tienen esta forma. Una fecha que viene justo después
+    de un "Dir." es la de esa ficha y no abre un bloque.
+    """
+    entradas = [j for j, l in enumerate(lineas) if _ARTHAUS_LINK_RE.match(l)]
+    href_de = {j: hrefs[k] for k, j in enumerate(entradas) if k < len(hrefs)}
+    fechas = [j for j, l in enumerate(lineas) if _arthaus_solo_fecha(l)]
+
+    def despues_de_dir(j: int) -> bool:
+        # Salteando los "+" y las rayas que separan las fechas de una ficha.
+        k = j - 1
+        while k >= 0 and not re.search(r"\w", lineas[k]):
+            k -= 1
+        return k >= 0 and bool(_ARTHAUS_DIR_RE.match(lineas[k]))
+
+    cabezas = [j for j in fechas
+               if j + 1 < len(lineas) and _arthaus_es_titulo(lineas[j + 1])
+               and not despues_de_dir(j)]
+    if not cabezas:
+        return None
+
+    result: list[Screening] = []
+    for j in cabezas:
+        # El bloque termina en la próxima línea de fecha, sea o no de otra película.
+        fin = next((k for k in fechas if k > j), len(lineas))
+        director, duration, ticket = "", None, link
+        for k in range(fin - 1, j, -1):   # de abajo para arriba: gana el primero
+            md = _ARTHAUS_DIR_RE.match(lineas[k])
+            if md:
+                director = _arthaus_director(md.group(1))
+            mdur = _ARTHAUS_DUR_RE.search(lineas[k]) or _ARTHAUS_MINUTOS_RE.match(lineas[k])
+            if mdur:
+                duration = int(mdur.group(1))
+            if k in href_de:
+                ticket = href_de[k]
+        title = _ARTHAUS_ESTRENO_RE.sub("", lineas[j + 1]).strip()
+        for fecha, hora in _arthaus_fechas(lineas[j], today, cutoff, ancla):
+            result.append(Screening(
+                cine="Arthaus", title=title, fecha=fecha, hora=hora,
+                ticket_url=ticket, director=director, duration=duration, ciclo=ciclo,
+            ))
+    return result
+
+
+def _arthaus_evento_es_cine(ev: dict) -> bool:
+    """Sólo los eventos que son de cine y de nada más: la Noche de los Museos o
+    las vacaciones de invierno también llevan la categoría Cine, junto con
+    todas las demás."""
+    cats = [c[len("mec_category-"):] for c in ev.get("class_list") or []
+            if isinstance(c, str) and c.startswith("mec_category-")]
+    return "cine" in cats and all(c.startswith("cine") for c in cats)
+
+
+def _parse_arthaus_evento(ev: dict, today: date, cutoff: date) -> list[Screening]:
+    """Funciones de un evento de cine de la agenda. Hay dos formas:
+
+      · Programa — el evento es un ciclo o un festival y cada función lleva la
+        fecha arriba del título (ver _arthaus_programa). El nombre del evento
+        es el ciclo ("2001: ODISEA DE LA CRISIS").
+      · Película — el evento es la película, con UN solo "dir." y sus fechas
+        en líneas que arrancan con la fecha:
+            dir. Facundo Bartucci
+            domingo 6, jueves 10 y 17 de diciembre · 20 H
+
+    Lo que no tiene ninguna de las dos formas no sale: en la categoría Cine
+    también cayó una fiesta ("SÉPTIMO | Noche #3 Varese On Demand"), que no
+    tiene director ni una fecha con una película abajo, y los formatos viejos
+    de varias películas (las jornadas de festival, Caligari Autores) se dejan
+    para /cine/ antes que adivinarlos.
+    """
+    soup = BeautifulSoup((ev.get("content") or {}).get("rendered") or "", "html.parser")
+    hrefs = [a["href"] for a in soup.find_all("a", href=True)
+             if _ARTHAUS_LINK_RE.match(a.get_text(" ", strip=True))]
+    lineas = [l for l in _inner_text(soup).split("\n") if l]
+    link = ev.get("link") or ARTHAUS_CINE_URL
+    try:
+        ancla: Optional[date] = date.fromisoformat(str(ev.get("date") or "")[:10])
+    except ValueError:
+        ancla = None
+
+    titulo_ev = BeautifulSoup((ev.get("title") or {}).get("rendered") or "",
+                              "html.parser").get_text(" ", strip=True)
+    titulo = _ARTHAUS_ESTRENO_RE.sub("", _ARTHAUS_ROTULO_CINE_RE.sub("", titulo_ev)).strip()
+    ciclo = ""
+    # "CICLO: CINE EN ASAMBLEA. Por el dinero", "¡CINE FRI – Una película
+    # gratis por mes! Tiempo de pagar": el ciclo adelante, la película después.
+    mc = _ARTHAUS_CICLO_TITULO_RE.match(titulo) or re.match(r"^¡([^!]+)!\s+(.+)$", titulo)
+    if mc:
+        ciclo, titulo = mc.group(1).strip(), mc.group(2).strip()
+
+    programa = _arthaus_programa(lineas, hrefs, ciclo or titulo, today, cutoff, link, ancla)
+    if programa is not None:
+        return programa
+
+    directores = {_arthaus_director(_ARTHAUS_DIR_RE.match(l).group(1))
+                  for l in lineas if _ARTHAUS_DIR_RE.match(l)}
+    if len(directores) != 1 or not titulo or _ARTHAUS_NO_PELICULA_RE.match(titulo):
+        return []
+    director, duration = directores.pop(), None
+    ticket = hrefs[0] if hrefs else link
+    funcs: set[tuple[str, str]] = set()
+    for l in lineas:
+        mdur = _ARTHAUS_DUR_RE.search(l)
+        if mdur and duration is None:
+            duration = int(mdur.group(1))
+        l = _ARTHAUS_VINETA_RE.sub("", l)
+        if _ARTHAUS_DATE_RE.match(l):
+            funcs.update(_arthaus_fechas(l, today, cutoff, ancla))
+    return [Screening(cine="Arthaus", title=titulo, fecha=fecha, hora=hora,
+                      ticket_url=ticket, director=director, duration=duration,
+                      ciclo=ciclo)
+            for fecha, hora in sorted(funcs)]
+
+
+def _arthaus_eventos(eventos: list, today: date, cutoff: date) -> list[Screening]:
+    """Las funciones de cine de la respuesta de la API de eventos, una por
+    fecha y hora (la sala es una sola; gana el evento más nuevo)."""
+    result: list[Screening] = []
+    vistas: set[tuple[str, str]] = set()
+    for ev in eventos:
+        if not isinstance(ev, dict) or not _arthaus_evento_es_cine(ev):
+            continue
+        for s in _parse_arthaus_evento(ev, today, cutoff):
+            if (s.fecha, s.hora) not in vistas:
+                vistas.add((s.fecha, s.hora))
+                result.append(s)
+    return result
+
+
+def _arthaus_unir(cine: list[Screening], agenda: list[Screening]) -> list[Screening]:
+    """/cine/ más lo que sólo está en la agenda.
+
+    /cine/ manda: una función de la agenda que cae en el mismo horario que una
+    de /cine/, o que es la misma película el mismo día (le cambiaron la hora
+    en un lado y no en el otro), no se agrega; a lo sumo le presta a la de
+    /cine/ el ciclo, el director o la duración que le falten. Tampoco alcanza
+    con que /cine/ ya tenga el mes: lo actualizan de a partes, y la noche del
+    30/11/2026 tenía la Semana de Cine Latinoamericano pero no Recen por mí
+    ni el ciclo 2001, que ya estaban en la agenda.
+    """
+    result = list(cine)
+    for s in agenda:
+        par = next((i for i, c in enumerate(result)
+                    if c.fecha == s.fecha and (c.hora == s.hora
+                                               or titulo_norm(c.title) == titulo_norm(s.title))),
+                   None)
+        if par is None:
+            result.append(s)
+            continue
+        c = result[par]
+        result[par] = replace(c, ciclo=c.ciclo or s.ciclo, director=c.director or s.director,
+                              duration=c.duration or s.duration)
+    return result
+
+
 def scrape_arthaus(semanas: int = 3) -> list[Screening]:
     """Scrapea arthaus.ar/cine/ — la programación de cine del mes.
 
@@ -5314,6 +5479,9 @@ def scrape_arthaus(semanas: int = 3) -> list[Screening]:
 
     Antes esto se resolvía por texto plano y el nombre del ciclo terminaba
     publicado como si fuera una película.
+
+    Los meses que /cine/ todavía no tiene salen de la agenda (los eventos de
+    la categoría Cine, por la API de WordPress): ver _arthaus_unir.
     """
     today = date.today()
     # Arthaus reparte cada película en 2 funciones separadas por semanas
@@ -5321,10 +5489,17 @@ def scrape_arthaus(semanas: int = 3) -> list[Screening]:
     cutoff = today + timedelta(weeks=max(semanas, 6))
 
     try:
+        eventos = json.loads(fetch_bytes(ARTHAUS_EVENTOS_API).decode("utf-8", errors="replace"))
+        agenda = _arthaus_eventos(eventos if isinstance(eventos, list) else [], today, cutoff)
+    except Exception as e:
+        print(f"[arthaus: la agenda no contestó — {e}]", end=" ", flush=True)
+        agenda = []
+
+    try:
         soup = fetch_html(ARTHAUS_CINE_URL)
     except Exception as e:
-        print(f"[arthaus: no carga — {e}]", end=" ", flush=True)
-        return []
+        print(f"[arthaus: /cine/ no carga — {e}]", end=" ", flush=True)
+        return agenda
 
     result: list[Screening] = []
     ciclo_pendiente = ""
@@ -5334,6 +5509,14 @@ def scrape_arthaus(semanas: int = 3) -> list[Screening]:
                  if _ARTHAUS_LINK_RE.match(a.get_text(" ", strip=True))]
         lineas = [l for l in _inner_text(sec).split("\n") if l]
         if not lineas:
+            continue
+
+        # Fecha arriba del título (diciembre de 2026): puede no tener ningún
+        # "Dir." (el ciclo 2001 no lo trae), así que va antes del filtro de abajo.
+        programa = _arthaus_programa(lineas, hrefs, ciclo_pendiente, today, cutoff)
+        if programa is not None:
+            ciclo_pendiente = ""
+            result += programa
             continue
 
         # Una sección tiene funciones si trae fichas ("Dir. NOMBRE") o si es una
@@ -5352,7 +5535,7 @@ def scrape_arthaus(semanas: int = 3) -> list[Screening]:
         ciclo_seccion, ciclo_pendiente = ciclo_pendiente, ""
         result += _parse_arthaus_seccion(lineas, hrefs, ciclo_seccion, today, cutoff)
 
-    return result
+    return _arthaus_unir(result, agenda)
 
 
 # ---------------------------------------------------------------------------
