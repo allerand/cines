@@ -4965,6 +4965,212 @@
       "cine": "Centro Cultural 25 de Mayo", "title": "Jaleos", "fecha": "2026-11-28", "hora": "21:00",
       "director": "Isaki Lacuesta", "country": "España",
       "ciclo": "Semana MASS", "ticket_url": "https://cc25.org/eventos/mass-2026/"
+    },
+    {
+      "_ciclo": "7.ª Semana de Cine Latinoamericano (2 al 6/12/2026), organizada por Ciclo Independiente (instagram.com/cicloindependiente; fechas confirmadas en su página de Festhome). La grilla sale de la gacetilla del festival, igual en Funcinema (17/11), La Guía del Ocio, Diario de Cultura, Filo News (30/11) y Perfil: sala, hora, programa, cortos con director y país. Los programas de cortos van corto por corto a la hora del programa (el primero lleva `_programa`). Cacodelphia publica la apertura como una sola función titulada \"7 Semana de Cine Latinoamericano\" y Arthaus el tercer programa como \"CORTOS III: Distopías\": las saca la regla de `festivales`. Pedro en el país y Los días libres no van acá: las trae el scraper de Arthaus (Pedro a las 21:30 según arthaus.ar/cine, la gacetilla dice 21). Cineclub Florida no publica la dirección (la da por WhatsApp): la web dice \"Florida al 500\" por el pin de Google Maps que linkea el festival. Entradas: Cacodelphia $12.000; Arthaus y Florida $8.000 ($4.000 estudiantes y jubilados); Museo del Cine gratis.",
+      "_programa": "Función inaugural, Cortos I: Identidades (77 min)",
+      "cine": "Cacodelphia", "title": "Un departamento como el mío pero con otra gente", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Juan Nasra", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "cine": "Cacodelphia", "title": "El lugar que alguna vez ocupamos en el espacio", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Juliana Schwindt", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "cine": "Cacodelphia", "title": "Lo que queda del mar", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Camila Adaro Liloff", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "cine": "Cacodelphia", "title": "Príncipe Namuncurá", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Juliana Soria", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "cine": "Cacodelphia", "title": "Zamana", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Marianela Siccardi", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "cine": "Cacodelphia", "title": "Bolero Rojo", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Ángel Molina", "country": "Paraguay",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "cine": "Cacodelphia", "title": "Puedo regresar fácilmente al pasado, pero ya no hay nadie ahí", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Natalia Sánchez Pennington", "country": "Guatemala",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "cine": "Cacodelphia", "title": "O lago cinza e cego", "fecha": "2026-12-02", "hora": "20:00",
+      "director": "Pedro Geraldo", "country": "Brasil",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos I: Identidades", "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/3e8c54eb349f2f6c3177aaeeff3b577c"
+    },
+    {
+      "_programa": "Cortos II: Territorios (59 min)",
+      "cine": "Cineclub Florida", "title": "Voltamos a apresentar: O popular Gil Gomes", "fecha": "2026-12-03", "hora": "19:00",
+      "director": "Ariel Serrão y Tainá Lima", "country": "Brasil",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos II: Territorios", "ticket_url": ""
+    },
+    {
+      "cine": "Cineclub Florida", "title": "Te seguimos buscando", "fecha": "2026-12-03", "hora": "19:00",
+      "director": "Diego Andrés Murillo", "country": "Venezuela",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos II: Territorios", "ticket_url": ""
+    },
+    {
+      "cine": "Cineclub Florida", "title": "En otra Palestina", "fecha": "2026-12-03", "hora": "19:00",
+      "director": "Yaela Gottlieb Ramírez", "country": "Perú",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos II: Territorios", "ticket_url": ""
+    },
+    {
+      "cine": "Cineclub Florida", "title": "Sukua", "fecha": "2026-12-03", "hora": "19:00",
+      "director": "Omar Ospina Giraldo", "country": "Colombia",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos II: Territorios", "ticket_url": ""
+    },
+    {
+      "cine": "Cineclub Florida", "title": "El canto de los pájaros", "fecha": "2026-12-03", "hora": "19:00",
+      "director": "Sebastián Zanzottera", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos II: Territorios", "ticket_url": ""
+    },
+    {
+      "cine": "Cineclub Florida", "title": "La corazonada", "fecha": "2026-12-03", "hora": "21:00",
+      "director": "Diego Soto", "country": "Chile", "year": 2025, "duration": 78,
+      "ciclo": "Semana de Cine Latinoamericano", "ticket_url": ""
+    },
+    {
+      "_programa": "Cortos III: Distopía (60 min según la gacetilla, 52 según Arthaus)",
+      "cine": "Arthaus", "title": "Criaturas", "fecha": "2026-12-04", "hora": "20:00",
+      "director": "Iris Kaufman", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos III: Distopía", "ticket_url": "https://www.alternativateatral.com/obra104556-semana-del-cine-latinoamericano-cortos-iii"
+    },
+    {
+      "cine": "Arthaus", "title": "Monstruo Madre", "fecha": "2026-12-04", "hora": "20:00",
+      "director": "María Canale", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos III: Distopía", "ticket_url": "https://www.alternativateatral.com/obra104556-semana-del-cine-latinoamericano-cortos-iii"
+    },
+    {
+      "cine": "Arthaus", "title": "Hacker Leonilia", "fecha": "2026-12-04", "hora": "20:00",
+      "director": "Gustavo Fontele Dourado", "country": "Brasil",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos III: Distopía", "ticket_url": "https://www.alternativateatral.com/obra104556-semana-del-cine-latinoamericano-cortos-iii"
+    },
+    {
+      "cine": "Arthaus", "title": "Las fuerzas extrañas", "fecha": "2026-12-04", "hora": "20:00",
+      "director": "Santiago Charriere", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos III: Distopía", "ticket_url": "https://www.alternativateatral.com/obra104556-semana-del-cine-latinoamericano-cortos-iii"
+    },
+    {
+      "cine": "Arthaus", "title": "Por la gaseosa", "fecha": "2026-12-04", "hora": "20:00",
+      "director": "Emiliano Goyeneche", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Cortos III: Distopía", "ticket_url": "https://www.alternativateatral.com/obra104556-semana-del-cine-latinoamericano-cortos-iii"
+    },
+    {
+      "_programa": "5.º Festivalito de Cine para Infancias, Programa I (57 min)",
+      "cine": "Museo del Cine", "title": "La hora de la siesta", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Almendra Groppo Trupia", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Celina", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Angela Jannet Castañeda Arizaga", "country": "México",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Estoy aquí", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Andrea Orozco Dueñas", "country": "México",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Invisible", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Lucio Álvarez", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Kika no fue invitada", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Juraci Oliveira Campos Júnior", "country": "Brasil",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Tokiori", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Nino Vispo", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Una aventura monstruosa en la escuela", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Lucio Álvarez", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "La gran hazaña", "fecha": "2026-12-05", "hora": "16:00",
+      "director": "Luber Yesid Zúñiga Ordóñez", "country": "Colombia",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias I", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Rodrigo D: No futuro", "fecha": "2026-12-05", "hora": "18:00",
+      "director": "Víctor Gaviria", "country": "Colombia", "year": 1990, "duration": 93,
+      "ciclo": "Semana de Cine Latinoamericano", "ticket_url": ""
+    },
+    {
+      "_programa": "5.º Festivalito de Cine para Infancias, Programa II (55 min)",
+      "cine": "Museo del Cine", "title": "El gran atleta", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Emilio Zapata, Nicole Camila Zelaya y Melina Andrada", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Saudade", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Mercedes Neumann", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Clo", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Delfina Isla, Melina Isla y Rocío Magalí Moya", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Fuera del agua", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "María Angélica Paredes Vargas", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Estrelladas", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Cynthia Cerrano", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Bloom", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Rocío Belén Casal", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Juana y la chacarera de la vinchuca", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Juan Manuel Costa y Agustín Touriño", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Mundoscópico: Figusitosis", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Ana Martín", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "La basura en su lugar", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Carolina Feity", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "¿Esto fue un sueño?", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Paola Devatale", "country": "Argentina",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Tuktu, padre maíz", "fecha": "2026-12-06", "hora": "16:00",
+      "director": "Mauricio Prieto", "country": "Colombia",
+      "ciclo": "Semana de Cine Latinoamericano - Festivalito de Cine para Infancias II", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Güemes, la tierra en armas", "fecha": "2026-12-06", "hora": "18:00",
+      "director": "Leopoldo Torre Nilsson", "country": "Argentina", "duration": 140,
+      "ciclo": "Semana de Cine Latinoamericano - Copia en 35 mm", "ticket_url": ""
     }
   ],
 
@@ -5107,6 +5313,12 @@
       "ciclo": "Semana MASS",
       "desde": "2026-11-26", "hasta": "2026-11-28",
       "cines": ["Centro Cultural 25 de Mayo"]
+    },
+    {
+      "_por_que": "Semana de Cine Latinoamericano: en sus cuatro salas y durante la semana manda la grilla de arriba. Cacodelphia publica la apertura como una función titulada con el nombre del festival y Arthaus vende el programa de cortos como una sola función (\"CORTOS III: Distopías\"); el Museo del Cine no publica programación desde octubre. Pedro en el país y Los días libres, del scraper de Arthaus, quedan: no están en la grilla manual y el horario no choca.",
+      "ciclo": "Semana de Cine Latinoamericano",
+      "desde": "2026-12-02", "hasta": "2026-12-06",
+      "cines": ["Cacodelphia", "Cineclub Florida", "Arthaus", "Museo del Cine"]
     }
   ]
 }

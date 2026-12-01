@@ -15,7 +15,7 @@ assert "Espacio INCAA Morón" in salas
 
 grupo = re.search(r"const SALAS_OTRAS = new Set\(\[(.*?)\]\)", html, re.S).group(1)
 otras = re.findall(r"'([^']+)'", grupo)
-assert len(otras) == 3, otras
+assert len(otras) == 4, otras
 for sala in otras:
     assert sala in direcciones, f"{sala} no tiene dirección"
     assert f'data-cine="{sala}"' not in html, f"{sala} no debe tener chip propio"
