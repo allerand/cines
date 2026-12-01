@@ -1,8 +1,8 @@
 {
- "fecha": "2026-11-24",
- "generado": "2026-11-24T00:15:26",
- "veredicto": "🔴 Hay 18 cosas para mirar, 7 nuevas",
- "contexto": "Datos de hace 10 h. Buenos Aires: 45 salas y 3.083 funciones. Madrid: 14 salas y 742 funciones.",
+ "fecha": "2026-12-01",
+ "generado": "2026-12-01T02:57:42",
+ "veredicto": "🔴 Hay 21 cosas para mirar, 11 nuevas",
+ "contexto": "Datos de hace 12 h. Buenos Aires: 31 salas y 3.521 funciones. Madrid: 14 salas y 793 funciones.",
  "hallazgos": [
   {
    "id": "frescura/-/workflow-fallas/Post to Instagram",
@@ -11,45 +11,57 @@
    "ciudad": "",
    "cine": "Post to Instagram",
    "regla": "workflow-fallas",
-   "msg": "**Post to Instagram** (workflow): fallaron 3 de 34 corridas de la semana, la última el 23/11.",
+   "msg": "**Post to Instagram** (workflow): fallaron 1 de 35 corridas de la semana, la última el 27/11.",
    "desde": "2026-11-18",
-   "nuevo": true,
+   "nuevo": false,
    "ejemplos": []
   },
   {
-   "id": "fuentes/ba/faltantes/Sala Lúcida",
-   "sev": "ERROR",
-   "agente": "fuentes",
-   "ciudad": "ba",
-   "cine": "Sala Lúcida",
-   "regla": "faltantes",
-   "msg": "la fuente publica 22 ítems en la listing y nosotros tenemos 7 película(s). Puede estar faltando programación.",
-   "desde": "2026-11-24",
-   "nuevo": true,
-   "ejemplos": []
-  },
-  {
-   "id": "fuentes/ba/scraper-avisa/Casa del Bicentenario",
+   "id": "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora",
    "sev": "AVISO",
    "agente": "fuentes",
    "ciudad": "ba",
-   "cine": "Casa del Bicentenario",
+   "cine": "Cinema Club Lomas de Zamora",
    "regla": "scraper-avisa",
-   "msg": "**Casa del Bicentenario** publica 7 funciones, pero su scraper avisa: el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json.",
-   "desde": "2026-11-16",
-   "nuevo": false,
+   "msg": "**Cinema Club Lomas de Zamora** publica 6 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper no conoce: sin lugar.",
+   "desde": "2026-11-26",
+   "nuevo": true,
    "ejemplos": []
   },
   {
-   "id": "fuentes/ba/de-cache/CCK",
-   "sev": "ERROR",
+   "id": "fuentes/ba/scraper-avisa/Cinema Club Palermo",
+   "sev": "AVISO",
    "agente": "fuentes",
    "ciudad": "ba",
-   "cine": "CCK",
-   "regla": "de-cache",
-   "msg": "publica 5 funciones pero su fuente no contesta hace 10 días: no se pudo leer palaciolibertad.gob.ar/cine/. Lo que se ve es lo último bueno, y se vacía solo a medida que pasan las fechas.",
-   "desde": "2026-11-16",
-   "nuevo": false,
+   "cine": "Cinema Club Palermo",
+   "regla": "scraper-avisa",
+   "msg": "**Cinema Club Palermo** publica 6 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper no conoce: sin lugar.",
+   "desde": "2026-11-26",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/floja/Centro Cultural 25 de Mayo",
+   "sev": "AVISO",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "Centro Cultural 25 de Mayo",
+   "regla": "floja",
+   "msg": "**Centro Cultural 25 de Mayo** está por debajo de lo habitual: 3 funciones de 3 películas, contra ~8 de siempre.",
+   "desde": "2026-11-29",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/scraper-avisa/Cinema Club Recoleta",
+   "sev": "AVISO",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "Cinema Club Recoleta",
+   "regla": "scraper-avisa",
+   "msg": "**Cinema Club Recoleta** publica 3 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper no conoce: sin lugar.",
+   "desde": "2026-11-26",
+   "nuevo": true,
    "ejemplos": []
   },
   {
@@ -59,56 +71,68 @@
    "ciudad": "ba",
    "cine": "Centro Cultural Borges",
    "regla": "de-cache",
-   "msg": "publica 5 funciones pero su fuente no contesta hace 10 días: la API no contesta; se publica el caché de la última corrida buena. Lo que se ve es lo último bueno, y se vacía solo a medida que pasan las fechas.",
+   "msg": "publica 2 funciones pero su fuente no contesta hace 17 días: la API no contesta; se publica el caché de la última corrida buena. Lo que se ve es lo último bueno, y se vacía solo a medida que pasan las fechas.",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": []
   },
   {
-   "id": "fuentes/ba/floja/Centro Cultural Borges",
-   "sev": "AVISO",
-   "agente": "fuentes",
-   "ciudad": "ba",
-   "cine": "Centro Cultural Borges",
-   "regla": "floja",
-   "msg": "**Centro Cultural Borges** está por debajo de lo habitual: 5 funciones de 5 películas, contra ~14 de siempre.",
-   "desde": "2026-11-24",
-   "nuevo": true,
-   "ejemplos": []
-  },
-  {
-   "id": "fuentes/ba/faltantes/Espacio INCAA Morón",
-   "sev": "ERROR",
-   "agente": "fuentes",
-   "ciudad": "ba",
-   "cine": "Espacio INCAA Morón",
-   "regla": "faltantes",
-   "msg": "la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
-   "desde": "2026-11-24",
-   "nuevo": true,
-   "ejemplos": []
-  },
-  {
-   "id": "fuentes/ba/floja/La Tomada",
-   "sev": "AVISO",
-   "agente": "fuentes",
-   "ciudad": "ba",
-   "cine": "La Tomada",
-   "regla": "floja",
-   "msg": "**La Tomada** está por debajo de lo habitual: 3 funciones de 3 películas, contra ~17 de siempre.",
-   "desde": "2026-11-24",
-   "nuevo": true,
-   "ejemplos": []
-  },
-  {
-   "id": "fuentes/ba/floja/Arthaus",
+   "id": "fuentes/ba/sin-funciones/Arthaus",
    "sev": "AVISO",
    "agente": "fuentes",
    "ciudad": "ba",
    "cine": "Arthaus",
-   "regla": "floja",
-   "msg": "**Arthaus** está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
-   "desde": "2026-11-24",
+   "regla": "sin-funciones",
+   "msg": "**Arthaus** lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya programado.",
+   "desde": "2026-12-01",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/sin-funciones/Bellas Artes",
+   "sev": "AVISO",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "Bellas Artes",
+   "regla": "sin-funciones",
+   "msg": "**Bellas Artes** lleva 2 días sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya programado.",
+   "desde": "2026-11-29",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/sin-funciones/Biblioteca Nacional",
+   "sev": "ERROR",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "Biblioteca Nacional",
+   "regla": "sin-funciones",
+   "msg": "lleva 2 días sin ninguna función (traía ~2 por día), pero la fuente publica 2 ítems en la listing. El scraper se rompió.",
+   "desde": "2026-11-29",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/sin-funciones/CCK",
+   "sev": "ERROR",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "CCK",
+   "regla": "sin-funciones",
+   "msg": "lleva 1 día sin ninguna función (traía ~5 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No es el parser: es acceso al sitio. Revisá que el proxy de scraping siga vivo.",
+   "desde": "2026-12-01",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/sin-funciones/CEA",
+   "sev": "AVISO",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "CEA",
+   "regla": "sin-funciones",
+   "msg": "**CEA** lleva 1 día sin ninguna función (traía ~3 por día); entra y sale del cero seguido, puede que no haya programado.",
+   "desde": "2026-12-01",
    "nuevo": true,
    "ejemplos": []
   },
@@ -119,9 +143,33 @@
    "ciudad": "ba",
    "cine": "Centro Cultural de la Cooperación",
    "regla": "sin-funciones",
-   "msg": "lleva 5 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+   "msg": "lleva 12 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
    "desde": "2026-11-16",
    "nuevo": false,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/sin-funciones/Cineclub Turdera",
+   "sev": "ERROR",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "Cineclub Turdera",
+   "regla": "sin-funciones",
+   "msg": "lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+   "desde": "2026-11-28",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/sin-funciones/Club Lucero",
+   "sev": "ERROR",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "Club Lucero",
+   "regla": "sin-funciones",
+   "msg": "lleva 3 días sin ninguna función (traía ~6 por día), pero la fuente publica 1 entradas por venir en la agenda de la portada. El scraper se rompió.",
+   "desde": "2026-11-28",
+   "nuevo": true,
    "ejemplos": []
   },
   {
@@ -131,23 +179,51 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "horizonte",
-   "msg": "Se quedan sin programación entre hoy y mañana: Lumiton (hasta el 25/11; suele tener ~16 días por delante). Si su web ya publicó lo que sigue, el scraper no lo está viendo.",
+   "msg": "Se quedan sin programación entre hoy y mañana: Cine Gaumont (hasta el 2/12; suele tener ~6 días por delante). Si su web ya publicó lo que sigue, el scraper no lo está viendo.",
    "desde": "2026-11-17",
    "nuevo": false,
    "ejemplos": []
   },
   {
-   "id": "categorias/ba/titulo-parece-ciclo/Cine Gaumont",
+   "id": "categorias/ba/titulo-parece-ciclo/Cacodelphia",
    "sev": "ERROR",
    "agente": "categorias",
    "ciudad": "ba",
-   "cine": "Cine Gaumont",
+   "cine": "Cacodelphia",
    "regla": "titulo-parece-ciclo",
-   "msg": "hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso, 7 funciones). Confirmar contra la fuente si es una película; si es un ciclo, cargar sus películas una por una. Por ejemplo: 26/11 19:00: «41° Festival Internacional MDQ en Gaumont - BORGES AND ME»",
-   "desde": "2026-11-20",
+   "msg": "hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar contra la fuente si es una película; si es un ciclo, cargar sus películas una por una. Por ejemplo: 02/12 20:00: «7 Semana de Cine Latinoamericano»",
+   "desde": "2026-11-25",
    "nuevo": true,
    "ejemplos": [
-    "26/11 19:00: «41° Festival Internacional MDQ en Gaumont - BORGES AND ME»"
+    "02/12 20:00: «7 Semana de Cine Latinoamericano»"
+   ]
+  },
+  {
+   "id": "categorias/ba/titulo-parece-ciclo/Centro Cultural 25 de Mayo",
+   "sev": "ERROR",
+   "agente": "categorias",
+   "ciudad": "ba",
+   "cine": "Centro Cultural 25 de Mayo",
+   "regla": "titulo-parece-ciclo",
+   "msg": "hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar contra la fuente si es una película; si es un ciclo, cargar sus películas una por una. Por ejemplo: 04/12 21:30: «10° Semana de Sitges en Buenos Aires»",
+   "desde": "2026-11-28",
+   "nuevo": true,
+   "ejemplos": [
+    "04/12 21:30: «10° Semana de Sitges en Buenos Aires»"
+   ]
+  },
+  {
+   "id": "categorias/ba/titulo-parece-ciclo/Filo Cine",
+   "sev": "ERROR",
+   "agente": "categorias",
+   "ciudad": "ba",
+   "cine": "Filo Cine",
+   "regla": "titulo-parece-ciclo",
+   "msg": "hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar contra la fuente si es una película; si es un ciclo, cargar sus películas una por una. Por ejemplo: 04/12 18:00: «3º Festival Internacional Cámara Corporizada – Selección CINEFILO»",
+   "desde": "2026-11-26",
+   "nuevo": true,
+   "ejemplos": [
+    "04/12 18:00: «3º Festival Internacional Cámara Corporizada – Selección CINEFILO»"
    ]
   },
   {
@@ -157,12 +233,11 @@
    "ciudad": "ba",
    "cine": "Centro Cultural 25 de Mayo",
    "regla": "titulo-con-director",
-   "msg": "el título trae al director pegado (2 casos). El scraper tiene que partirlo: sin eso no encuentra la ficha. Por ejemplo: 01/12 18:00: «El príncipe de Nanawa de Clarisa Navas»; 03/12 19:00: «Encuentro con un Buda (Meeting the Buddha) de Marta György-Kessler»",
+   "msg": "el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha. Por ejemplo: 03/12 19:00: «Encuentro con el Buda (Meeting the Buddha) de Marta György-Kessler»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "01/12 18:00: «El príncipe de Nanawa de Clarisa Navas»",
-    "03/12 19:00: «Encuentro con un Buda (Meeting the Buddha) de Marta György-Kessler»"
+    "03/12 19:00: «Encuentro con el Buda (Meeting the Buddha) de Marta György-Kessler»"
    ]
   },
   {
@@ -172,12 +247,11 @@
    "ciudad": "ba",
    "cine": "Filo Cine",
    "regla": "ciclo-es-genero",
-   "msg": "la columna Ciclo trae el género de la película (2 casos, 5 funciones). El género no es un ciclo: va vacío o con el ciclo de verdad. Por ejemplo: «Documental» («¡ABRAN LOS ARCHIVOS! Proyección de cortometrajes del colectivo Antes Muerto Cine»); «Ficción» («Movimiento»)",
+   "msg": "la columna Ciclo trae el género de la película (1 caso, 5 funciones). El género no es un ciclo: va vacío o con el ciclo de verdad. Por ejemplo: «Documental» («López, el hombre que desapareció dos veces»)",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "«Documental» («¡ABRAN LOS ARCHIVOS! Proyección de cortometrajes del colectivo Antes Muerto Cine»)",
-    "«Ficción» («Movimiento»)"
+    "«Documental» («López, el hombre que desapareció dos veces»)"
    ]
   },
   {
@@ -187,11 +261,40 @@
    "ciudad": "ba",
    "cine": "Amorina",
    "regla": "ciclo-es-tipo",
-   "msg": "la columna Ciclo trae el tipo de actividad («Cine») (1 caso, 6 funciones). No es un ciclo: va vacío. Por ejemplo: «Cine» («Twin Peaks»)",
+   "msg": "la columna Ciclo trae el tipo de actividad («Cine») (1 caso, 2 funciones). No es un ciclo: va vacío. Por ejemplo: «Cine» («Twin Peaks»)",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
     "«Cine» («Twin Peaks»)"
+   ]
+  },
+  {
+   "id": "categorias/ba/ciclo-es-tipo/Biblioteca del Congreso",
+   "sev": "ERROR",
+   "agente": "categorias",
+   "ciudad": "ba",
+   "cine": "Biblioteca del Congreso",
+   "regla": "ciclo-es-tipo",
+   "msg": "la columna Ciclo trae el tipo de actividad («Cine») (1 caso). No es un ciclo: va vacío. Por ejemplo: «Eventos» («Ensayo sobre la vejez: proyección y conversatorio»)",
+   "desde": "2026-11-27",
+   "nuevo": true,
+   "ejemplos": [
+    "«Eventos» («Ensayo sobre la vejez: proyección y conversatorio»)"
+   ]
+  },
+  {
+   "id": "categorias/ba/titulo-quizas-con-director/-",
+   "sev": "AVISO",
+   "agente": "categorias",
+   "ciudad": "ba",
+   "cine": "",
+   "regla": "titulo-quizas-con-director",
+   "msg": "Títulos que quizás traen al director pegado (terminan en «de Nombre Apellido») (2 casos) en Cacodelphia, Centro Cultural 25 de Mayo. Mirar la fuente. Por ejemplo: 01/12 18:00: «El príncipe de Nanawa de Clarisa Navas»; 02/12 20:00: «7 Semana de Cine Latinoamericano»",
+   "desde": "2026-11-25",
+   "nuevo": true,
+   "ejemplos": [
+    "Centro Cultural 25 de Mayo: 01/12 18:00: «El príncipe de Nanawa de Clarisa Navas»",
+    "Cacodelphia: 02/12 20:00: «7 Semana de Cine Latinoamericano»"
    ]
   },
   {
@@ -201,41 +304,13 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "titulo-con-etiqueta",
-   "msg": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Cine York. Limpiar en el scraper. Por ejemplo: 25/11 20:30: «Vladimir en Buenos Aires en 35 Mm»",
+   "msg": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (3 casos) en Cinema Club Lomas de Zamora, Cinema Club Palermo, Cinema Club Recoleta. Limpiar en el scraper. Por ejemplo: 02/12 20:00: «Coraline - Doblada»; 02/12 20:00: «Coraline - Doblada»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Cine York: 25/11 20:30: «Vladimir en Buenos Aires en 35 Mm»"
-   ]
-  },
-  {
-   "id": "categorias/ba/titulo-gritado/-",
-   "sev": "AVISO",
-   "agente": "categorias",
-   "ciudad": "ba",
-   "cine": "",
-   "regla": "titulo-gritado",
-   "msg": "Títulos con un tramo en mayúsculas (3 casos, 9 funciones) en Bellas Artes, Cine Gaumont, Filo Cine. Pasarlos por run._fix_caps. Por ejemplo: 24/11 18:00: «¡ABRAN LOS ARCHIVOS! Proyección de cortometrajes del colectivo Antes Muerto Cine»; 26/11 19:00: «41° Festival Internacional MDQ en Gaumont - BORGES AND ME»",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": [
-    "Filo Cine: 24/11 18:00: «¡ABRAN LOS ARCHIVOS! Proyección de cortometrajes del colectivo Antes Muerto Cine»",
-    "Cine Gaumont: 26/11 19:00: «41° Festival Internacional MDQ en Gaumont - BORGES AND ME»",
-    "Bellas Artes: 27/11 18:00: «Dignity (ΜΕ ΑΞΙΟΠΡΕΠΕΙΑ)»"
-   ]
-  },
-  {
-   "id": "categorias/ba/ciclo-mal-escrito/-",
-   "sev": "AVISO",
-   "agente": "categorias",
-   "ciudad": "ba",
-   "cine": "",
-   "regla": "ciclo-mal-escrito",
-   "msg": "Ciclos con la puntuación rota (1 caso, 2 funciones) en CCK. Arreglar la escritura en el scraper. Por ejemplo: «Miradas contemporáneas:Luis Ortega / Federico Luis»",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": [
-    "CCK: «Miradas contemporáneas:Luis Ortega / Federico Luis»"
+    "Cinema Club Recoleta: 02/12 20:00: «Coraline - Doblada»",
+    "Cinema Club Lomas de Zamora: 02/12 20:00: «Coraline - Doblada»",
+    "Cinema Club Palermo: 06/12 20:00: «Coraline - Doblada»"
    ]
   },
   {
@@ -245,41 +320,55 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "director-relleno",
-   "msg": "Directores de relleno («Desconocido», «Varios») (2 casos, 7 funciones) en Atlas Caballito, Hasta Trilce. Mejor vacío. Por ejemplo: «Película sorpresa»: «Desconocido»; «Yumemonogatari: The living Dragon»: «Varios directores»",
+   "msg": "Directores de relleno («Desconocido», «Varios») (1 caso, 4 funciones) en Hasta Trilce. Mejor vacío. Por ejemplo: «Película sorpresa»: «Desconocido»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Hasta Trilce: «Película sorpresa»: «Desconocido»",
-    "Atlas Caballito: «Yumemonogatari: The living Dragon»: «Varios directores»"
+    "Hasta Trilce: «Película sorpresa»: «Desconocido»"
    ]
   },
   {
-   "id": "categorias/ba/director-con-numeros/-",
-   "sev": "AVISO",
-   "agente": "categorias",
-   "ciudad": "ba",
-   "cine": "",
-   "regla": "director-con-numeros",
-   "msg": "Directores con años o duraciones adentro (2 casos) en Sala Lúcida (2). El scraper leyó la ficha entera. Por ejemplo: «Artacho Jurado, Sinfonia de un Arquitecto»: «Teresa Eça y Pedro Gorski - Brasil - 82 min - 2026»; «La Ricarda, Melodia de una Casa»: «Morrosko Vila-San-Juan - España - 70 min - 2026»",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": [
-    "Sala Lúcida: «Artacho Jurado, Sinfonia de un Arquitecto»: «Teresa Eça y Pedro Gorski - Brasil - 82 min - 2026»",
-    "Sala Lúcida: «La Ricarda, Melodia de una Casa»: «Morrosko Vila-San-Juan - España - 70 min - 2026»"
-   ]
-  },
-  {
-   "id": "fichas/ba/director-que-no-es-un-nombre/-",
-   "sev": "AVISO",
+   "id": "fichas/ba/titulo-que-son-varias-peliculas/Centro Cultural Recoleta",
+   "sev": "ERROR",
    "agente": "fichas",
    "ciudad": "ba",
-   "cine": "",
-   "regla": "director-que-no-es-un-nombre",
-   "msg": "Director que no es un nombre: Sala Lúcida ×2. Ejemplo (Sala Lúcida): Artacho Jurado, Sinfonia de un Arquitecto: 'Teresa Eça y Pedro Gorski - Brasil - 82 min - 2026'",
-   "desde": "2026-11-24",
+   "cine": "Centro Cultural Recoleta",
+   "regla": "titulo-que-son-varias-peliculas",
+   "msg": "hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean contra la fuente ni contra Letterboxd y quedan sin director, año ni link. Hay que desagregarlas en una fila por película (×5). Ejemplo: 'El campo en mí + Proyección del cortometraje Extraordinaria'",
+   "desde": "2026-11-28",
    "nuevo": true,
    "ejemplos": [
-    "Sala Lúcida: Artacho Jurado, Sinfonia de un Arquitecto: 'Teresa Eça y Pedro Gorski - Brasil - 82 min - 2026'"
+    "'El campo en mí + Proyección del cortometraje Extraordinaria'",
+    "'El campo en mí + Proyección del cortometraje Extraordinaria'",
+    "'El campo en mí + Proyección del cortometraje Extraordinaria'"
+   ]
+  },
+  {
+   "id": "fichas/ba/titulo-con-copete-pegado/Cine York",
+   "sev": "ERROR",
+   "agente": "fichas",
+   "ciudad": "ba",
+   "cine": "Cine York",
+   "regla": "titulo-con-copete-pegado",
+   "msg": "el título en realidad es el copete del ciclo o una actividad, no una película. Ejemplo: 'La Hora de los Hornos: Notas y Testimonios sobre el Neocolonialismo, la Violencia y la Liberación'",
+   "desde": "2026-11-26",
+   "nuevo": true,
+   "ejemplos": [
+    "'La Hora de los Hornos: Notas y Testimonios sobre el Neocolonialismo, la Violencia y la Liberación'"
+   ]
+  },
+  {
+   "id": "fichas/ba/titulo-que-son-varias-peliculas/Biblioteca del Congreso",
+   "sev": "ERROR",
+   "agente": "fichas",
+   "ciudad": "ba",
+   "cine": "Biblioteca del Congreso",
+   "regla": "titulo-que-son-varias-peliculas",
+   "msg": "hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean contra la fuente ni contra Letterboxd y quedan sin director, año ni link. Hay que desagregarlas en una fila por película. Ejemplo: 'Ensayo sobre la vejez: proyección y conversatorio'",
+   "desde": "2026-11-27",
+   "nuevo": true,
+   "ejemplos": [
+    "'Ensayo sobre la vejez: proyección y conversatorio'"
    ]
   },
   {
@@ -289,14 +378,11 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "dos-titulos-en-el-mismo-horario",
-   "msg": "Dos títulos en el mismo horario: Atlas Caballito ×23, Cacodelphia ×1, Espacio INCAA Morón ×1, MALBA ×1. Ejemplo (Atlas Caballito): 2026-11-24 16:00: 'Juego maldito' vs 'Jingle Hell'",
+   "msg": "Dos títulos en el mismo horario: Cine York ×4. Ejemplo (Cine York): 2026-12-16 18:00: 'Si Yo Fuera el Invierno Mismo' vs 'Juego Vivo'",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Atlas Caballito: 2026-11-24 16:00: 'Juego maldito' vs 'Jingle Hell'",
-    "Cacodelphia: 2026-11-26 19:00: 'Plata Quemada' vs 'Los Nadadores'",
-    "Espacio INCAA Morón: 2026-11-27 20:00: 'El tren fluvial' vs 'Neyen Mapu, el llamado del Lanin'",
-    "MALBA: 2026-11-27 20:30: 'Orar Orbil & viceversa' vs 'Machado'"
+    "Cine York: 2026-12-16 18:00: 'Si Yo Fuera el Invierno Mismo' vs 'Juego Vivo'"
    ]
   },
   {
@@ -306,11 +392,11 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "sin-link-de-entradas",
-   "msg": "Sin link de entradas: Sala Lugones ×19. Ejemplo (Sala Lugones): El pecado de Cluny Brown",
+   "msg": "Sin link de entradas: Sala Lugones ×18. Ejemplo (Sala Lugones): Los Arcos Dorados de Olinda",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Sala Lugones: El pecado de Cluny Brown"
+    "Sala Lugones: Los Arcos Dorados de Olinda"
    ]
   },
   {
@@ -320,7 +406,7 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "sin-director",
-   "msg": "6 funciones sin director: CEA (1/1), La Tomada (3/3), Lumiton (1/1), Museo del Cine (1/1).",
+   "msg": "3 funciones sin director: Centro Cultural 25 de Mayo (3/3).",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": []
@@ -332,7 +418,7 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "sin-letterboxd",
-   "msg": "18 funciones sin link de Letterboxd: CEA (1/1), Casa del Bicentenario (6/7), Hasta Trilce (6/6), La Tomada (3/3), Lumiton (1/1), Museo del Cine (1/1).",
+   "msg": "8 funciones sin link de Letterboxd: Centro Cultural 25 de Mayo (2/3), Hasta Trilce (4/4), Lumiton (2/2).",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": []
@@ -344,13 +430,15 @@
    "ciudad": "ba",
    "cine": "",
    "regla": "sin-ningun-dato",
-   "msg": "3 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas. Filo Cine: «¡ABRAN LOS ARCHIVOS! Proyección de cortometrajes del colectivo Antes Muerto Cine»; Lumiton: «Lo Queer en el Cine de Oro Argentino»; Centro Cultural Borges: «ALIENTO - 10 años del Programa de Cine UTDT».",
+   "msg": "5 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas. Centro Cultural Recoleta: «El campo en mí + Proyección del cortometraje Extraordinaria», «La fiesta inolvidable» y 1 más; Biblioteca del Congreso: «Ensayo sobre la vejez: proyección y conversatorio»; Lumiton: «Jane Austen en el Cine: Segundas Impresiones».",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Filo Cine: ¡ABRAN LOS ARCHIVOS! Proyección de cortometrajes del colectivo Antes Muerto Cine",
-    "Lumiton: Lo Queer en el Cine de Oro Argentino",
-    "Centro Cultural Borges: ALIENTO - 10 años del Programa de Cine UTDT"
+    "Centro Cultural Recoleta: El campo en mí + Proyección del cortometraje Extraordinaria",
+    "Centro Cultural Recoleta: La fiesta inolvidable",
+    "Centro Cultural Recoleta: Película sorpresa",
+    "Biblioteca del Congreso: Ensayo sobre la vejez: proyección y conversatorio",
+    "Lumiton: Jane Austen en el Cine: Segundas Impresiones"
    ]
   },
   {
@@ -360,7 +448,7 @@
    "ciudad": "madrid",
    "cine": "Cines Ideal",
    "regla": "de-cache",
-   "msg": "publica 210 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera (¿Cloudflare?). Lo que se ve es lo último bueno, y se vacía solo a medida que pasan las fechas.",
+   "msg": "publica 178 funciones pero su fuente no contesta hace 4 días: yelmocines.es no devolvió la cartelera (¿Cloudflare?). Lo que se ve es lo último bueno, y se vacía solo a medida que pasan las fechas.",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": []
@@ -372,29 +460,16 @@
    "ciudad": "madrid",
    "cine": "Cineteca Madrid",
    "regla": "titulo-con-ciclo",
-   "msg": "el título trae el ciclo pegado adelante (3 casos). El scraper tiene que partirlo: el ciclo a su columna y el título solo. Por ejemplo: 12/12 11:30: «El personaje animado: Taller para familias»; 12/12 16:00: «El personaje animado: Taller dirigido a adultos»; 13/12 11:00: «El personaje animado: Taller para jóvenes»",
+   "msg": "el título trae el ciclo pegado adelante (6 casos). El scraper tiene que partirlo: el ciclo a su columna y el título solo. Por ejemplo: 01/12 19:00: «Sección Oficial Fescimed 2026 - Sesión 1»; 02/12 19:00: «Sección Oficial Fescimed 2026 - Sesión 2»; 03/12 19:00: «Sección Oficial Fescimed 2026 - Sesión 3»",
    "desde": "2026-11-19",
-   "nuevo": true,
+   "nuevo": false,
    "ejemplos": [
+    "01/12 19:00: «Sección Oficial Fescimed 2026 - Sesión 1»",
+    "02/12 19:00: «Sección Oficial Fescimed 2026 - Sesión 2»",
+    "03/12 19:00: «Sección Oficial Fescimed 2026 - Sesión 3»",
     "12/12 11:30: «El personaje animado: Taller para familias»",
     "12/12 16:00: «El personaje animado: Taller dirigido a adultos»",
     "13/12 11:00: «El personaje animado: Taller para jóvenes»"
-   ]
-  },
-  {
-   "id": "categorias/madrid/titulo-con-ciclo/Embajadores Ercilla",
-   "sev": "ERROR",
-   "agente": "categorias",
-   "ciudad": "madrid",
-   "cine": "Embajadores Ercilla",
-   "regla": "titulo-con-ciclo",
-   "msg": "el título trae el ciclo pegado adelante (3 casos). El scraper tiene que partirlo: el ciclo a su columna y el título solo. Por ejemplo: 24/11 20:15: «Universo Villenueve: Incendies»; 01/12 20:15: «Universo Villenueve: La llegada»; 08/12 20:15: «Universo Villenueve: Prisioneros»",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": [
-    "24/11 20:15: «Universo Villenueve: Incendies»",
-    "01/12 20:15: «Universo Villenueve: La llegada»",
-    "08/12 20:15: «Universo Villenueve: Prisioneros»"
    ]
   },
   {
@@ -404,14 +479,10 @@
    "ciudad": "madrid",
    "cine": "Embajadores Glorieta",
    "regla": "titulo-con-ciclo",
-   "msg": "el título trae el ciclo pegado adelante (7 casos). El scraper tiene que partirlo: el ciclo a su columna y el título solo. Por ejemplo: 24/11 17:45: «Ciclo de Cine Peruano: Reinas»; 25/11 17:45: «Ciclo de Cine Peruano: Yana Wara»; 26/11 17:45: «Ciclo de Cine Peruano: Manco Cápac»",
+   "msg": "el título trae el ciclo pegado adelante (3 casos). El scraper tiene que partirlo: el ciclo a su columna y el título solo. Por ejemplo: 07/12 12:00: «Palestina en pantalla: Pon tu alma en la mano y anda»; 14/12 20:00: «Palestina en pantalla: Vals con Bashir»; 21/12 20:00: «Palestina en pantalla: No Other Land»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "24/11 17:45: «Ciclo de Cine Peruano: Reinas»",
-    "25/11 17:45: «Ciclo de Cine Peruano: Yana Wara»",
-    "26/11 17:45: «Ciclo de Cine Peruano: Manco Cápac»",
-    "27/11 17:45: «Ciclo de Cine Peruano: Wiñaypacha»",
     "07/12 12:00: «Palestina en pantalla: Pon tu alma en la mano y anda»",
     "14/12 20:00: «Palestina en pantalla: Vals con Bashir»",
     "21/12 20:00: «Palestina en pantalla: No Other Land»"
@@ -424,25 +495,11 @@
    "ciudad": "madrid",
    "cine": "Golem Madrid",
    "regla": "titulo-con-ciclo",
-   "msg": "el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y el título solo. Por ejemplo: 26/11 19:00: «XXVII Ciclo de cine foro: Soulèvements»",
+   "msg": "el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y el título solo. Por ejemplo: 03/12 19:00: «XXVII Ciclo de cine foro: Una joven prometedora»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "26/11 19:00: «XXVII Ciclo de cine foro: Soulèvements»"
-   ]
-  },
-  {
-   "id": "categorias/madrid/titulo-con-director/Artistic Metropol",
-   "sev": "ERROR",
-   "agente": "categorias",
-   "ciudad": "madrid",
-   "cine": "Artistic Metropol",
-   "regla": "titulo-con-director",
-   "msg": "el título trae al director pegado (1 caso, 2 funciones). El scraper tiene que partirlo: sin eso no encuentra la ficha. Por ejemplo: 24/11 16:00: «Noche y día, de Virginia Woolf»",
-   "desde": "2026-11-20",
-   "nuevo": true,
-   "ejemplos": [
-    "24/11 16:00: «Noche y día, de Virginia Woolf»"
+    "03/12 19:00: «XXVII Ciclo de cine foro: Una joven prometedora»"
    ]
   },
   {
@@ -452,25 +509,11 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "titulo-con-etiqueta",
-   "msg": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Artistic Metropol. Limpiar en el scraper. Por ejemplo: 26/11 12:00: «VIRGINIA WOOLF: NOCHE Y DÍA V.O.S.E. Sesión Teta»",
+   "msg": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Artistic Metropol. Limpiar en el scraper. Por ejemplo: 02/12 12:00: «ROSE V.O.S.E. Sesión Teta»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Artistic Metropol: 26/11 12:00: «VIRGINIA WOOLF: NOCHE Y DÍA V.O.S.E. Sesión Teta»"
-   ]
-  },
-  {
-   "id": "categorias/madrid/titulo-con-ficha/-",
-   "sev": "AVISO",
-   "agente": "categorias",
-   "ciudad": "madrid",
-   "cine": "",
-   "regla": "titulo-con-ficha",
-   "msg": "Títulos con el año o la duración pegados (1 caso) en Cines Ideal. Limpiar en el scraper. Por ejemplo: 24/11 21:30: «Dune (1984) - Reestreno»",
-   "desde": "2026-11-21",
-   "nuevo": true,
-   "ejemplos": [
-    "Cines Ideal: 24/11 21:30: «Dune (1984) - Reestreno»"
+    "Artistic Metropol: 02/12 12:00: «ROSE V.O.S.E. Sesión Teta»"
    ]
   },
   {
@@ -480,12 +523,26 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "titulo-gritado",
-   "msg": "Títulos con un tramo en mayúsculas (2 casos, 3 funciones) en Artistic Metropol (2). Pasarlos por run._fix_caps. Por ejemplo: 24/11 20:00: «ESTUDIOS DE CINE Noviembre 2026 con Alejandro Mucientes»; 26/11 12:00: «VIRGINIA WOOLF: NOCHE Y DÍA V.O.S.E. Sesión Teta»",
+   "msg": "Títulos con un tramo en mayúsculas (2 casos, 5 funciones) en Artistic Metropol (2). Pasarlos por run._fix_caps. Por ejemplo: 01/12 20:00: «ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes»; 02/12 12:00: «ROSE V.O.S.E. Sesión Teta»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Artistic Metropol: 24/11 20:00: «ESTUDIOS DE CINE Noviembre 2026 con Alejandro Mucientes»",
-    "Artistic Metropol: 26/11 12:00: «VIRGINIA WOOLF: NOCHE Y DÍA V.O.S.E. Sesión Teta»"
+    "Artistic Metropol: 01/12 20:00: «ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes»",
+    "Artistic Metropol: 02/12 12:00: «ROSE V.O.S.E. Sesión Teta»"
+   ]
+  },
+  {
+   "id": "categorias/madrid/ciclo-escrito-distinto/-",
+   "sev": "AVISO",
+   "agente": "categorias",
+   "ciudad": "madrid",
+   "cine": "",
+   "regla": "ciclo-escrito-distinto",
+   "msg": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la escritura. Por ejemplo: «El Presente en Escena. Cine Argentino del Siglo XXI» y «El presente en escena. Cine argentino del siglo XXI»",
+   "desde": "2026-11-28",
+   "nuevo": true,
+   "ejemplos": [
+    "Cine Doré: «El Presente en Escena. Cine Argentino del Siglo XXI» y «El presente en escena. Cine argentino del siglo XXI»"
    ]
   },
   {
@@ -495,27 +552,11 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "director-relleno",
-   "msg": "Directores de relleno («Desconocido», «Varios») (3 casos, 5 funciones) en Cineteca Madrid (3). Mejor vacío. Por ejemplo: «CIMA Proyecta: 25-N Cortos contra las violencias»: «Varias autoras»; «Escáner - Sesión de cortometrajes»: «Varios autores»",
+   "msg": "Directores de relleno («Desconocido», «Varios») (1 caso, 2 funciones) en Cineteca Madrid. Mejor vacío. Por ejemplo: «Colores primarios»: «Varios autores»",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Cineteca Madrid: «CIMA Proyecta: 25-N Cortos contra las violencias»: «Varias autoras»",
-    "Cineteca Madrid: «Escáner - Sesión de cortometrajes»: «Varios autores»",
-    "Cineteca Madrid: «Le vertige + Unidentified Nonflying Objects (UNO)»: «Varios directores»"
-   ]
-  },
-  {
-   "id": "categorias/madrid/director-con-de/-",
-   "sev": "AVISO",
-   "agente": "categorias",
-   "ciudad": "madrid",
-   "cine": "",
-   "regla": "director-con-de",
-   "msg": "Directores que empiezan con «de» (1 caso) en Embajadores Glorieta. Limpiar en el scraper. Por ejemplo: «Ciclo de Cine Peruano: Reinas»: «de Klaudia Reynicke, Diego Vega»",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": [
-    "Embajadores Glorieta: «Ciclo de Cine Peruano: Reinas»: «de Klaudia Reynicke, Diego Vega»"
+    "Cineteca Madrid: «Colores primarios»: «Varios autores»"
    ]
   },
   {
@@ -525,13 +566,13 @@
    "ciudad": "madrid",
    "cine": "Cineteca Madrid",
    "regla": "titulo-con-copete-pegado",
-   "msg": "el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España'",
+   "msg": "el título en realidad es el copete del ciclo o una actividad, no una película (×7). Ejemplo: 'Presentación de las Residencias de Cine 2026 (Centro residencias artísticas/Cineteca)'",
    "desde": "2026-11-18",
-   "nuevo": true,
+   "nuevo": false,
    "ejemplos": [
+    "'Presentación de las Residencias de Cine 2026 (Centro residencias artísticas/Cineteca)'",
     "'Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España'",
-    "'Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España'",
-    "'Sostener el ruido. Estrategias para el apoyo y la difusión del arte sonoro y las músicas experimentales en España'"
+    "'Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España'"
    ]
   },
   {
@@ -541,19 +582,19 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "dos-titulos-en-el-mismo-horario",
-   "msg": "Dos títulos en el mismo horario: Cines Princesa ×48, Golem Madrid ×17, Renoir Plaza de España ×17, Cines Ideal ×12, Artistic Metropol ×5, Cineteca Madrid ×5, Renoir Retiro ×5, Embajadores Ercilla ×4, Embajadores Glorieta ×2. Ejemplo (Cines Princesa): 2026-11-24 15:50: 'El Director' vs 'La bola negra'",
+   "msg": "Dos títulos en el mismo horario: Cines Princesa ×53, Golem Madrid ×25, Renoir Plaza de España ×18, Renoir Retiro ×12, Cines Ideal ×9, Artistic Metropol ×5, Embajadores Ercilla ×5, Cineteca Madrid ×4, Embajadores Glorieta ×3. Ejemplo (Cines Princesa): 2026-12-01 15:50: 'El director' vs 'Iron Boy'",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Cines Princesa: 2026-11-24 15:50: 'El Director' vs 'La bola negra'",
-    "Golem Madrid: 2026-11-24 16:10: 'Rose' vs 'Sacamantecas'",
-    "Renoir Plaza de España: 2026-11-24 15:50: 'El mal padre' vs 'La violinista'",
-    "Cines Ideal: 2026-11-24 17:00: 'Los juegos del hambre: Amanecer en la cosecha' vs 'La bola negra'",
-    "Artistic Metropol: 2026-11-24 16:00: 'Huellas de sangre' vs 'Noche y día, de Virginia Woolf'",
-    "Cineteca Madrid: 2026-11-25 20:00: 'CIMA Proyecta: 25-N Cortos contra las violencias' vs 'A Day in the Life of Jo: Chapter Phaedra + Normal Planet'",
-    "Renoir Retiro: 2026-11-24 15:45: 'El mal padre' vs 'La invitación'",
-    "Embajadores Ercilla: 2026-11-24 16:00: 'El mal padre' vs 'Rose'",
-    "Embajadores Glorieta: 2026-11-25 17:15: 'Ruega por nosotras' vs 'La bola negra'"
+    "Cines Princesa: 2026-12-01 15:50: 'El director' vs 'Iron Boy'",
+    "Golem Madrid: 2026-12-01 16:10: 'Hermanas' vs 'Rose'",
+    "Renoir Plaza de España: 2026-12-01 15:50: 'El mal padre' vs 'Ruega por nosotras'",
+    "Renoir Retiro: 2026-12-01 15:45: 'El mal padre' vs 'Sisters'",
+    "Cines Ideal: 2026-12-01 18:00: 'Madoka Magica' vs 'Ahora los suegros son ellos'",
+    "Artistic Metropol: 2026-12-01 22:00: 'El cerebro' vs 'Dunas'",
+    "Embajadores Ercilla: 2026-12-01 16:00: 'Rose' vs 'Sacamantecas'",
+    "Cineteca Madrid: 2026-12-02 19:00: 'Sección Oficial Fescimed 2026 - Sesión 2' vs 'Capítulo XXXVI: Carta blanca a María Castro y Álvaro Cáceres'",
+    "Embajadores Glorieta: 2026-12-01 16:00: 'Hermanas' vs 'El mal padre'"
    ]
   },
   {
@@ -563,9 +604,9 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "sin-director",
-   "msg": "15 funciones sin director: Cines Callao (15/24).",
+   "msg": "13 funciones sin director: Cines Callao (13/19).",
    "desde": "2026-11-24",
-   "nuevo": true,
+   "nuevo": false,
    "ejemplos": []
   },
   {
@@ -575,9 +616,9 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "sin-letterboxd",
-   "msg": "15 funciones sin link de Letterboxd: Cines Callao (15/24).",
+   "msg": "13 funciones sin link de Letterboxd: Cines Callao (13/19).",
    "desde": "2026-11-24",
-   "nuevo": true,
+   "nuevo": false,
    "ejemplos": []
   },
   {
@@ -587,14 +628,12 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "sin-ningun-dato",
-   "msg": "13 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas. Cineteca Madrid: «Capítulo XXXVI: Carta blanca a María Castro y Álvaro Cáceres», «Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn» y 6 más; Artistic Metropol: «ESTUDIOS DE CINE Noviembre 2026 con Alejandro Mucientes»; Sala Equis: «Vespertine-björk»; Cines Callao: «Salta Conmigo»; Cine Estudio: «Screening LAV #36. No vi que se movieran los pétalos»; Embajadores Ercilla: «El Apartamento».",
+   "msg": "13 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas. Cineteca Madrid: «Capítulo XXXVI: Carta blanca a María Castro y Álvaro Cáceres», «Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn» y 7 más; Artistic Metropol: «ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes», «Cineclub Garabato»; Cines Callao: «Salta Conmigo»; Embajadores Ercilla: «El Apartamento».",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Artistic Metropol: ESTUDIOS DE CINE Noviembre 2026 con Alejandro Mucientes",
-    "Sala Equis: Vespertine-björk",
-    "Cines Callao: Salta Conmigo",
-    "Cine Estudio: Screening LAV #36. No vi que se movieran los pétalos",
+    "Artistic Metropol: ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes",
+    "Artistic Metropol: Cineclub Garabato",
     "Cineteca Madrid: Capítulo XXXVI: Carta blanca a María Castro y Álvaro Cáceres",
     "Cineteca Madrid: Cuando el guion impulsa la tecnología: Seminario impartido por Priit y Olga Pärn",
     "Cineteca Madrid: El personaje animado: Taller para familias",
@@ -602,182 +641,89 @@
     "Cineteca Madrid: El personaje animado: Taller para jóvenes",
     "Cineteca Madrid: Relatos de los relatos. Historias y genealogías de las músicas experimentales y el arte sonoro en España",
     "Cineteca Madrid: Sostener el ruido. Estrategias para el apoyo y la difusión del arte sonoro y las músicas experimentales en España",
+    "Cineteca Madrid: CIMA Conversa: Fuera de campo, Edadismo y género en el audiovisual",
     "Cineteca Madrid: La historia por venir. La escucha del archivo en la creación y la investigación artística",
+    "Cines Callao: Salta Conmigo",
     "Embajadores Ercilla: El Apartamento"
    ]
   },
   {
-   "id": "festivales/-/fuera-de-fechas/Bazofi",
+   "id": "festivales/-/suelto/Semana del Festival de Biarritz en Buenos Aires",
    "sev": "AVISO",
    "agente": "festivales",
    "ciudad": "",
-   "cine": "Bazofi",
-   "regla": "fuera-de-fechas",
-   "msg": "**Bazofi**: 1 función fuera de sus fechas (5 al 26 nov): MALBA, 2026-11-27, «Orar Orbil & viceversa». O el registro tiene mal las fechas o la función no es del festival",
-   "desde": "2026-11-24",
-   "nuevo": true,
-   "ejemplos": []
-  },
-  {
-   "id": "festivales/-/sin-lista/Infinito Super 8",
-   "sev": "AVISO",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "Infinito Super 8",
-   "regla": "sin-lista",
-   "msg": "**Infinito Super 8**: 7 programas sin lista de películas («Competencia Internacional», «Panorama Internacional», «Muestra invitada Curta 8», «Muestra de talleres: Cine Oculta y Moira Lacowicz»…): mirar si el festival ya la publicó para cargarlas una por una",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": []
-  },
-  {
-   "id": "festivales/-/sin-lista/Buenos Aires Rojo Sangre",
-   "sev": "AVISO",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "Buenos Aires Rojo Sangre",
-   "regla": "sin-lista",
-   "msg": "**Buenos Aires Rojo Sangre**: 2 programas sin lista de películas («Fin de semana sangriento: bloque 6», «Muestra Federal de Cine de Terror»): mirar si el festival ya la publicó para cargarlas una por una",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": []
-  },
-  {
-   "id": "festivales/-/web-cambio/Bazofi",
-   "sev": "ERROR",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "Bazofi",
-   "regla": "web-cambio",
-   "msg": "su web cambió desde el 20/11: 1 línea nueva y 1 que ya no está. Lo nuevo: «Hoy abierto de 12:00 a 20:00». Revisar la grilla contra lo cargado: https://malba.org.ar/evento/bazofi-2026/",
-   "desde": "2026-11-21",
-   "nuevo": true,
-   "ejemplos": []
-  },
-  {
-   "id": "festivales/-/web-cambio/Infinito Super 8",
-   "sev": "AVISO",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "Infinito Super 8",
-   "regla": "web-cambio",
-   "msg": "**Infinito Super 8**: su web cambió desde el 17/11: 1 línea nueva. Lo nuevo: «DEL MÁS ALLÁ». Revisar la grilla contra lo cargado: https://www.infinitosuper8.com.ar/",
-   "desde": "2026-11-16",
-   "nuevo": false,
-   "ejemplos": []
-  },
-  {
-   "id": "festivales/-/web-cambio/MASS",
-   "sev": "ERROR",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "MASS",
-   "regla": "web-cambio",
-   "msg": "su web cambió desde el 16/11: 97 líneas nuevas y 1 que ya no está. Lo nuevo: «Lo mejor de los festivales de Málaga y San Sebastián llega al Centro Cultural 25 de Mayo.»; «Del 26 al 28 de noviembre, la muestra MASS 2026 reunirá seis películas del cine español co»; «– YO NO MORIRÉ DE AMOR, de Mɑrtɑ Mɑtute – 26 de noviembre a las 18hs». Revisar la grilla contra lo cargado: https://cc25.org/eventos/mass-2026/",
-   "desde": "2026-11-17",
-   "nuevo": false,
-   "ejemplos": []
-  },
-  {
-   "id": "festivales/-/web-no-abre/Festival de Cine Indígena BAIn",
-   "sev": "AVISO",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "Festival de Cine Indígena BAIn",
-   "regla": "web-no-abre",
-   "msg": "**Festival de Cine Indígena BAIn**: no se pudo leer su web (HTTP 400): esta semana no se sabe si cambió la grilla. https://www.facebook.com/FestivalDeCineBuenosAiresIndigenaBaIn/",
-   "desde": "2026-11-18",
-   "nuevo": true,
-   "ejemplos": []
-  },
-  {
-   "id": "festivales/-/suelto/Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires",
-   "sev": "AVISO",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires",
+   "cine": "Semana del Festival de Biarritz en Buenos Aires",
    "regla": "suelto",
-   "msg": "**Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires** (2 funciones en Sala Lúcida) aparece en la pestaña Festivales con el nombre del ciclo, porque dice «festival» y no está en data/festivales.json. Si es un festival, registrarlo con nombre, fechas y logo.",
-   "desde": "2026-11-24",
+   "msg": "**Semana del Festival de Biarritz en Buenos Aires** (6 funciones en Sala Lugones) aparece en la pestaña Festivales con el nombre del ciclo, porque dice «festival» y no está en data/festivales.json. Si es un festival, registrarlo con nombre, fechas y logo.",
+   "desde": "2026-11-27",
    "nuevo": true,
    "ejemplos": []
   }
  ],
  "resueltos": [
-  "CEA: lleva 30 días sin ninguna función (traía ~2 por día). Revisá su scraper. (estaba desde el 16/11)",
-  "Cines Princesa: lleva 4 días sin ninguna función (traía ~164 por día). Revisá su scraper. (estaba desde el 16/11)",
-  "Renoir Plaza de España: lleva 4 días sin ninguna función (traía ~86 por día). Revisá su scraper. (estaba desde el 16/11)",
-  "Renoir Retiro: lleva 4 días sin ninguna función (traía ~58 por día). Revisá su scraper. (estaba desde el 16/11)",
-  "Filo Cine: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean… (estaba desde el 16/11)",
-  "MALBA: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.… (estaba desde el 16/11)",
-  "Cine Estudio: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.… (estaba desde el 19/11)",
-  "Amorina: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por… (estaba desde el 16/11)",
-  "Biblioteca Nacional: lleva 1 día sin ninguna función (traía ~1 por día), pero la fuente publica 2 ítems en la listing. El… (estaba desde el 20/11)",
-  "Sala Equis: el título trae el ciclo pegado adelante (9 casos). El scraper tiene que partirlo: el ciclo a su columna y… (estaba desde el 16/11)",
-  "Cines Ideal: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por… (estaba desde el 16/11)",
-  "Cineteca Madrid: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por… (estaba desde el 16/11)",
-  "Sala Lúcida: hay ciclos con palabras en mayúsculas (1 caso). Ningún ciclo va gritado: pasarlo por run._fix_caps. Por… (estaba desde el 16/11)",
-  "Cine Estudio: el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y… (estaba desde el 16/11)",
-  "Sala Equis: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (3 casos). Confirmar… (estaba desde el 16/11)"
+  "Embajadores Ercilla: el título trae el ciclo pegado adelante (3 casos). El scraper tiene que partirlo: el ciclo a su columna y… (estaba desde el 16/11)",
+  "Artistic Metropol: el título trae al director pegado (1 caso, 4 funciones). El scraper tiene que partirlo: sin eso no… (estaba desde el 20/11)",
+  "Bellas Artes: publica 2 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es… (estaba desde el 26/11)",
+  "Casa de la Lectura y la Escritura: publica 1 función pero no scrapeó ninguna en la última corrida: agendacultural15.com no contestó… (estaba desde el 26/11)",
+  "Cinépolis Houssay: publica 15 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es… (estaba desde el 25/11)",
+  "Sala Lugones: publica 41 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es… (estaba desde el 26/11)",
+  "Cines Ideal: el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y… (estaba desde el 25/11)",
+  "Cine Gaumont: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso, 7… (estaba desde el 20/11)",
+  "CCK: publica 9 funciones pero su fuente no contesta hace 3 días: no se pudo leer palaciolibertad.gob.ar/cine/.… (estaba desde el 16/11)",
+  "Espacio INCAA Morón: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación. (estaba desde el 24/11)",
+  "MALBA: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación. (estaba desde el 29/11)"
  ],
  "cambios": [
-  "**Cinépolis Recoleta** desapareció: 45 → 0 funciones.",
-  "**Showcase Belgrano** desapareció: 40 → 0 funciones.",
-  "**Cine Lorca** desapareció: 22 → 0 funciones.",
-  "**Cinépolis Houssay** desapareció: 18 → 0 funciones.",
-  "**Avalon** desapareció: 5 → 0 funciones.",
-  "**Centro Cultural de la Cooperación** desapareció: 1 → 0 funciones.",
-  "**LABA** desapareció: 1 → 0 funciones.",
-  "**Multiplex Belgrano** bajó bastante: 545 → 240 funciones.",
-  "…y 17 cines más con cambios de tamaño parecido (corré `python3 scripts/audit.py` para verlos).",
-  "**Sala Equis** (Madrid) bajó bastante: 28 → 12 funciones.",
-  "**Cines Princesa** (Madrid) volvió a la cartelera: 0 → 111 funciones.",
-  "**Renoir Plaza de España** (Madrid) volvió a la cartelera: 0 → 57 funciones.",
-  "**Renoir Retiro** (Madrid) volvió a la cartelera: 0 → 36 funciones.",
-  "**Cines Ideal** (Madrid) subió bastante: 30 → 210 funciones."
+  "**Atlas Caballito** desapareció: 122 → 0 funciones.",
+  "**Cinépolis Recoleta** desapareció: 40 → 0 funciones.",
+  "**Showcase Belgrano** desapareció: 36 → 0 funciones.",
+  "**Universidad del Cine** desapareció: 26 → 0 funciones.",
+  "**Cinépolis Houssay** desapareció: 15 → 0 funciones.",
+  "**Casa del Bicentenario** desapareció: 7 → 0 funciones.",
+  "**Club Lucero** desapareció: 6 → 0 funciones.",
+  "**CCK** desapareció: 5 → 0 funciones.",
+  "…y 13 cines más con cambios de tamaño parecido (corré `python3 scripts/audit.py` para verlos).",
+  "**Renoir Retiro** (Madrid) bajó bastante: 95 → 45 funciones.",
+  "**Sala Equis** (Madrid) subió bastante: 12 → 58 funciones.",
+  "**Cine Doré** (Madrid) subió bastante: 20 → 65 funciones."
  ],
  "festivales": [
-  "**Bazofi** (5 al 26 nov, en curso, quedan 2 días): 4 funciones por delante en 1 sala. Tiene 2 cosas para mirar.",
-  "**Buenos Aires Rojo Sangre** (19 al 29 nov, en curso, quedan 5 días): 122 funciones por delante en 1 sala. Tiene 1 cosa para mirar.",
-  "**Infinito Super 8** (22 al 29 nov, en curso, quedan 5 días): 37 funciones por delante en 4 salas. Tiene 2 cosas para mirar.",
-  "**Festival de Cine Indígena BAIn** (25 al 29 nov, empieza mañana): 1 función por delante en 1 sala. Tiene 1 cosa para mirar.",
-  "**MASS** (26 al 28 nov, empieza en 2 días): 6 funciones por delante en 1 sala. Tiene 1 cosa para mirar.",
-  "Terminaron hace poco: Fuera de Campo (el 10/11), Festival Internacional de Cine de Mar del Plata (el 15/11), FIDBA (el 22/11)."
+  "Terminaron hace poco: FIDBA (el 22/11), Bazofi (el 26/11), MASS (el 28/11), Infinito Super 8 (el 29/11), Buenos Aires Rojo Sangre (el 29/11), Festival de Cine Indígena BAIn (el 29/11)."
  ],
  "partes": {
   "frescura": {
    "reviso": [
     "2 carteleras",
     "las stories de 7 días",
-    "83 corridas de 5 workflows en la semana"
+    "93 corridas de 5 workflows en la semana"
    ],
    "caido": ""
   },
   "fuentes": {
    "reviso": [
     "58 salas de Buenos Aires con 17 sondas y 120 días de historial",
-    "14 salas de Madrid y 63 días de historial"
+    "14 salas de Madrid y 70 días de historial"
    ],
    "caido": ""
   },
   "categorias": {
    "reviso": [
-    "3.083 funciones de Buenos Aires contra 25 reglas",
-    "742 funciones de Madrid contra 25 reglas",
+    "3.521 funciones de Buenos Aires contra 25 reglas",
+    "793 funciones de Madrid contra 25 reglas",
     "el padrón de index.html (59 salas)"
    ],
    "caido": ""
   },
   "festivales": {
    "reviso": [
-    "14 festivales del registro (5 vigentes), 24 del radar y 4 webs"
+    "14 festivales del registro (0 vigentes), 24 del radar y 0 webs"
    ],
    "caido": ""
   },
   "fichas": {
    "reviso": [
-    "3.083 funciones de Buenos Aires",
-    "742 funciones de Madrid"
+    "3.521 funciones de Buenos Aires",
+    "793 funciones de Madrid"
    ],
    "caido": ""
   }
@@ -785,430 +731,280 @@
  "tablero": {
   "ba": [
    {
-    "sala": "Atlas Caballito",
-    "funciones": 122,
-    "titulos": 106,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 254,
-    "scrapeadas": 147,
-    "publicadas": 147,
-    "a_mano": 122,
+    "sala": "Cine York",
+    "funciones": 39,
+    "titulos": 38,
+    "hasta": "2026-12-20",
+    "hace_7_dias": 23,
+    "scrapeadas": 39,
+    "publicadas": 39,
+    "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "____________________████▇▇▆▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▆▆▇▇▇▆▆▆▆▆▆▆▅▅▅▅▅▅▅▄▄▄▄█▇▇▆▆"
    },
    {
     "sala": "Sala Lugones",
-    "funciones": 47,
-    "titulos": 26,
+    "funciones": 33,
+    "titulos": 22,
     "hasta": "2026-12-13",
-    "hace_7_dias": 65,
-    "scrapeadas": 47,
-    "publicadas": 47,
+    "hace_7_dias": 47,
+    "scrapeadas": 33,
+    "publicadas": 33,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄▄▄▃▃████▇▇▇▆▆▆▇▇▇▆▆██▇▇▇▆▆▆"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "██▇▇▇▇▆▆▇▇▇▆▆██▇▇▇▆▆▆▆▆▅▆▅▅▄"
    },
    {
     "sala": "Cine Gaumont",
-    "funciones": 32,
+    "funciones": 26,
     "titulos": 15,
     "hasta": "2026-12-02",
-    "hace_7_dias": 54,
-    "scrapeadas": 43,
-    "publicadas": 43,
+    "hace_7_dias": 32,
+    "scrapeadas": 39,
+    "publicadas": 39,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "██▇▆▅▄▄█▇▆▅▄▄▃▃▇▇▆▅▄▄▅██▇▅▅▄"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▇▆▅▅▄▄▃▂▆▆▅▅▄▃▄▇▆▆▅▄▃▃██▄▅▄▃"
    },
    {
     "sala": "Cacodelphia",
-    "funciones": 29,
-    "titulos": 14,
+    "funciones": 20,
+    "titulos": 12,
     "hasta": "2026-12-17",
-    "hace_7_dias": 31,
-    "scrapeadas": 40,
-    "publicadas": 40,
+    "hace_7_dias": 29,
+    "scrapeadas": 20,
+    "publicadas": 20,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▇▆▆▅▄▃▂██▇▇▆▅▄▇▇▆▆▅▄▄█▇▇▇▆▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▂██▇▇▆▅▄▇▇▆▆▅▄▄█▇▇▇▆▅▄▆▆▅▅▄▃"
    },
    {
-    "sala": "Universidad del Cine",
-    "funciones": 26,
-    "titulos": 26,
-    "hasta": "2026-11-27",
-    "hace_7_dias": 26,
-    "scrapeadas": 26,
-    "publicadas": 26,
-    "a_mano": 26,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "___________________█████████"
-   },
-   {
-    "sala": "Cine York",
-    "funciones": 23,
-    "titulos": 23,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 33,
-    "scrapeadas": 23,
-    "publicadas": 23,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄███▇▇▇▇▇██▇▇▇▇▇▇▇▆▆▆▆▆▆▆▅▅▅"
-   },
-   {
-    "sala": "Cine Cosmos",
-    "funciones": 16,
+    "sala": "Cine Lorca",
+    "funciones": 20,
     "titulos": 6,
-    "hasta": "2026-11-25",
-    "hace_7_dias": 16,
-    "scrapeadas": 24,
-    "publicadas": 24,
+    "hasta": "2026-12-02",
+    "hace_7_dias": 11,
+    "scrapeadas": 30,
+    "publicadas": 30,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▂█▇▆▅▄▃▂▆▅▄▃▂▂▂█▇▆▅▄▃▂█▇▆▅▄"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▃▂▇▆▆▅▄▃▂█▇▆▅▄▃▂▂▂▂▂▂▂▂▇▆▆▅▄"
    },
    {
-    "sala": "MALBA",
+    "sala": "Centro Cultural Recoleta",
     "funciones": 15,
-    "titulos": 14,
-    "hasta": "2026-12-05",
-    "hace_7_dias": 28,
+    "titulos": 10,
+    "hasta": "2026-12-31",
+    "hace_7_dias": 4,
     "scrapeadas": 15,
     "publicadas": 15,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▄▄▇▇▆▆▇███▇▇▆▆▆▆▆▅▅▅▅▅▅▄▄▃▃"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▄▄▄▄▄▃▃▃▃▃▃▆▆▆▆▅▅▄▃▂▃▃▃▅██▇"
+   },
+   {
+    "sala": "Cine Cosmos",
+    "funciones": 14,
+    "titulos": 4,
+    "hasta": "2026-12-02",
+    "hace_7_dias": 16,
+    "scrapeadas": 21,
+    "publicadas": 21,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▃▂▅▅▄▃▂▂▂▇▆▅▅▄▃▂▇▆▅▅▄▃▂█▆▅▄▃"
    },
    {
     "sala": "Amorina",
+    "funciones": 13,
+    "titulos": 12,
+    "hasta": "2026-12-31",
+    "hace_7_dias": 10,
+    "scrapeadas": 13,
+    "publicadas": 13,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "██▇▇▇▇▇▇▆▆▆▆▆▆▆▆▅▅▄▄▄▄▃▅▅▅▅▅"
+   },
+   {
+    "sala": "Sala Lúcida",
     "funciones": 10,
     "titulos": 8,
-    "hasta": "2026-12-24",
-    "hace_7_dias": 17,
+    "hasta": "2026-12-08",
+    "hace_7_dias": 11,
     "scrapeadas": 10,
     "publicadas": 10,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "███▇▇▇▇██▇▇▇▇▇▇▆▆▆▆▆▆▆▆▅▅▄▄▄"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▄▄▄▄▅▅▅▅▅▅▅███▇▇▇▆▅▄▄▄▄▄▅▄▄"
    },
    {
-    "sala": "Sala Lúcida",
+    "sala": "Centro Cultural Munro",
     "funciones": 9,
-    "titulos": 7,
-    "hasta": "2026-11-28",
-    "hace_7_dias": 22,
-    "scrapeadas": 12,
-    "publicadas": 11,
+    "titulos": 9,
+    "hasta": "2026-12-20",
+    "hace_7_dias": 4,
+    "scrapeadas": 9,
+    "publicadas": 9,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄▄▄▄▄▄▄▄▄▄▄▄▅▅▅▅▅▅▅███▇▇▇▆▅▄"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▆▆████▇▇▆▆▆▆▆▅▅▅▅▅▄▄▃▃▃▇▆▆▆▅"
    },
    {
-    "sala": "Centro Cultural 25 de Mayo",
+    "sala": "MALBA",
     "funciones": 8,
     "titulos": 8,
-    "hasta": "2026-12-03",
-    "hace_7_dias": 9,
+    "hasta": "2026-12-26",
+    "hace_7_dias": 14,
     "scrapeadas": 8,
     "publicadas": 8,
-    "a_mano": 6,
+    "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▂▂▄▄▅▅▅▅▅▅▅▅▅▅▅▅▅▄▄_████▇▇▇▇"
-   },
-   {
-    "sala": "Casa del Bicentenario",
-    "funciones": 7,
-    "titulos": 7,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 9,
-    "scrapeadas": 7,
-    "publicadas": 7,
-    "a_mano": 7,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "████▇▅▂▂▂▂▂▂_______▆▆▆▆▆▆▆▆▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▇███▇▇▆▆▆▆▆▅▅▅▅▅▅▄▄▃▃▃▃▃▂▂▂▂"
    },
    {
     "sala": "Cinema Club Lomas de Zamora",
     "funciones": 6,
     "titulos": 6,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 0,
-    "scrapeadas": 6,
-    "publicadas": 6,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "______________________█▇▆▆▆▅"
-   },
-   {
-    "sala": "Cinema Club Recoleta",
-    "funciones": 6,
-    "titulos": 5,
-    "hasta": "2026-11-30",
-    "hace_7_dias": 0,
-    "scrapeadas": 8,
-    "publicadas": 8,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "______________________█▇▇▆▇▆"
-   },
-   {
-    "sala": "Club Lucero",
-    "funciones": 6,
-    "titulos": 6,
-    "hasta": "2026-11-27",
-    "hace_7_dias": 0,
-    "scrapeadas": 6,
-    "publicadas": 6,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "__█▄__________________▃▃▂▂▂▂"
-   },
-   {
-    "sala": "Hasta Trilce",
-    "funciones": 6,
-    "titulos": 1,
-    "hasta": "2026-12-08",
-    "hace_7_dias": 8,
-    "scrapeadas": 6,
-    "publicadas": 6,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▆▆▆▆▆▆▆▆▅▆▆▆▆▆█▆▆▆▆▆██▆▆▆▆▆▆"
-   },
-   {
-    "sala": "CCK",
-    "funciones": 5,
-    "titulos": 5,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 9,
-    "scrapeadas": 0,
-    "publicadas": 5,
-    "a_mano": 0,
-    "fuente_viva": "0 de 7 días",
-    "dias_sin_contestar": 10,
-    "motivo": "no se pudo leer palaciolibertad.gob.ar/cine/",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▂▅███▇▆▆▆▆▆▆▆▆▆▆▆▆▆▄▄▄▄▄▄▄▃▃"
-   },
-   {
-    "sala": "Centro Cultural Borges",
-    "funciones": 5,
-    "titulos": 5,
-    "hasta": "2026-12-13",
-    "hace_7_dias": 14,
-    "scrapeadas": 0,
-    "publicadas": 5,
-    "a_mano": 0,
-    "fuente_viva": "0 de 7 días",
-    "dias_sin_contestar": 10,
-    "motivo": "la API no contesta; se publica el caché de la última corrida buena",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▃█▇▆▃▃▃▃▃▃▃▃▃▃▃▃▂▂▂▂▂▂▂▂▂▁▁"
-   },
-   {
-    "sala": "Espacio INCAA Morón",
-    "funciones": 5,
-    "titulos": 5,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 0,
-    "scrapeadas": 5,
-    "publicadas": 5,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "______________________█▇▇▅▅▅"
-   },
-   {
-    "sala": "Filo Cine",
-    "funciones": 5,
-    "titulos": 5,
-    "hasta": "2026-12-03",
-    "hace_7_dias": 10,
-    "scrapeadas": 5,
-    "publicadas": 5,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▅▄▇▇▇▇▇▇▇▇▇▇▇▇██▇▇████▇▇▆▅▅▅"
-   },
-   {
-    "sala": "Centro Cultural Munro",
-    "funciones": 4,
-    "titulos": 4,
     "hasta": "2026-12-06",
-    "hace_7_dias": 9,
-    "scrapeadas": 4,
-    "publicadas": 4,
+    "hace_7_dias": 6,
+    "scrapeadas": 6,
+    "publicadas": 6,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▂▇▇▇▇▇▆▆▆████▇▇▆▆▆▆▆▅▅▅▅▅▄▄▃"
-   },
-   {
-    "sala": "Cineclub Farus",
-    "funciones": 4,
-    "titulos": 4,
-    "hasta": "2026-11-27",
-    "hace_7_dias": 5,
-    "scrapeadas": 4,
-    "publicadas": 4,
-    "a_mano": 2,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄▄_________________████████▇"
+    "motivo": "hay funciones en un lugar que el scraper no conoce: sin lugar",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "_______________█▇▆▆▆▅▅▅▃▃▄▅▅"
    },
    {
     "sala": "Cinema Club Palermo",
+    "funciones": 6,
+    "titulos": 6,
+    "hasta": "2026-12-07",
+    "hace_7_dias": 6,
+    "scrapeadas": 6,
+    "publicadas": 6,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "hay funciones en un lugar que el scraper no conoce: sin lugar",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "_______________█▇▇▆▅▄▅▄▂▂▅▇▅"
+   },
+   {
+    "sala": "Filo Cine",
+    "funciones": 6,
+    "titulos": 6,
+    "hasta": "2026-12-11",
+    "hace_7_dias": 5,
+    "scrapeadas": 6,
+    "publicadas": 6,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▇▇▇▇▇▇▇██▇▇████▇▇▆▅▅▅▅▄█▇▅▅▅"
+   },
+   {
+    "sala": "Hasta Trilce",
     "funciones": 4,
-    "titulos": 4,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 0,
+    "titulos": 1,
+    "hasta": "2026-12-08",
+    "hace_7_dias": 6,
     "scrapeadas": 4,
     "publicadas": 4,
     "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "______________________█▇▇▆▅▄"
-   },
-   {
-    "sala": "Biblioteca Nacional",
-    "funciones": 3,
-    "titulos": 3,
-    "hasta": "2026-12-15",
-    "hace_7_dias": 1,
-    "scrapeadas": 3,
-    "publicadas": 3,
-    "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▆▆▆▆▆▆▆▆▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃_███"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▆▅▆▆▆▆▆█▆▆▆▆▆██▆▆▆▆▆▆▆▅▅▅▅▅▅"
    },
    {
-    "sala": "Casa de la Lectura y la Escritura",
+    "sala": "Biblioteca del Congreso",
     "funciones": 3,
     "titulos": 3,
     "hasta": "2026-12-10",
-    "hace_7_dias": 0,
-    "scrapeadas": 3,
-    "publicadas": 3,
-    "a_mano": 0,
-    "fuente_viva": "5 de 5 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "_______________________▆████"
-   },
-   {
-    "sala": "Centro Cultural Recoleta",
-    "funciones": 3,
-    "titulos": 3,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 11,
+    "hace_7_dias": 2,
     "scrapeadas": 3,
     "publicadas": 3,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▅▆▇▇▆▅▅▅▅▅▆▆▅▅▅▅▅▄█▇▇▇▇▆▅▄▃"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "███▇▇▇▇▇▇▇▆▆▆▆▆▅▅▃▃▃▃▃▂▂▅▅▅▅"
    },
    {
-    "sala": "La Tomada",
+    "sala": "Centro Cultural 25 de Mayo",
     "funciones": 3,
     "titulos": 3,
-    "hasta": "2026-11-28",
-    "hace_7_dias": 17,
-    "scrapeadas": 17,
-    "publicadas": 17,
-    "a_mano": 3,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "___________________█████████"
-   },
-   {
-    "sala": "Arthaus",
-    "funciones": 2,
-    "titulos": 2,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 9,
-    "scrapeadas": 2,
-    "publicadas": 2,
+    "hasta": "2026-12-04",
+    "hace_7_dias": 8,
+    "scrapeadas": 3,
+    "publicadas": 3,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▂▂▂▂▂▂▂▂▂▄▄▄▄▄▄▄▄▄▃█▇▇▇▇▇▆▄▂"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▅▅▅▅▅▅▅▅▅▅▄▄_████▇▇▇▇▇▇▆▆▅▃▃"
    },
    {
-    "sala": "Bellas Artes",
+    "sala": "Cinema Club Recoleta",
+    "funciones": 3,
+    "titulos": 3,
+    "hasta": "2026-12-09",
+    "hace_7_dias": 6,
+    "scrapeadas": 3,
+    "publicadas": 5,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "hay funciones en un lugar que el scraper no conoce: sin lugar",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "_______________█▇▇▆▇▆▅▅▃▃▅▅▄"
+   },
+   {
+    "sala": "Casa de la Lectura y la Escritura",
     "funciones": 2,
     "titulos": 2,
-    "hasta": "2026-11-28",
+    "hasta": "2026-12-10",
     "hace_7_dias": 3,
     "scrapeadas": 2,
     "publicadas": 2,
@@ -1216,98 +1012,38 @@
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "████▇▅▅▅▅▅▅▃____▇▇▆▅▅▅▅▅▅▅▃▃"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "________________▆██████▃▆▆▆▆"
    },
    {
-    "sala": "Biblioteca del Congreso",
+    "sala": "Centro Cultural Borges",
     "funciones": 2,
     "titulos": 2,
-    "hasta": "2026-11-26",
-    "hace_7_dias": 4,
+    "hasta": "2026-12-13",
+    "hace_7_dias": 5,
+    "scrapeadas": 0,
+    "publicadas": 2,
+    "a_mano": 0,
+    "fuente_viva": "0 de 7 días",
+    "dias_sin_contestar": 17,
+    "motivo": "la API no contesta; se publica el caché de la última corrida buena",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "███▇█▇▇▇█▇▆▆▅▄▄▄▄▃▃▂▂▂▂▂▂▂▂▁"
+   },
+   {
+    "sala": "Lumiton",
+    "funciones": 2,
+    "titulos": 2,
+    "hasta": "2026-12-16",
+    "hace_7_dias": 1,
     "scrapeadas": 2,
     "publicadas": 2,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▂▂_██████▇▇▇▇▇▇▇▆▆▆▆▆▅▅▃▃▃▃"
-   },
-   {
-    "sala": "CEA",
-    "funciones": 1,
-    "titulos": 1,
-    "hasta": "2026-11-27",
-    "hace_7_dias": 0,
-    "scrapeadas": 1,
-    "publicadas": 1,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "______________________██▆█▆▃"
-   },
-   {
-    "sala": "Cine Helios",
-    "funciones": 1,
-    "titulos": 1,
-    "hasta": "2026-11-24",
-    "hace_7_dias": 0,
-    "scrapeadas": 1,
-    "publicadas": 1,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "______________________█▃▃▃▃▃"
-   },
-   {
-    "sala": "Cineclub Turdera",
-    "funciones": 1,
-    "titulos": 1,
-    "hasta": "2026-11-27",
-    "hace_7_dias": 0,
-    "scrapeadas": 1,
-    "publicadas": 1,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "______________________███▅▅▅"
-   },
-   {
-    "sala": "Lumiton",
-    "funciones": 1,
-    "titulos": 1,
-    "hasta": "2026-11-25",
-    "hace_7_dias": 2,
-    "scrapeadas": 1,
-    "publicadas": 1,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "████▆▆▆▆▆▅▅▆▆▆▆▆▆▆▆▅▅▅▅▅▅▅▃▃"
-   },
-   {
-    "sala": "Museo del Cine",
-    "funciones": 1,
-    "titulos": 1,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 1,
-    "scrapeadas": 1,
-    "publicadas": 1,
-    "a_mano": 1,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "___________________█████████"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "██▆▆████████▆▆▆▆▆▆▆▃▃▃▃▆▆▆▆▆"
    },
    {
     "sala": "Archivo General de la Nación",
@@ -1325,19 +1061,124 @@
     "cuatro_semanas": "____________________________"
    },
    {
+    "sala": "Arthaus",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 2,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "6 de 6 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-29",
+    "cuatro_semanas": "▂▂▄▄▄▄▄▄▄▄▄▃█▇▇▇▇▇▆▄▂▂▂▂▂▂▂_"
+   },
+   {
+    "sala": "Atlas Caballito",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 122,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "6 de 6 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-29",
+    "cuatro_semanas": "_____________████▇▇▆▅▄▄▃▂▂▁_"
+   },
+   {
     "sala": "Avalon",
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 5,
+    "hace_7_dias": 0,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-21",
+    "cuatro_semanas": "____________██████▅_________"
+   },
+   {
+    "sala": "Bellas Artes",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 2,
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
     "fuente_viva": "5 de 5 días",
     "dias_sin_contestar": null,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-21",
-    "cuatro_semanas": "___________________██████▅__"
+    "ultima_vez_con_funciones": "2026-11-28",
+    "cuatro_semanas": "▅▅▅▅▄____██▇▅▅▅▅▅▅▅▄▄▄▄▄▄▂__"
+   },
+   {
+    "sala": "Biblioteca Nacional",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 3,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "5 de 5 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-28",
+    "cuatro_semanas": "▆▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃▃_████▆▆▆▆__"
+   },
+   {
+    "sala": "CCK",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 5,
+    "scrapeadas": 0,
+    "publicadas": 0,
+    "a_mano": 0,
+    "fuente_viva": "0 de 7 días",
+    "dias_sin_contestar": 17,
+    "motivo": "no se pudo leer palaciolibertad.gob.ar/cine/",
+    "ultima_vez_con_funciones": "2026-11-29",
+    "cuatro_semanas": "████████████▅▅▅▅▅▅▅▅▃▃▃▃▃▃▂_"
+   },
+   {
+    "sala": "CEA",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 4,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "6 de 6 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-29",
+    "cuatro_semanas": "_______________▆▆▅▆▅▃███▆▅▃_"
+   },
+   {
+    "sala": "Casa del Bicentenario",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 7,
+    "scrapeadas": 0,
+    "publicadas": 0,
+    "a_mano": 0,
+    "fuente_viva": "6 de 7 días",
+    "dias_sin_contestar": 1,
+    "motivo": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json",
+    "ultima_vez_con_funciones": "2026-11-29",
+    "cuatro_semanas": "▂▂▂▂▂_______████████▆▆▆▆▅▅▅_"
    },
    {
     "sala": "Centro Cultural Leopoldo Marechal",
@@ -1352,10 +1193,25 @@
     "dias_sin_contestar": null,
     "motivo": "",
     "ultima_vez_con_funciones": "2026-11-08",
-    "cuatro_semanas": "_____██████▇▄_______________"
+    "cuatro_semanas": "████▇▄______________________"
    },
    {
     "sala": "Centro Cultural de la Cooperación",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 0,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-18",
+    "cuatro_semanas": "██▆▆▆▆▆▆▆▃▃___▃▃____________"
+   },
+   {
+    "sala": "Cine Helios",
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
@@ -1363,26 +1219,56 @@
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
-    "fuente_viva": "2 de 2 días",
+    "fuente_viva": "1 de 1 días",
     "dias_sin_contestar": null,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-18",
-    "cuatro_semanas": "██_▆▆▆▆▆▆▅▅▅▅▅▅▅▃▃___▃▃_____"
+    "ultima_vez_con_funciones": "2026-11-24",
+    "cuatro_semanas": "_______________█▃▃▃▃▃▃______"
    },
    {
-    "sala": "Cine Lorca",
+    "sala": "Cineclub Farus",
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 22,
-    "scrapeadas": 33,
-    "publicadas": 11,
+    "hace_7_dias": 4,
+    "scrapeadas": null,
+    "publicadas": null,
     "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
+    "fuente_viva": "4 de 4 días",
+    "dias_sin_contestar": null,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▂▇▆▆▅▄▃▂▇▆▆▅▄▃▂█▇▆▅▄▃▂▂▂▂▂▂"
+    "ultima_vez_con_funciones": "2026-11-27",
+    "cuatro_semanas": "____________████████▇▇▇▅▅___"
+   },
+   {
+    "sala": "Cineclub Turdera",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 1,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "4 de 4 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-27",
+    "cuatro_semanas": "_______________███▅▅▅▅▅▅▅___"
+   },
+   {
+    "sala": "Club Lucero",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 6,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "4 de 4 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-27",
+    "cuatro_semanas": "_______________█▇▅▅▅▅▅▅▃▂___"
    },
    {
     "sala": "Escuela Da Vinci",
@@ -1397,7 +1283,22 @@
     "dias_sin_contestar": null,
     "motivo": "",
     "ultima_vez_con_funciones": "2026-10-31",
-    "cuatro_semanas": "__███_______________________"
+    "cuatro_semanas": "____________________________"
+   },
+   {
+    "sala": "Espacio INCAA Morón",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 5,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "6 de 6 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-29",
+    "cuatro_semanas": "_______________█▇▇▅▅▅▅▅▄▃▂▂_"
    },
    {
     "sala": "FADU",
@@ -1419,15 +1320,30 @@
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 1,
+    "hace_7_dias": 0,
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
-    "fuente_viva": "2 de 2 días",
+    "fuente_viva": "",
     "dias_sin_contestar": null,
     "motivo": "",
     "ultima_vez_con_funciones": "2026-11-17",
-    "cuatro_semanas": "___________________███______"
+    "cuatro_semanas": "____________███_____________"
+   },
+   {
+    "sala": "La Tomada",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 3,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "5 de 5 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-28",
+    "cuatro_semanas": "____________█████████▂▂▂▂▂__"
    },
    {
     "sala": "Museo Moderno",
@@ -1445,6 +1361,21 @@
     "cuatro_semanas": "____________________________"
    },
    {
+    "sala": "Museo del Cine",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 1,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "6 de 6 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-29",
+    "cuatro_semanas": "____________███████████████_"
+   },
+   {
     "sala": "Sala Mario Soffici",
     "funciones": 0,
     "titulos": 0,
@@ -1460,411 +1391,426 @@
     "cuatro_semanas": "____________________________"
    },
    {
+    "sala": "Universidad del Cine",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 26,
+    "scrapeadas": null,
+    "publicadas": null,
+    "a_mano": 0,
+    "fuente_viva": "4 de 4 días",
+    "dias_sin_contestar": null,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-27",
+    "cuatro_semanas": "____________██████████▇▄▃___"
+   },
+   {
     "sala": "Hoyts Abasto",
-    "funciones": 431,
-    "titulos": 16,
+    "funciones": 631,
+    "titulos": 18,
     "hasta": "2026-12-29",
-    "hace_7_dias": 677,
-    "scrapeadas": 435,
-    "publicadas": 474,
+    "hace_7_dias": 431,
+    "scrapeadas": 407,
+    "publicadas": 673,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▅█▇▇▆▆▆▅▇█▇▇▆▆▅██▇▇▆▆▇▇▇▆▆▆▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▅▇█▇▇▆▆▅██▇▇▆▆▇▇▇▆▆▆▅▅▇▇▆█▇▇"
    },
    {
     "sala": "Cinemark Palermo",
-    "funciones": 348,
-    "titulos": 13,
+    "funciones": 478,
+    "titulos": 22,
     "hasta": "2026-12-23",
-    "hace_7_dias": 608,
-    "scrapeadas": 347,
-    "publicadas": 386,
+    "hace_7_dias": 348,
+    "scrapeadas": 333,
+    "publicadas": 519,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▅█▇▇▆▆▅▅▇█▇▇▆▆▆███▇▇▆▇▇▇▆▆▆▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▅▇█▇▇▆▆▆███▇▇▆▇▇▇▆▆▆▅▅▄▇▆▇▇▇"
    },
    {
     "sala": "Hoyts Dot",
-    "funciones": 330,
-    "titulos": 14,
+    "funciones": 471,
+    "titulos": 17,
     "hasta": "2026-12-29",
-    "hace_7_dias": 383,
-    "scrapeadas": 320,
-    "publicadas": 363,
+    "hace_7_dias": 330,
+    "scrapeadas": 324,
+    "publicadas": 509,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▅█▇▇▇▆▅▅▇▇▇▆▆▆▅▅█▇▇▆▆▅▆▆▆▆▅▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▅▇█▇▇▆▆▅▅██▇▇▆▆▆▇▆▆▆▅▅▅▇▇█▇▇"
    },
    {
     "sala": "Cinemark Puerto Madero",
-    "funciones": 291,
-    "titulos": 12,
+    "funciones": 402,
+    "titulos": 15,
     "hasta": "2026-12-29",
-    "hace_7_dias": 337,
-    "scrapeadas": 280,
-    "publicadas": 319,
+    "hace_7_dias": 291,
+    "scrapeadas": 271,
+    "publicadas": 432,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▅██▇▇▆▆███▇▇▆▆▆███▇▇▆▆▇▇▇▆▆▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "███▇▇▆▆▆███▇▇▆▆▇▇▇▆▆▅▅▇▇▆█▇▇"
    },
    {
     "sala": "Multiplex Pilar",
-    "funciones": 289,
-    "titulos": 17,
-    "hasta": "2026-12-23",
-    "hace_7_dias": 594,
-    "scrapeadas": 327,
-    "publicadas": 334,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▇▇▆▆▅▅▄▄▇▆▇▆▆▅██▇▇▆▆▅▇▇▆▆▅▅▄"
-   },
-   {
-    "sala": "Multiplex Lavalle",
-    "funciones": 267,
+    "funciones": 290,
     "titulos": 15,
     "hasta": "2026-12-23",
-    "hace_7_dias": 476,
-    "scrapeadas": 292,
-    "publicadas": 304,
+    "hace_7_dias": 586,
+    "scrapeadas": 336,
+    "publicadas": 336,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "█▇▇▆▆▆▅▇▇▆▇▆▆▅███▇▇▆▆▇▇▇▇▆▆▅"
-   },
-   {
-    "sala": "Multiplex Belgrano",
-    "funciones": 240,
-    "titulos": 16,
-    "hasta": "2026-12-23",
-    "hace_7_dias": 545,
-    "scrapeadas": 286,
-    "publicadas": 286,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "█▇▇▆▆▅▄█▇▇▇▆▆▅▄██▇▆▆▅█▇▆▆▅▅▄"
-   },
-   {
-    "sala": "Multiplex Canning",
-    "funciones": 234,
-    "titulos": 12,
-    "hasta": "2026-12-23",
-    "hace_7_dias": 291,
-    "scrapeadas": 258,
-    "publicadas": 261,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▆█▇▇▇▆▆█▇▇▇▇▆▆███▇▇▆▆▅▇▆▆▆▅▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▇▆▇▆▆▅██▇▇▆▆▅▇▇▆▆▅▅▄▇▆▆▆▅▅▄"
    },
    {
     "sala": "Cinemark Caballito",
-    "funciones": 191,
-    "titulos": 12,
+    "funciones": 259,
+    "titulos": 13,
     "hasta": "2026-12-29",
-    "hace_7_dias": 214,
-    "scrapeadas": 201,
-    "publicadas": 213,
+    "hace_7_dias": 191,
+    "scrapeadas": 184,
+    "publicadas": 283,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▅█▇▇▆▆▅▅▇█▇▇▆▆▅██▇▇▆▆▅▆▇▆▆▅▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▅▇█▇▇▆▆▅██▇▇▆▆▅▆▇▆▆▅▅▅▄▆▆▇▇▆"
+   },
+   {
+    "sala": "Multiplex Canning",
+    "funciones": 238,
+    "titulos": 10,
+    "hasta": "2026-12-23",
+    "hace_7_dias": 423,
+    "scrapeadas": 267,
+    "publicadas": 267,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "█▇▇▇▇▆▆███▇▇▆▆▅▇▆▆▆▅▅▇▇▇▆▆▅▅"
+   },
+   {
+    "sala": "Multiplex Belgrano",
+    "funciones": 237,
+    "titulos": 19,
+    "hasta": "2026-12-23",
+    "hace_7_dias": 544,
+    "scrapeadas": 282,
+    "publicadas": 284,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "█▇▇▇▆▆▅▄██▇▆▆▅█▇▆▆▅▅▄▇▇▇▆▅▅▄"
+   },
+   {
+    "sala": "Multiplex Lavalle",
+    "funciones": 237,
+    "titulos": 16,
+    "hasta": "2026-12-23",
+    "hace_7_dias": 449,
+    "scrapeadas": 270,
+    "publicadas": 270,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▇▇▆▇▆▆▅███▇▇▆▆▇▇▇▇▆▆▅▇▇▆▆▅▅▅"
    },
    {
     "sala": "Cines Pixel",
-    "funciones": 39,
-    "titulos": 11,
+    "funciones": 34,
+    "titulos": 10,
     "hasta": "2026-12-02",
     "hace_7_dias": 40,
-    "scrapeadas": 55,
-    "publicadas": 55,
+    "scrapeadas": 51,
+    "publicadas": 51,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "____________________▄▃██▇▆▅▄"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "_____________▄▃██▇▆▅▄▃██▇▆▅▄"
    },
    {
     "sala": "Cinépolis Houssay",
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 18,
-    "scrapeadas": 16,
-    "publicadas": 16,
+    "hace_7_dias": 15,
+    "scrapeadas": 17,
+    "publicadas": 17,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "███▇▇▇▇▇▆▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇▇"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "█▇███████████████▇▇▇▇▇▇▇▇███"
    },
    {
     "sala": "Cinépolis Recoleta",
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 45,
+    "hace_7_dias": 40,
     "scrapeadas": 44,
-    "publicadas": 44,
+    "publicadas": 46,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▇▇▇▇▇▇█▇▇▆▅▅▅▅▅▅▅▇▇▇█▇▇█▇▇▇▇"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▇▇▆▅▅▅▅▅▅▅▇▇▇█▇▇█▇▇▇▇▇▆▅▆▇▇▇"
    },
    {
     "sala": "Showcase Belgrano",
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 40,
-    "scrapeadas": 36,
-    "publicadas": 36,
+    "hace_7_dias": 36,
+    "scrapeadas": 37,
+    "publicadas": 37,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▇▇▇█▇▇▇▇▇▇▇▇▇▇▇▇▇█▇▇▇▇▇█▇▇▇▇"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▆▆▆▆▆▆▆▆▆▆▇▆▆▆▆▆▇▆▆▆▆▆▆█▆▆▆▆"
    }
   ],
   "madrid": [
    {
     "sala": "Cines Ideal",
-    "funciones": 210,
-    "titulos": 29,
+    "funciones": 178,
+    "titulos": 18,
     "hasta": "2027-01-19",
-    "hace_7_dias": 30,
+    "hace_7_dias": 210,
     "scrapeadas": 0,
-    "publicadas": 237,
+    "publicadas": 206,
     "a_mano": 0,
-    "fuente_viva": "1 de 7 días",
-    "dias_sin_contestar": 1,
+    "fuente_viva": "2 de 7 días",
+    "dias_sin_contestar": 4,
     "motivo": "yelmocines.es no devolvió la cartelera (¿Cloudflare?)",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂█▇"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▆▆▅██▇▇▆▅"
    },
    {
     "sala": "Cines Princesa",
-    "funciones": 111,
-    "titulos": 27,
-    "hasta": "2026-11-26",
-    "hace_7_dias": 0,
-    "scrapeadas": 152,
-    "publicadas": 152,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄███▇▆▅▄█▇▇▇▆▅▄▃▂_____███▇▆▅"
-   },
-   {
-    "sala": "Cineteca Madrid",
-    "funciones": 78,
-    "titulos": 64,
-    "hasta": "2027-01-03",
-    "hace_7_dias": 47,
-    "scrapeadas": 78,
-    "publicadas": 78,
+    "funciones": 117,
+    "titulos": 21,
+    "hasta": "2026-12-03",
+    "hace_7_dias": 111,
+    "scrapeadas": 158,
+    "publicadas": 158,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄▆▅▇▇▆▆▆▆▆▅▅▅▅▅▅▅▆▅▅▅▅▆██▇▇▇"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▇▇▇▇▆▅▄▃▂_____███▇▆▅▄███▇▆▅"
+   },
+   {
+    "sala": "Cineteca Madrid",
+    "funciones": 68,
+    "titulos": 55,
+    "hasta": "2027-01-03",
+    "hace_7_dias": 78,
+    "scrapeadas": 68,
+    "publicadas": 68,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▆▆▆▅▅▅▅▅▅▅▆▅▅▅▅▆██▇▇▇▇▇▆▇▇▆▆"
+   },
+   {
+    "sala": "Cine Doré",
+    "funciones": 65,
+    "titulos": 46,
+    "hasta": "2026-12-30",
+    "hace_7_dias": 20,
+    "scrapeadas": 69,
+    "publicadas": 65,
+    "a_mano": 10,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▂▂▂▂▂█▇▇▇▇▆▆▆▆▆▅▅▅▄▄▄▃▄▃████"
    },
    {
     "sala": "Renoir Plaza de España",
-    "funciones": 57,
-    "titulos": 8,
-    "hasta": "2026-11-26",
-    "hace_7_dias": 0,
-    "scrapeadas": 77,
-    "publicadas": 77,
+    "funciones": 60,
+    "titulos": 7,
+    "hasta": "2026-12-03",
+    "hace_7_dias": 57,
+    "scrapeadas": 80,
+    "publicadas": 80,
     "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
+    "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄███▇▆▅▄███▇▆▅▄▃▂_____███▇▆▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄███▇▆▅▄▃▂_____███▇▆▅▄███▇▆▅"
+   },
+   {
+    "sala": "Sala Equis",
+    "funciones": 58,
+    "titulos": 16,
+    "hasta": "2026-12-30",
+    "hace_7_dias": 12,
+    "scrapeadas": 58,
+    "publicadas": 58,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▇▇▇▆▆▆▆▆▆▅▅▅▅▄▄▄▄▃▃▃▂▂▂███▇▇"
+   },
+   {
+    "sala": "Embajadores Ercilla",
+    "funciones": 52,
+    "titulos": 35,
+    "hasta": "2026-12-28",
+    "hace_7_dias": 49,
+    "scrapeadas": 60,
+    "publicadas": 60,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄██▇▇▆▅▄█▇▇▆▆▅▅█▇▇▆▅▅▄█▇▇▇▆▅"
    },
    {
     "sala": "Golem Madrid",
-    "funciones": 49,
-    "titulos": 11,
-    "hasta": "2026-11-26",
-    "hace_7_dias": 53,
+    "funciones": 50,
+    "titulos": 12,
+    "hasta": "2026-12-03",
+    "hace_7_dias": 55,
     "scrapeadas": 67,
     "publicadas": 67,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄▇▇▇▆▅▄▄▇▇▇▇▆▅▃▇▇█▇▆▅▄██▆▇▆▅"
-   },
-   {
-    "sala": "Embajadores Glorieta",
-    "funciones": 47,
-    "titulos": 26,
-    "hasta": "2026-12-27",
-    "hace_7_dias": 55,
-    "scrapeadas": 56,
-    "publicadas": 56,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄█▇▇▆▅▄▄▇▇▇▇▆▅▄▇▇▇▇▆▅▅██▇▆▅▅"
-   },
-   {
-    "sala": "Embajadores Ercilla",
-    "funciones": 45,
-    "titulos": 32,
-    "hasta": "2026-12-22",
-    "hace_7_dias": 53,
-    "scrapeadas": 54,
-    "publicadas": 54,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄█▇▇▆▅▄▄██▇▇▆▅▄█▇▇▆▆▅▅█▇▇▆▅▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▇▇▇▇▆▅▃▇▇█▇▆▅▄██▆▇▆▅▄███▇▆▅"
    },
    {
     "sala": "Renoir Retiro",
-    "funciones": 36,
-    "titulos": 8,
-    "hasta": "2026-11-26",
-    "hace_7_dias": 0,
-    "scrapeadas": 52,
-    "publicadas": 51,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄███▇▆▅▄▇▇▇▇▆▅▄▃▂_____███▇▆▅"
-   },
-   {
-    "sala": "Cine Doré",
-    "funciones": 28,
-    "titulos": 28,
-    "hasta": "2026-12-16",
-    "hace_7_dias": 46,
-    "scrapeadas": 30,
-    "publicadas": 28,
-    "a_mano": 14,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃▂▂▇▇██▂▂▂▂▂████▇▇▆▆▆▆▆▅▅▅▄▄"
-   },
-   {
-    "sala": "Cines Callao",
-    "funciones": 24,
-    "titulos": 4,
-    "hasta": "2026-12-20",
-    "hace_7_dias": 6,
-    "scrapeadas": 27,
-    "publicadas": 27,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▃█▇▆▅▅▄▃▇▇▇▅▄▃▂█▆▆▅▄▃▂▁▇▇▆▆▅"
-   },
-   {
-    "sala": "Cine Estudio",
-    "funciones": 19,
-    "titulos": 16,
+    "funciones": 45,
+    "titulos": 5,
     "hasta": "2026-12-03",
-    "hace_7_dias": 17,
-    "scrapeadas": 21,
-    "publicadas": 21,
+    "hace_7_dias": 95,
+    "scrapeadas": 57,
+    "publicadas": 57,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▄▅▆▆▅▅▄▄▄██▇▇▆▆▆▆▅▅▄▄▄▄▆▆▅▅▅"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▇▇▇▆▅▅▄▃▂_____███▇▆▅█▇██▇▆▅"
+   },
+   {
+    "sala": "Embajadores Glorieta",
+    "funciones": 38,
+    "titulos": 21,
+    "hasta": "2027-01-11",
+    "hace_7_dias": 50,
+    "scrapeadas": 47,
+    "publicadas": 47,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▇▇▇▇▆▅▄▇▇▇▇▆▅▅██▇▆▅▅▄▇▇▆▆▅▄"
    },
    {
     "sala": "Artistic Metropol",
-    "funciones": 18,
+    "funciones": 24,
     "titulos": 12,
-    "hasta": "2026-11-26",
-    "hace_7_dias": 25,
-    "scrapeadas": 24,
-    "publicadas": 24,
+    "hasta": "2026-12-10",
+    "hace_7_dias": 33,
+    "scrapeadas": 30,
+    "publicadas": 30,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "▅▅▆▅▅▅▅▅▅▇▇▆▅▆▅█▇▆▅▅▅▄▇▆▅▅▅▄"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▅▅▇▇▆▅▆▅█▇▆▅▅▅▄▇▆▅▅▅▄▅█▇▆▆▅▅"
    },
    {
-    "sala": "Sala Equis",
-    "funciones": 12,
-    "titulos": 8,
-    "hasta": "2026-11-29",
-    "hace_7_dias": 28,
-    "scrapeadas": 12,
-    "publicadas": 12,
+    "sala": "Cines Callao",
+    "funciones": 19,
+    "titulos": 4,
+    "hasta": "2026-12-28",
+    "hace_7_dias": 24,
+    "scrapeadas": 25,
+    "publicadas": 25,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "____██▇▇▇▇▇▆▆▆▆▆▆▅▅▅▄▄▄▄▄▃▃▂"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▃▇▇▇▆▅▃▂█▇▇▆▄▃▂▂█▇▇▆▆▅▇▇▆▆▆▅"
+   },
+   {
+    "sala": "Cine Estudio",
+    "funciones": 15,
+    "titulos": 10,
+    "hasta": "2026-12-06",
+    "hace_7_dias": 19,
+    "scrapeadas": 15,
+    "publicadas": 15,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "▄▄██▇▇▆▆▆▆▅▅▄▄▄▄▆▆▅▅▅▄▆▆▅▅▄▄"
    },
    {
     "sala": "Museo Reina Sofía",
-    "funciones": 8,
-    "titulos": 8,
+    "funciones": 4,
+    "titulos": 4,
     "hasta": "2026-12-12",
-    "hace_7_dias": 14,
-    "scrapeadas": 8,
-    "publicadas": 8,
+    "hace_7_dias": 8,
+    "scrapeadas": 4,
+    "publicadas": 4,
     "a_mano": 0,
     "fuente_viva": "7 de 7 días",
     "dias_sin_contestar": 0,
     "motivo": "",
-    "ultima_vez_con_funciones": "2026-11-23",
-    "cuatro_semanas": "████▇▇▇▇▇▇▇▆▅▅▅▅▅▄▃▃▆▆▆▆▅▅▄▄"
+    "ultima_vez_con_funciones": "2026-11-30",
+    "cuatro_semanas": "████▆▆▆▆▆▆▅▄▃▆▆▆▆▆▅▅▄▄▄▄▄▃▃▃"
    }
   ]
  },
@@ -1888,12 +1834,6 @@
     "titulo": "Biblioteca del Congreso: la columna Ciclo trae el tipo de actividad («Cine») (1 caso). No es un ciclo: va vacío. Por ejemplo:…",
     "efimero": false
    },
-   "categorias/ba/director-con-numeros/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Directores con años o duraciones adentro (2 casos) en Sala Lúcida (2). El scraper leyó la ficha entera.…",
-    "efimero": false
-   },
    "categorias/ba/director-relleno/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1912,12 +1852,6 @@
     "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (3 casos) en Cinema Club Lomas de Zamora,…",
     "efimero": false
    },
-   "categorias/ba/titulo-gritado/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Títulos con un tramo en mayúsculas (7 casos, 8 funciones) en Arthaus, Bellas Artes (2), Centro Cultural…",
-    "efimero": false
-   },
    "categorias/ba/titulo-parece-ciclo/Cacodelphia": {
     "desde": "2026-11-25",
     "sev": "ERROR",
@@ -1928,12 +1862,6 @@
     "desde": "2026-11-28",
     "sev": "ERROR",
     "titulo": "Centro Cultural 25 de Mayo: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
-    "efimero": false
-   },
-   "categorias/ba/titulo-parece-ciclo/Cine Gaumont": {
-    "desde": "2026-11-20",
-    "sev": "ERROR",
-    "titulo": "Cine Gaumont: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso, 7…",
     "efimero": false
    },
    "categorias/ba/titulo-parece-ciclo/Filo Cine": {
@@ -1990,34 +1918,10 @@
     "titulo": "Títulos con un tramo en mayúsculas (3 casos, 6 funciones) en Artistic Metropol (3). Pasarlos por…",
     "efimero": false
    },
-   "festivales/-/sin-lista/Infinito Super 8": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Infinito Super 8: 8 programas sin lista de películas («Rescates: sesión 1», «Competencia Internacional»,…",
-    "efimero": false
-   },
-   "festivales/-/suelto/Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires (2 funciones en Sala Lúcida)…",
-    "efimero": false
-   },
    "festivales/-/suelto/Semana del Festival de Biarritz en Buenos Aires": {
     "desde": "2026-11-27",
     "sev": "AVISO",
     "titulo": "Semana del Festival de Biarritz en Buenos Aires (6 funciones en Sala Lugones) aparece en la pestaña…",
-    "efimero": false
-   },
-   "festivales/-/web-no-abre/Festival de Cine Indígena BAIn": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Festival de Cine Indígena BAIn: no se pudo leer su web (HTTP 400): esta semana no se sabe si cambió la…",
-    "efimero": true
-   },
-   "fichas/ba/director-que-no-es-un-nombre/-": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "Director que no es un nombre: Sala Lúcida ×2. Ejemplo (Sala Lúcida): Artacho Jurado, Sinfonia de un…",
     "efimero": false
    },
    "fichas/ba/dos-titulos-en-el-mismo-horario/-": {
@@ -2074,6 +1978,18 @@
     "titulo": "Dos títulos en el mismo horario: Golem Madrid ×20, Artistic Metropol ×10, Embajadores Ercilla ×9,…",
     "efimero": false
    },
+   "fichas/madrid/sin-director/-": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "13 funciones sin director: Cines Callao (13/19).",
+    "efimero": false
+   },
+   "fichas/madrid/sin-letterboxd/-": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "13 funciones sin link de Letterboxd: Cines Callao (13/19).",
+    "efimero": false
+   },
    "fichas/madrid/sin-ningun-dato/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2092,34 +2008,10 @@
     "titulo": "Post to Instagram (workflow): fallaron 1 de 40 corridas de la semana, la última el 18/11.",
     "efimero": false
    },
-   "fuentes/ba/de-cache/CCK": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "CCK: publica 9 funciones pero su fuente no contesta hace 3 días: no se pudo leer palaciolibertad.gob.ar/cine/.…",
-    "efimero": false
-   },
    "fuentes/ba/de-cache/Centro Cultural Borges": {
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Centro Cultural Borges: publica 14 funciones pero su fuente no contesta hace 3 días: la API no contesta; se publica el caché de la…",
-    "efimero": false
-   },
-   "fuentes/ba/faltantes/Espacio INCAA Morón": {
-    "desde": "2026-11-24",
-    "sev": "ERROR",
-    "titulo": "Espacio INCAA Morón: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
-    "efimero": false
-   },
-   "fuentes/ba/faltantes/MALBA": {
-    "desde": "2026-11-29",
-    "sev": "ERROR",
-    "titulo": "MALBA: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
-    "efimero": false
-   },
-   "fuentes/ba/floja/Atlas Caballito": {
-    "desde": "2026-11-27",
-    "sev": "AVISO",
-    "titulo": "Atlas Caballito está por debajo de lo habitual: 52 funciones de 48 películas, contra ~161 de siempre.",
     "efimero": false
    },
    "fuentes/ba/floja/Centro Cultural 25 de Mayo": {
@@ -2128,28 +2020,10 @@
     "titulo": "Centro Cultural 25 de Mayo está por debajo de lo habitual: 3 funciones de 3 películas, contra ~8 de siempre.",
     "efimero": false
    },
-   "fuentes/ba/floja/Espacio INCAA Morón": {
-    "desde": "2026-11-28",
-    "sev": "AVISO",
-    "titulo": "Espacio INCAA Morón está por debajo de lo habitual: 1 función de 1 película, contra ~5 de siempre.",
-    "efimero": false
-   },
-   "fuentes/ba/floja/MALBA": {
-    "desde": "2026-11-29",
-    "sev": "AVISO",
-    "titulo": "MALBA está por debajo de lo habitual: 5 funciones de 5 películas, contra ~16 de siempre.",
-    "efimero": false
-   },
    "fuentes/ba/horizonte/-": {
     "desde": "2026-11-17",
     "sev": "AVISO",
     "titulo": "Se quedan sin programación entre hoy y mañana: Lumiton (hasta el 25/11; suele tener ~16 días por delante).…",
-    "efimero": false
-   },
-   "fuentes/ba/scraper-avisa/Casa del Bicentenario": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Casa del Bicentenario publica 9 funciones, pero su scraper avisa: el listado no contesta (HTTP Error 403:…",
     "efimero": false
    },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
@@ -2170,6 +2044,12 @@
     "titulo": "Cinema Club Recoleta publica 4 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper…",
     "efimero": false
    },
+   "fuentes/ba/sin-funciones/Arthaus": {
+    "desde": "2026-12-01",
+    "sev": "AVISO",
+    "titulo": "Arthaus lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no…",
+    "efimero": false
+   },
    "fuentes/ba/sin-funciones/Bellas Artes": {
     "desde": "2026-11-29",
     "sev": "AVISO",
@@ -2178,8 +2058,20 @@
    },
    "fuentes/ba/sin-funciones/Biblioteca Nacional": {
     "desde": "2026-11-29",
+    "sev": "ERROR",
+    "titulo": "Biblioteca Nacional: lleva 2 días sin ninguna función (traía ~2 por día), pero la fuente publica 2 ítems en la listing. El…",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/CCK": {
+    "desde": "2026-12-01",
+    "sev": "ERROR",
+    "titulo": "CCK: lleva 1 día sin ninguna función (traía ~5 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No…",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/CEA": {
+    "desde": "2026-12-01",
     "sev": "AVISO",
-    "titulo": "Biblioteca Nacional lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido,…",
+    "titulo": "CEA lleva 1 día sin ninguna función (traía ~3 por día); entra y sale del cero seguido, puede que no haya…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
@@ -2190,8 +2082,8 @@
    },
    "fuentes/ba/sin-funciones/Cineclub Turdera": {
     "desde": "2026-11-28",
-    "sev": "AVISO",
-    "titulo": "Cineclub Turdera lleva 1 día sin ninguna función (traía ~1 por día); entra y sale del cero seguido, puede…",
+    "sev": "ERROR",
+    "titulo": "Cineclub Turdera: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Club Lucero": {
@@ -2236,6 +2128,13 @@
     "efimero": false,
     "cerrado": "2026-11-29"
    },
+   "categorias/ba/director-con-numeros/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Directores con años o duraciones adentro (2 casos) en Sala Lúcida (2). El scraper leyó la ficha entera.…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
    "categorias/ba/titulo-con-ciclo/Centro Cultural Borges": {
     "desde": "2026-11-16",
     "sev": "ERROR",
@@ -2250,12 +2149,26 @@
     "efimero": false,
     "cerrado": "2026-11-20"
    },
+   "categorias/ba/titulo-gritado/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Títulos con un tramo en mayúsculas (7 casos, 8 funciones) en Arthaus, Bellas Artes (2), Centro Cultural…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
    "categorias/ba/titulo-no-es-pelicula/Amorina": {
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Amorina: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por…",
     "efimero": false,
     "cerrado": "2026-11-21"
+   },
+   "categorias/ba/titulo-parece-ciclo/Cine Gaumont": {
+    "desde": "2026-11-20",
+    "sev": "ERROR",
+    "titulo": "Cine Gaumont: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso, 7…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
    },
    "categorias/madrid/director-con-de/-": {
     "desde": "2026-11-16",
@@ -2383,6 +2296,20 @@
     "efimero": false,
     "cerrado": "2026-11-29"
    },
+   "festivales/-/sin-lista/Infinito Super 8": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Infinito Super 8: 8 programas sin lista de películas («Rescates: sesión 1», «Competencia Internacional»,…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
+   "festivales/-/suelto/Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires (2 funciones en Sala Lúcida)…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
    "festivales/-/suelto/Semana del 41° Festival Internacional MDQ en Gaumont": {
     "desde": "2026-11-19",
     "sev": "AVISO",
@@ -2418,6 +2345,20 @@
     "efimero": true,
     "cerrado": "2026-11-29"
    },
+   "festivales/-/web-no-abre/Festival de Cine Indígena BAIn": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Festival de Cine Indígena BAIn: no se pudo leer su web (HTTP 400): esta semana no se sabe si cambió la…",
+    "efimero": true,
+    "cerrado": "2026-12-01"
+   },
+   "fichas/ba/director-que-no-es-un-nombre/-": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "Director que no es un nombre: Sala Lúcida ×2. Ejemplo (Sala Lúcida): Artacho Jurado, Sinfonia de un…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
    "fichas/ba/titulo-que-son-varias-peliculas/Filo Cine": {
     "desde": "2026-11-16",
     "sev": "ERROR",
@@ -2432,26 +2373,19 @@
     "efimero": false,
     "cerrado": "2026-11-17"
    },
-   "fichas/madrid/sin-director/-": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "15 funciones sin director: Cines Callao (15/24).",
-    "efimero": false,
-    "cerrado": "2026-11-25"
-   },
-   "fichas/madrid/sin-letterboxd/-": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "15 funciones sin link de Letterboxd: Cines Callao (15/24).",
-    "efimero": false,
-    "cerrado": "2026-11-25"
-   },
    "fuentes/ba/de-cache/Bellas Artes": {
     "desde": "2026-11-26",
     "sev": "ERROR",
     "titulo": "Bellas Artes: publica 2 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false,
     "cerrado": "2026-11-27"
+   },
+   "fuentes/ba/de-cache/CCK": {
+    "desde": "2026-11-16",
+    "sev": "ERROR",
+    "titulo": "CCK: publica 9 funciones pero su fuente no contesta hace 3 días: no se pudo leer palaciolibertad.gob.ar/cine/.…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
    },
    "fuentes/ba/de-cache/Casa de la Lectura y la Escritura": {
     "desde": "2026-11-26",
@@ -2474,6 +2408,20 @@
     "efimero": false,
     "cerrado": "2026-11-27"
    },
+   "fuentes/ba/faltantes/Espacio INCAA Morón": {
+    "desde": "2026-11-24",
+    "sev": "ERROR",
+    "titulo": "Espacio INCAA Morón: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
+   "fuentes/ba/faltantes/MALBA": {
+    "desde": "2026-11-29",
+    "sev": "ERROR",
+    "titulo": "MALBA: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
    "fuentes/ba/faltantes/Sala Lúcida": {
     "desde": "2026-11-24",
     "sev": "ERROR",
@@ -2487,6 +2435,13 @@
     "titulo": "Arthaus está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
     "efimero": false,
     "cerrado": "2026-11-29"
+   },
+   "fuentes/ba/floja/Atlas Caballito": {
+    "desde": "2026-11-27",
+    "sev": "AVISO",
+    "titulo": "Atlas Caballito está por debajo de lo habitual: 52 funciones de 48 películas, contra ~161 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-01"
    },
    "fuentes/ba/floja/Centro Cultural Borges": {
     "desde": "2026-11-24",
@@ -2523,12 +2478,26 @@
     "efimero": false,
     "cerrado": "2026-11-28"
    },
+   "fuentes/ba/floja/Espacio INCAA Morón": {
+    "desde": "2026-11-28",
+    "sev": "AVISO",
+    "titulo": "Espacio INCAA Morón está por debajo de lo habitual: 1 función de 1 película, contra ~5 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
    "fuentes/ba/floja/La Tomada": {
     "desde": "2026-11-24",
     "sev": "AVISO",
     "titulo": "La Tomada está por debajo de lo habitual: 3 funciones de 3 películas, contra ~17 de siempre.",
     "efimero": false,
     "cerrado": "2026-11-29"
+   },
+   "fuentes/ba/floja/MALBA": {
+    "desde": "2026-11-29",
+    "sev": "AVISO",
+    "titulo": "MALBA está por debajo de lo habitual: 5 funciones de 5 películas, contra ~16 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-01"
    },
    "fuentes/ba/floja/Universidad del Cine": {
     "desde": "2026-11-26",
@@ -2544,6 +2513,13 @@
     "efimero": false,
     "cerrado": "2026-11-20"
    },
+   "fuentes/ba/scraper-avisa/Casa del Bicentenario": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Casa del Bicentenario publica 9 funciones, pero su scraper avisa: el listado no contesta (HTTP Error 403:…",
+    "efimero": false,
+    "cerrado": "2026-12-01"
+   },
    "fuentes/ba/scraper-avisa/Cine Cosmos": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2557,13 +2533,6 @@
     "titulo": "Cine Gaumont publica 123 funciones, pero su scraper avisa: la API no contestó el 05/12.",
     "efimero": false,
     "cerrado": "2026-11-28"
-   },
-   "fuentes/ba/sin-funciones/CEA": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "CEA: lleva 30 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
-    "efimero": false,
-    "cerrado": "2026-11-18"
    },
    "fuentes/madrid/floja/Cines Callao": {
     "desde": "2026-11-17",
