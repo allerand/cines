@@ -6425,8 +6425,9 @@
     "year": 2025,
     "duration": 105,
     "genre": "Documental",
+    "clase_titulo": "exacto",
     "original_title": "Diciembre",
-    "clase_titulo": "exacto"
+    "sin_hints": "el único estreno entre varias que se llaman así"
   },
   "el extraño": {
     "url": "https://letterboxd.com/film/the-stranger/",
@@ -17614,7 +17615,7 @@
     "sin_hints": "título"
   },
   "pedro en el país": {
-    "url": "",
+    "url": "https://letterboxd.com/film/pedro-en-el-pais/",
     "title_en": "Pedro en el país",
     "director": "María Alché, Benjamín Naishtat",
     "country": "Argentina, Mexico",
@@ -37579,16 +37580,12 @@
     "original_title": "¡Qué cojones es un hombre?"
   },
   "dune|1984": {
-    "url": "https://letterboxd.com/film/dune/",
-    "title_en": "Dune",
-    "director": "David Lynch",
-    "country": "USA",
-    "year": 1984,
-    "duration": 136,
-    "genre": "Aventura, Ciencia ficción",
-    "clase_titulo": "exacto",
-    "title_es": "Dunas",
-    "original_title": "Dune"
+    "url": "",
+    "title_en": "DUNE",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   },
   "memotest|2026": {
     "url": "https://letterboxd.com/film/memotest/",
@@ -38526,7 +38523,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "hay películas que se llaman así: Salta Conmigo (None); Stand by Me (1986) sólo se le parece",
-    "fecha": "2026-11-27",
+    "fecha": "2026-12-01",
     "con_duracion": false,
     "desempate": ""
   },
@@ -38867,8 +38864,8 @@
     "country": "",
     "year": null,
     "duration": null,
-    "sin_ficha": "se llama así pero no dura 180 min: BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING (2026, 195 min)",
-    "fecha": "2026-11-26",
+    "sin_ficha": "ninguna película se llama así",
+    "fecha": "2026-12-01",
     "con_duracion": true,
     "desempate": ""
   },
@@ -38880,7 +38877,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 180 min: National Theatre Live: Hamlet (2015, 217 min), National Theatre Live: Hamlet (2026, 160 min), National Theatre Live: Hamlet (2010, 210 min)",
-    "fecha": "2026-11-26",
+    "fecha": "2026-12-01",
     "con_duracion": true,
     "desempate": ""
   },
@@ -39537,7 +39534,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna se llama así y lo que aparece no es estreno: One Piece: Clockwork Island Adventure (2001), One Piece: Dead End Adventure (2003), One Piece: Adventure of Nebulandia (2015), One Piece: Episode of Luffy - Hand Island Adventure (2012)",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-01",
     "con_duracion": false,
     "desempate": ""
   },
@@ -41127,5 +41124,453 @@
     "genre": "Fantasía, Aventura",
     "title_es": "Excalibur",
     "original_title": "Excalibur"
+  },
+  "i want your sex": {
+    "url": "https://letterboxd.com/film/i-want-your-sex/",
+    "title_en": "I Want Your Sex",
+    "director": "Gregg Araki",
+    "country": "USA",
+    "year": 2026,
+    "duration": 90,
+    "genre": "Misterio, Thriller",
+    "title_es": "Quiero tu sexo",
+    "original_title": "I Want Your Sex"
+  },
+  "trinidad": {
+    "url": "https://letterboxd.com/film/trinidad-2026/",
+    "title_en": "Trinidad",
+    "director": "Laura Alvea, José F. Ortuño",
+    "country": "Spain",
+    "year": 2026,
+    "duration": null,
+    "genre": "Acción, Crimen",
+    "original_title": "Trinidad"
+  },
+  "cerdos y acorazados": {
+    "url": "",
+    "title_en": "Cerdos y acorazados",
+    "director": "Shōhei Imamura",
+    "country": "Japan",
+    "year": 1961,
+    "duration": 108,
+    "genre": "Crimen, Drama",
+    "title_es": "Cerdos y acorazados",
+    "original_title": "豚と軍艦"
+  },
+  "intenciones de asesinato": {
+    "url": "",
+    "title_en": "Intenciones de asesinato",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "madam onboro": {
+    "url": "",
+    "title_en": "Madam Onboro",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la mujer insecto": {
+    "url": "",
+    "title_en": "La mujer insecto",
+    "director": "Shōhei Imamura",
+    "country": "Japan",
+    "year": 1963,
+    "duration": 123,
+    "genre": "Drama",
+    "title_es": "La mujer insecto",
+    "original_title": "にっぽん昆虫記"
+  },
+  "el profundo deseo de los dioses": {
+    "url": "",
+    "title_en": "El profundo deseo de los dioses",
+    "director": "Shōhei Imamura",
+    "country": "Japan",
+    "year": 1968,
+    "duration": 173,
+    "genre": "Drama",
+    "title_es": "El profundo deseo de los dioses",
+    "original_title": "神々の深き欲望"
+  },
+  "asesinos en fuga": {
+    "url": "",
+    "title_en": "Asesinos en fuga",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "fin del rey del crimen": {
+    "url": "",
+    "title_en": "Fin del rey del crimen",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "se acerca la noche": {
+    "url": "",
+    "title_en": "Se acerca la noche",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "los sobornados": {
+    "url": "",
+    "title_en": "Los sobornados",
+    "director": "Fritz Lang",
+    "country": "United States",
+    "year": 1953,
+    "duration": 89,
+    "genre": "Crimen, Thriller",
+    "title_es": "Los sobornados",
+    "original_title": "The Big Heat"
+  },
+  "me despierto gritando": {
+    "url": "",
+    "title_en": "Me despierto gritando",
+    "director": "H. Bruce Humberstone",
+    "country": "United States",
+    "year": 1941,
+    "duration": 82,
+    "genre": "Misterio, Crimen",
+    "title_es": "¿Quién mató a Vicky?",
+    "original_title": "I Wake Up Screaming"
+  },
+  "un cine en concreto": {
+    "url": "https://letterboxd.com/film/un-cine-en-concreto/",
+    "title_en": "A Concrete Cinema",
+    "director": "Luz Ruciello",
+    "country": "Argentina",
+    "year": 2017,
+    "duration": 77,
+    "genre": "Documental",
+    "original_title": "Un cine en concreto"
+  },
+  "la psicópata": {
+    "url": "https://letterboxd.com/film/victorian-psycho/",
+    "title_en": "Victorian Psycho",
+    "director": "Zachary Wigon",
+    "country": "USA, UK",
+    "year": 2026,
+    "duration": 102,
+    "genre": "Terror, Thriller",
+    "clase_titulo": "exacto",
+    "title_es": "La Psicópata",
+    "original_title": "Victorian Psycho",
+    "sin_hints": "título y duración"
+  },
+  "¡behemoth!": {
+    "url": "https://letterboxd.com/film/behemoth-2026/",
+    "title_en": "Behemoth!",
+    "director": "Tony Gilroy",
+    "country": "USA",
+    "year": 2026,
+    "duration": 127,
+    "genre": "Música, Drama",
+    "clase_titulo": "exacto",
+    "title_es": "¡Behemoth! Una vida. En piezas",
+    "original_title": "Behemoth!",
+    "sin_hints": "título y duración"
+  },
+  "shaun, el cordero": {
+    "url": "https://letterboxd.com/film/shaun-the-sheep-movie/",
+    "title_en": "Shaun the Sheep Movie",
+    "director": "Mark Burton, Richard Starzak",
+    "country": "UK, France",
+    "year": 2015,
+    "duration": 85,
+    "genre": "Comedia, Familiar",
+    "clase_titulo": "exacto",
+    "title_es": "La oveja Shaun: La película",
+    "original_title": "Shaun the Sheep Movie",
+    "sin_hints": "título y duración"
+  },
+  "la navidad de la familia garcía": {
+    "url": "",
+    "title_en": "LA NAVIDAD DE LA FAMILIA GARCÍA",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "se llama así pero no dura 70 min: La Navidad de la familia García (None, 110 min)",
+    "fecha": "2026-12-01",
+    "con_duracion": true,
+    "desempate": ""
+  },
+  "¡behemoth! una vida. en piezas.": {
+    "url": "https://letterboxd.com/film/behemoth-2026/",
+    "title_en": "Behemoth!",
+    "director": "Tony Gilroy",
+    "country": "USA",
+    "year": 2026,
+    "duration": 127,
+    "genre": "Música, Drama",
+    "clase_titulo": "exacto",
+    "title_es": "¡Behemoth! Una vida. En piezas",
+    "original_title": "Behemoth!",
+    "sin_hints": "título"
+  },
+  "hermanados": {
+    "url": "https://letterboxd.com/film/hermanados/",
+    "title_en": "Twinned",
+    "director": "Sebastián Suárez, Diego Morel",
+    "country": "Argentina",
+    "year": 2024,
+    "duration": 96,
+    "genre": "",
+    "clase_titulo": "exacto",
+    "original_title": "Hermanados",
+    "sin_hints": "título"
+  },
+  "la pequeña hermana": {
+    "url": "https://letterboxd.com/film/the-little-sister-2025/",
+    "title_en": "The Little Sister",
+    "director": "Hafsia Herzi",
+    "country": "France, Germany",
+    "year": 2025,
+    "duration": 112,
+    "genre": "Romance, Drama",
+    "clase_titulo": "distinto",
+    "sin_hints": "título local de un estreno"
+  },
+  "la psicopata": {
+    "url": "https://letterboxd.com/film/victorian-psycho/",
+    "title_en": "Victorian Psycho",
+    "director": "Zachary Wigon",
+    "country": "USA, UK",
+    "year": 2026,
+    "duration": 102,
+    "genre": "Terror, Thriller",
+    "clase_titulo": "exacto",
+    "title_es": "La Psicópata",
+    "original_title": "Victorian Psycho",
+    "sin_hints": "título"
+  },
+  "maltratada": {
+    "url": "https://letterboxd.com/film/maltratada/",
+    "title_en": "Maltratada",
+    "director": "Daniel Silveira",
+    "country": "",
+    "year": 2026,
+    "duration": 75,
+    "genre": "Drama",
+    "clase_titulo": "exacto",
+    "original_title": "Maltratada",
+    "sin_hints": "el único estreno entre varias que se llaman así"
+  },
+  "shaun,el cordero: el monstruo de mossy bottom": {
+    "url": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
+    "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "director": "Steve Cox, Matthew Walker",
+    "country": "UK, France",
+    "year": 2026,
+    "duration": 81,
+    "genre": "Comedia, Animación",
+    "clase_titulo": "distinto",
+    "title_es": "La oveja Shaun: Misión calabaza",
+    "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "sin_hints": "título local de un estreno"
+  },
+  "spiderman: (nuevo) nuevo día": {
+    "url": "",
+    "title_en": "SPIDERMAN: (NUEVO) NUEVO DÍA",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "ninguna película se llama así",
+    "fecha": "2026-12-01",
+    "con_duracion": true,
+    "desempate": ""
+  },
+  "ray gunn": {
+    "url": "https://letterboxd.com/film/ray-gunn/",
+    "title_en": "Ray Gunn",
+    "director": "Brad Bird",
+    "country": "USA",
+    "year": 2026,
+    "duration": 120,
+    "genre": "Animación, Ciencia ficción",
+    "clase_titulo": "exacto",
+    "original_title": "Ray Gunn",
+    "sin_hints": "título y duración"
+  },
+  "shaun,el cordero: el monstruo": {
+    "url": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
+    "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "director": "Steve Cox, Matthew Walker",
+    "country": "UK, France",
+    "year": 2026,
+    "duration": 81,
+    "genre": "Comedia, Animación",
+    "clase_titulo": "distinto",
+    "title_es": "La oveja Shaun: Misión calabaza",
+    "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "sin_hints": "título local de un estreno"
+  },
+  "la navidad de la familia garci": {
+    "url": "",
+    "title_en": "LA NAVIDAD DE LA FAMILIA GARCI",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "los días libres": {
+    "url": "https://letterboxd.com/film/los-dias-libres/",
+    "title_en": "The Days Off",
+    "director": "Lucila Mariani",
+    "country": "Argentina, Brazil",
+    "year": 2026,
+    "duration": 84,
+    "genre": "Ciencia ficción, Drama",
+    "original_title": "Los días libres"
+  },
+  "los chicos y la calle": {
+    "url": "",
+    "title_en": "LOS CHICOS Y LA CALLE",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "la única que se llama así es Los chicos y la calle (2002), y puede ser otra",
+    "fecha": "2026-12-01",
+    "con_duracion": false,
+    "desempate": ""
+  },
+  "drunken noodles": {
+    "url": "https://letterboxd.com/film/drunken-noodles/",
+    "title_en": "Drunken Noodles",
+    "director": "Lucio Castro",
+    "country": "USA, Argentina",
+    "year": 2025,
+    "duration": 81,
+    "genre": "Drama, Romance",
+    "original_title": "Drunken Noodles"
+  },
+  "recen por mí": {
+    "url": "https://letterboxd.com/film/pray-for-me-pope-francis-story/",
+    "title_en": "Pray for me: Pope Francis' story",
+    "director": "Facundo Bartucci",
+    "country": "Argentina",
+    "year": 2025,
+    "duration": 110,
+    "genre": "Documental",
+    "original_title": "Recen por mí: la historia de Francisco"
+  },
+  "la sombra|2015": {
+    "url": "https://letterboxd.com/film/la-sombra/",
+    "title_en": "La sombra",
+    "director": "Javier Olivera",
+    "country": "Argentina",
+    "year": 2015,
+    "duration": 72,
+    "genre": "Documental",
+    "original_title": "La sombra"
+  },
+  "truly naked|2026": {
+    "url": "https://letterboxd.com/film/truly-naked/",
+    "title_en": "Truly Naked",
+    "director": "Muriel d'Ansembourg",
+    "country": "Netherlands, Belgium",
+    "year": 2026,
+    "duration": 102,
+    "genre": "Drama, Romance",
+    "title_es": "Truly naked",
+    "original_title": "Truly Naked"
+  },
+  "borges and me|2026": {
+    "url": "https://letterboxd.com/film/borges-and-me/",
+    "title_en": "Borges and Me",
+    "director": "Marc Turtletaub",
+    "country": "Belgium, Netherlands",
+    "year": 2026,
+    "duration": 109,
+    "genre": "Drama",
+    "original_title": "Borges and Me"
+  },
+  "bichos de mar": {
+    "url": "",
+    "title_en": "BICHOS DE MAR",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "fjord": {
+    "url": "https://letterboxd.com/film/fjord-2026/",
+    "title_en": "Fjord",
+    "director": "Cristian Mungiu",
+    "country": "Romania, Norway",
+    "year": 2026,
+    "duration": 147,
+    "genre": "Drama",
+    "title_es": "Fiordo",
+    "original_title": "Fjord"
+  },
+  "tigre de papel": {
+    "url": "https://letterboxd.com/film/paper-tiger-2026/",
+    "title_en": "Paper Tiger",
+    "director": "James Gray",
+    "country": "USA, Brazil",
+    "year": 2026,
+    "duration": 115,
+    "genre": "Thriller, Drama",
+    "title_es": "Paper Tiger. Negocios de familia",
+    "original_title": "Paper Tiger"
+  },
+  "un hombre de su tiempo": {
+    "url": "https://letterboxd.com/film/a-man-of-his-time/",
+    "title_en": "A Man of His Time",
+    "director": "Emmanuel Marre",
+    "country": "France, Belgium",
+    "year": 2026,
+    "duration": 155,
+    "genre": "Historia, Drama",
+    "title_es": "Un hombre de nuestro tiempo",
+    "original_title": "Notre salut"
+  },
+  "soudain": {
+    "url": "https://letterboxd.com/film/all-of-a-sudden-2026/",
+    "title_en": "All of a Sudden",
+    "director": "Ryusuke Hamaguchi",
+    "country": "Japan, France",
+    "year": 2026,
+    "duration": 197,
+    "genre": "Drama"
+  },
+  "desposados": {
+    "url": "https://letterboxd.com/film/desposados/",
+    "title_en": "Desposados",
+    "director": "Vicente Villanueva",
+    "country": "",
+    "year": 2026,
+    "duration": null,
+    "genre": "Comedia",
+    "original_title": "Desposados"
+  },
+  "spider-man: brand new brand new day": {
+    "url": "https://letterboxd.com/film/spider-man-brand-new-brand-new-day/",
+    "title_en": "Spider-Man: Brand New Day",
+    "director": "Destin Daniel Cretton",
+    "country": "USA",
+    "year": 2026,
+    "duration": 145,
+    "genre": "Ciencia ficción, Acción",
+    "title_es": "Spider-Man: Un nuevo día",
+    "original_title": "Spider-Man: Brand New Day"
+  },
+  "jueves divergente - sesión de cortos": {
+    "url": "",
+    "title_en": "Jueves Divergente - Sesión de Cortos",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
