@@ -8,6 +8,8 @@ red:
 Los textos son los de sus posts de septiembre a noviembre de 2026, recortados
 en la reseña, como los devolvió la Business Discovery API el 18/11/2026.
 """
+import contextlib
+import io
 import os
 from datetime import date
 
@@ -131,9 +133,11 @@ print("✓ el mismo post subido tres veces da una sola función, y por cada vier
 
 # --- scrape_turdera -----------------------------------------------------------
 class _Hoy(date):
+    HOY = (2026, 11, 18)
+
     @classmethod
     def today(cls):
-        return cls(2026, 11, 18)
+        return cls(*cls.HOY)
 
 
 _date, _graph = scraper.date, scraper._graph_get
@@ -170,6 +174,45 @@ try:
     scraper._graph_get = lambda path, params, **k: {"business_discovery": {"media": {"data": [post("Feliz año", "2026-11-17T13:11:00+0000", "x")]}}}
     assert scraper.scrape_turdera() == [] and "formato" in scraper.FUENTES_CAIDAS["Cineclub Turdera"]
     print("✓ si Meta rechaza el token o los posts cambian de formato, avisa a la auditoría (sin mostrar el token)")
+
+    scraper.FUENTES_CAIDAS.clear()
+    scraper._graph_get = lambda path, params, **k: {"business_discovery": {"media": {"data": []}}}
+    assert scraper.scrape_turdera() == [] and "ningún post" in scraper.FUENTES_CAIDAS["Cineclub Turdera"]
+    print("✓ si Instagram no devuelve ni un post, tampoco es un cero callado")
+
+    # El 30/11/2026 dio cero sin decir nada: los posts de noviembre se seguían
+    # leyendo y ya habían pasado. Un post de diciembre con otro armado (acá, la
+    # ficha sin país) quedaba tapado por ellos.
+    _Hoy.HOY = (2026, 12, 1)
+    DICIEMBRE_RARO = "VIERNES 4/12\n\nRe-Animator (Stuart Gordon, 1985). Terror.\n\n21hs buffet\n22hs proyección"
+    scraper.FUENTES_CAIDAS.clear()
+    scraper._graph_get = lambda path, params, **k: {"business_discovery": {"media": {"data": [
+        post(DICIEMBRE_RARO, "2026-11-30T15:00:00+0000", "dic")] + POSTS}}}
+    salida = io.StringIO()
+    with contextlib.redirect_stdout(salida):
+        assert scraper.scrape_turdera() == []
+    assert "04/12" in scraper.FUENTES_CAIDAS["Cineclub Turdera"], scraper.FUENTES_CAIDAS
+    assert "04/12" in salida.getvalue() and "la última función anunciada, el 27/11" in salida.getvalue(), salida.getvalue()
+    print("✓ una fecha por venir que un post nombra y no se lee avisa a la auditoría, aunque los posts viejos se lean")
+
+    DICIEMBRE = "VIERNES 4/12\n\nRe-Animator (Stuart Gordon, EEUU, 1985). Terror.\n\n21hs buffet\n22hs proyección"
+    scraper.FUENTES_CAIDAS.clear()
+    scraper._graph_get = lambda path, params, **k: {"business_discovery": {"media": {"data": [
+        post(DICIEMBRE_RARO, "2026-11-30T15:00:00+0000", "dic1"),
+        post(DICIEMBRE, "2026-11-30T15:05:00+0000", "dic2")] + POSTS}}}
+    r = scraper.scrape_turdera()
+    assert [(s.fecha, s.title, s.year) for s in r] == [("2026-12-04", "Re-Animator", 1985)], r
+    assert not scraper.FUENTES_CAIDAS
+    print("✓ si otro post del mismo viernes sí se lee, no hay nada que avisar")
+
+    scraper.FUENTES_CAIDAS.clear()
+    scraper._graph_get = lambda path, params, **k: {"business_discovery": {"media": {"data": POSTS}}}
+    salida = io.StringIO()
+    with contextlib.redirect_stdout(salida):
+        assert scraper.scrape_turdera() == []
+    assert not scraper.FUENTES_CAIDAS
+    assert "el último del 17/11; la última función anunciada, el 27/11" in salida.getvalue(), salida.getvalue()
+    print("✓ sin nada por venir, el log dice de cuándo es el último post y la última función: no programó")
 finally:
     scraper.date, scraper._graph_get = _date, _graph
     for k, v in _env.items():

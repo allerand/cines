@@ -11512,15 +11512,35 @@ def _turdera_post(caption: str, publicado: date, permalink: str = "") -> list[Sc
     return out
 
 
+def _turdera_anunciados(caption: str, publicado: date) -> set[str]:
+    """Las fechas que nombra un post con su día ("VIERNES 4/12", "Viernes
+    11/12: …"), se lean o no sus películas."""
+    out: set[str] = set()
+    for linea in (caption or "").split("\n"):
+        m = _TURDERA_DIA_RE.match(linea.strip())
+        if m:
+            fecha = _moron_fecha(int(m.group(3)), int(m.group(2)),
+                                 _MORON_DIAS[_sin_acentos(m.group(1)).lower()], publicado)
+            if fecha:
+                out.add(fecha.isoformat())
+    return out
+
+
+def _turdera_publicado(p: dict) -> Optional[date]:
+    try:
+        return datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(_ART).date()
+    except (KeyError, TypeError, ValueError):
+        return None
+
+
 def _turdera_funciones(posts: list) -> list[Screening]:
     """De todos los posts, una función por viernes: la del post más nuevo."""
     cubiertas: set[str] = set()
     result: list[Screening] = []
     for p in sorted((p for p in posts if isinstance(p, dict)),
-                    key=lambda p: p.get("timestamp", ""), reverse=True):
-        try:
-            publicado = datetime.strptime(p["timestamp"], "%Y-%m-%dT%H:%M:%S%z").astimezone(_ART).date()
-        except (KeyError, ValueError):
+                    key=lambda p: str(p.get("timestamp", "")), reverse=True):
+        publicado = _turdera_publicado(p)
+        if not publicado:
             continue
         funciones = _turdera_post(p.get("caption") or "", publicado, p.get("permalink", ""))
         nuevas = {s.fecha for s in funciones} - cubiertas
@@ -11543,14 +11563,43 @@ def scrape_turdera(semanas: int = 9) -> list[Screening]:
     except Exception as e:
         marcar_fuente_caida(TURDERA_CINE, f"Instagram no contestó: {e}")
         return []
-    posts = data.get("business_discovery", {}).get("media", {}).get("data", [])
+    posts = [p for p in data.get("business_discovery", {}).get("media", {}).get("data", [])
+             if isinstance(p, dict)]
+    if not posts:
+        marcar_fuente_caida(TURDERA_CINE, f"Instagram no devolvió ningún post de @{TURDERA_IG}")
+        return []
     funciones = _turdera_funciones(posts)
-    if posts and not funciones:
-        marcar_fuente_caida(TURDERA_CINE, f"ninguno de sus {len(posts)} posts trae una función "
-                                          f"con el formato de siempre")
     today = date.today()
     cutoff = today + timedelta(weeks=semanas)
-    return [s for s in funciones if today <= date.fromisoformat(s.fecha) <= cutoff]
+    if not funciones:
+        marcar_fuente_caida(TURDERA_CINE, f"ninguno de sus {len(posts)} posts trae una función "
+                                          f"con el formato de siempre")
+    else:
+        # Un post nuevo con otro armado no se notaba: los viejos se seguían
+        # leyendo y la sala quedaba en cero como si no hubiera programado. Una
+        # fecha por venir que un post nombra ("VIERNES 4/12") y que no dio
+        # función es un formato que no se entiende, no una sala sin funciones.
+        leidas = {s.fecha for s in funciones}
+        sin_leer = sorted({f for p in posts if _turdera_publicado(p)
+                           for f in _turdera_anunciados(p.get("caption") or "", _turdera_publicado(p))
+                           if f >= today.isoformat() and f not in leidas})
+        if sin_leer:
+            fechas = ", ".join(f"{date.fromisoformat(f):%d/%m}" for f in sin_leer)
+            print(f"[turdera: anuncian el {fechas} y no se lee]", end=" ", flush=True)
+            marcar_fuente_caida(TURDERA_CINE, f"anuncian el {fechas} pero el post no tiene el "
+                                              f"formato de siempre (película con director, país "
+                                              f"y año, y la hora de la proyección)")
+    result = [s for s in funciones if today <= date.fromisoformat(s.fecha) <= cutoff]
+    if not result:
+        # Sin esto, un cero en el log no dice si la sala no programó o si no se
+        # pudo leer: el último post y la última función que dieron los posts.
+        ultimo = max((d for d in map(_turdera_publicado, posts) if d), default=None)
+        ultima = max((s.fecha for s in funciones), default="")
+        print(f"[turdera: {len(posts)} post{'s' if len(posts) != 1 else ''}"
+              + (f", el último del {ultimo:%d/%m}" if ultimo else "")
+              + (f"; la última función anunciada, el {date.fromisoformat(ultima):%d/%m}" if ultima else "")
+              + "]", end=" ", flush=True)
+    return result
 
 
 # ---------------------------------------------------------------------------
