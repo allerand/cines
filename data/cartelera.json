@@ -22,6 +22,10 @@
       "scrapeadas": 3,
       "publicadas": 3
     },
+    "CCK": {
+      "scrapeadas": 4,
+      "publicadas": 4
+    },
     "Cacodelphia": {
       "scrapeadas": 27,
       "publicadas": 27
@@ -40,8 +44,8 @@
       "publicadas": 3
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 2
+      "scrapeadas": 18,
+      "publicadas": 18
     },
     "Centro Cultural Munro": {
       "scrapeadas": 9,
@@ -11418,6 +11422,38 @@
       "ciclo": "41° Festival Internacional MDQ en Gaumont"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-02",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-02",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-02",
       "hora": "19:10",
@@ -16682,6 +16718,54 @@
       "ciclo": "Semana de Cine Latinoamericano - Cortos II: Territorios"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-03",
+      "hora": "19:00",
+      "title_es": "La Noche Está Marchándose Ya",
+      "title_en": "The Night Is Fading Away",
+      "original_title": "",
+      "director": "Ezequiel Salinas, Ramiro Sonzini",
+      "country": "Argentina",
+      "year": 2025,
+      "duration": 104,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/the-night-is-fading-away/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/630",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Lavalle",
       "fecha": "2026-12-03",
       "hora": "19:05",
@@ -20794,6 +20878,54 @@
       "ciclo": ""
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-04",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-04",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-04",
+      "hora": "19:00",
+      "title_es": "EMI",
+      "title_en": "Emi",
+      "original_title": "Emi",
+      "director": "Ezequiel Erríquez",
+      "country": "Argentina, Uruguay",
+      "year": 2025,
+      "duration": 93,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/emi-2025-1/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/632",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Lavalle",
       "fecha": "2026-12-04",
       "hora": "19:05",
@@ -24570,6 +24702,22 @@
       "ciclo": "Semana del Festival de Biarritz en Buenos Aires"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-05",
+      "hora": "17:00",
+      "title_es": "La Virgen de la Tosquera",
+      "title_en": "The Virgin of the Quarry Lake",
+      "original_title": "La virgen de la tosquera",
+      "director": "Laura Casabé",
+      "country": "Argentina, España",
+      "year": 2025,
+      "duration": 95,
+      "genre": "Thriller, Terror",
+      "letterboxd": "https://letterboxd.com/film/la-virgen-de-la-tosquera/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/633",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-05",
       "hora": "17:10",
@@ -25255,6 +25403,54 @@
       "genre": "Animación, Ciencia ficción",
       "letterboxd": "https://letterboxd.com/film/ray-gunn/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=56",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-05",
+      "hora": "19:00",
+      "title_es": "Ls83",
+      "title_en": "LS83",
+      "original_title": "",
+      "director": "Herman Szwarcbart",
+      "country": "Argentina, Alemania",
+      "year": 2025,
+      "duration": 83,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/ls83/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/631",
       "ciclo": ""
     },
     {
@@ -28138,6 +28334,22 @@
       "ciclo": ""
     },
     {
+      "cine": "CCK",
+      "fecha": "2026-12-06",
+      "hora": "15:30",
+      "title_es": "El nadador",
+      "title_en": "El nadador",
+      "original_title": "",
+      "director": "Gabriela Guillermo",
+      "country": "Uruguay",
+      "year": 2022,
+      "duration": 70,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/el-nadador/",
+      "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
+      "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
+    },
+    {
       "cine": "Cinemark Caballito",
       "fecha": "2026-12-06",
       "hora": "15:40",
@@ -29434,6 +29646,22 @@
       "ciclo": "Semana de Cine Latinoamericano - Copia en 35 mm"
     },
     {
+      "cine": "CCK",
+      "fecha": "2026-12-06",
+      "hora": "18:00",
+      "title_es": "Julio, felices por siempre",
+      "title_en": "Julio, felices por siempre",
+      "original_title": "",
+      "director": "Juan Manuel Solé",
+      "country": "Uruguay",
+      "year": 2023,
+      "duration": 92,
+      "genre": "Romance, Comedia",
+      "letterboxd": "https://letterboxd.com/film/julio-felices-por-siempre/",
+      "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
+      "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
+    },
+    {
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-06",
       "hora": "18:10",
@@ -29703,6 +29931,38 @@
       "genre": "Animación, Ciencia ficción",
       "letterboxd": "https://letterboxd.com/film/ray-gunn/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=56",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-06",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-06",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
       "ciclo": ""
     },
     {
@@ -41594,6 +41854,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-09",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-09",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Lavalle",
       "fecha": "2026-12-09",
       "hora": "19:05",
@@ -44282,6 +44574,22 @@
       "ciclo": "Cinco tardes con Ernst Lubitsch"
     },
     {
+      "cine": "CCK",
+      "fecha": "2026-12-13",
+      "hora": "15:30",
+      "title_es": "Las rutas en febrero",
+      "title_en": "Roads in February",
+      "original_title": "",
+      "director": "Katherine Jerković",
+      "country": "Canadá, Uruguay",
+      "year": 2020,
+      "duration": 84,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/roads-in-february/",
+      "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
+      "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
+    },
+    {
       "cine": "MALBA",
       "fecha": "2026-12-13",
       "hora": "16:00",
@@ -44456,6 +44764,22 @@
       "letterboxd": "https://letterboxd.com/film/four-weddings-and-a-funeral/",
       "ticket_url": "https://lumiton.ar/evento/cuatro-bodas-y-un-funeral/",
       "ciclo": ""
+    },
+    {
+      "cine": "CCK",
+      "fecha": "2026-12-13",
+      "hora": "18:00",
+      "title_es": "El nadador",
+      "title_en": "El nadador",
+      "original_title": "",
+      "director": "Gabriela Guillermo",
+      "country": "Uruguay",
+      "year": 2022,
+      "duration": 70,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/el-nadador/",
+      "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
+      "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
     },
     {
       "cine": "Centro Cultural Munro",
