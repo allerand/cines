@@ -7509,9 +7509,25 @@ _BN_PREFIX_RE = re.compile(
     r"estreno|presentaci[oó]n|charla)\s+(?:de|del)\s+", re.IGNORECASE)
 
 
+_BN_DDMMYY_RE = re.compile(r"\b(\d{1,2})/(\d{1,2})/(\d{2})\b")
+
+
+def _bn_cabecera(soup):
+    """El <time> de la cabecera del evento: " 1/12/26 - 15/12/26 18:30 - 18:30
+    hs." (rango y horario) o "10/12/26 18:30 - 18:00 hs." (un solo día)."""
+    td = soup.find(class_="title-description")
+    return (td or soup).find("time")
+
+
 def _bn_event_range(soup) -> "Optional[tuple[date, date]]":
-    """Rango de fechas del evento (DD/MM/YY - DD/MM/YY) → para resolver el año."""
-    ds = re.findall(r"(\d{2})/(\d{2})/(\d{2})", soup.get_text(" ", strip=True))
+    """Rango de fechas del evento (D/MM/YY - DD/MM/YY) → para resolver el año.
+
+    Se lee de la cabecera, no del texto entero de la página. Y el día va con
+    uno o dos dígitos: la BN escribe " 1/12/26", y con \\d{2} ese inicio no
+    entraba y el rango quedaba reducido al último día del ciclo.
+    """
+    t = _bn_cabecera(soup)
+    ds = _BN_DDMMYY_RE.findall((t or soup).get_text(" ", strip=True))
     dts = []
     for dd, mm, yy in ds[:2]:
         try:
@@ -7580,6 +7596,90 @@ def _bn_parse_film(text: str, italic: str) -> "tuple[str, str, Optional[int]]":
     return title, director, year
 
 
+# La bajada de un evento que ES una película: "Proyección del documental de Luz
+# Ruciello." / "Preestreno del documental de Valeria Sampedro y Daniel
+# Raichijk. Participa: …". El tipo (documental, película...) es obligatorio:
+# "Proyección de X" a secas puede ser el título y no el director, y "Proyección
+# de dos películas que…" es un programa, no una película.
+_BN_BAJADA_RE = re.compile(
+    r"^(?:proyecci[oó]n|preestreno|estreno|presentaci[oó]n|funci[oó]n(?:\s+especial)?)\s+"
+    r"(?:del|de\s+la|de\s+el|de)\s+"
+    r"(?:documental|pel[ií]cula|film|largometraje|mediometraje|cortometraje)\s+"
+    r"de\s+(?P<resto>.+)$", re.IGNORECASE)
+_BN_NOMBRE_PALABRA_RE = re.compile(r"^[A-ZÁÉÍÓÚÑÜ][\w'’.-]*$")
+_BN_NOMBRE_NEXO = {"y", "e", "de", "del", "la", "van", "von", "da", "dos"}
+
+
+def _bn_director_de_bajada(resto: str) -> str:
+    """"Adolfo García Videla en el marco de la exposición…" → "Adolfo García
+    Videla": las palabras de nombre hasta la primera que no lo es. Con menos de
+    dos palabras en mayúscula no es un nombre que se pueda afirmar."""
+    resto = re.split(r"[.;:,()]", resto, 1)[0]
+    nombre: list[str] = []
+    for w in resto.split():
+        if _BN_NOMBRE_PALABRA_RE.match(w) or (nombre and w in _BN_NOMBRE_NEXO):
+            nombre.append(w)
+        else:
+            break
+    while nombre and nombre[-1] in _BN_NOMBRE_NEXO:
+        nombre.pop()
+    if sum(1 for w in nombre if w not in _BN_NOMBRE_NEXO) < 2:
+        return ""
+    return " ".join(nombre)
+
+
+def _bn_funcion_unica(soup, ticket_url: str) -> list[Screening]:
+    """Un evento que es UNA película, sin bloque de programación.
+
+    "Un cine en concreto" (10/12/2026) no trae renglones "Martes 1 de
+    diciembre | 18:30 hs": la fecha y la hora están sólo en la cabecera, la
+    película es el título del evento y la bajada dice qué es y de quién
+    ("Proyección del documental de Luz Ruciello."). El parser de ciclos no veía
+    nada y la función no salía.
+
+    Se publica sólo si es un día solo y la bajada dice que es una proyección y
+    de quién. Un evento de un día sin eso puede ser una charla o un programa
+    de cortos, y su título no es una película; uno de varios días sin programa
+    no dice qué se da cada día.
+    """
+    td = soup.find(class_="title-description")
+    t = _bn_cabecera(soup)
+    h1 = td.find("h1") if td else None
+    bajada = td.find("p") if td else None
+    if not (t and h1 and bajada):
+        return []
+    cab = t.get_text(" ", strip=True)
+    dias = _BN_DDMMYY_RE.findall(cab)
+    hm = re.search(r"\b(\d{1,2}):(\d{2})\b", cab)
+    mb = _BN_BAJADA_RE.match(re.sub(r"\s+", " ", bajada.get_text(" ", strip=True)))
+    if len(dias) != 1 or not hm or not mb:
+        return []
+    director = _bn_director_de_bajada(mb.group("resto"))
+    if not director:
+        return []
+    title = re.sub(r"\s+", " ", h1.get_text(" ", strip=True)).strip(" .")
+    dd, mm, yy = (int(x) for x in dias[0])
+    try:
+        d = date(2000 + yy, mm, dd)
+    except ValueError:
+        return []
+    if not title or d < date.today():
+        return []
+    return [Screening(
+        cine="Biblioteca Nacional",
+        title=title,
+        fecha=d.isoformat(),
+        # "18:30 - 18:00 hs.": el primero es el comienzo (el segundo, que
+        # termina antes de empezar, es un error de carga de la BN).
+        hora=f"{int(hm.group(1)):02d}:{hm.group(2)}",
+        ticket_url=ticket_url,
+        ciclo="",
+        director=director,
+        country="",
+        year=None,
+    )]
+
+
 def _bn_parse_event(soup, ciclo: str, ticket_url: str) -> list[Screening]:
     rng = _bn_event_range(soup)
     # Párrafos "hoja" (sin <p> anidado), en orden de aparición.
@@ -7587,11 +7687,13 @@ def _bn_parse_event(soup, ciclo: str, ticket_url: str) -> list[Screening]:
     today = date.today()
     out: list[Screening] = []
     seen: set[tuple] = set()
+    hay_programa = False
 
     for i, p in enumerate(ps):
         m = _BN_DATE_RE.search(p.get_text(" ", strip=True))
         if not m:
             continue
+        hay_programa = True
         day, month = int(m.group(1)), _BN_MESES[m.group(2).lower()]
         hora = f"{int(m.group(3)):02d}:{int(m.group(4) or 0):02d}"
 
@@ -7637,6 +7739,8 @@ def _bn_parse_event(soup, ciclo: str, ticket_url: str) -> list[Screening]:
             country="",
             year=year,
         ))
+    if not hay_programa:
+        return _bn_funcion_unica(soup, ticket_url)
     return out
 
 
@@ -7644,11 +7748,21 @@ def scrape_bn() -> list[Screening]:
     """
     Scrapea los ciclos de cine de la Biblioteca Nacional. Descubre los eventos
     desde bn.gov.ar/agenda-cultural?categoria=cine y parsea el bloque de
-    programación de cada uno (ver patrón en el comentario de arriba).
+    programación de cada uno (ver patrón en el comentario de arriba). Un
+    evento sin programación que es una sola película sale de su cabecera
+    (_bn_funcion_unica).
+
+    Si la BN no contesta, lo dice: el 29 y el 30/11/2026 el scrape de CI dio
+    cero cuatro veces seguidas, sin una línea en el log, con La Nave de los
+    Sueños publicada para el 1 y el 15/12. Este scraper se tragaba la excepción
+    y un sitio caído se veía igual que un mes sin cine.
     """
+    cine = "Biblioteca Nacional"
     try:
         idx = fetch_html(BN_INDEX)
-    except Exception:
+    except Exception as e:
+        print(f"[bn: la agenda no contestó — {e}]", end=" ", flush=True)
+        marcar_fuente_caida(cine, f"bn.gov.ar no contestó ({type(e).__name__})")
         return []
 
     event_urls: list[str] = []
@@ -7659,17 +7773,30 @@ def scrape_bn() -> list[Screening]:
         if u not in seen:
             seen.add(u)
             event_urls.append(u)
+    # Sin cine, la agenda lo escribe ("No se encontraron resultados que
+    # cumplan con los filtros seleccionados"). Sin eventos y sin ese cartel no
+    # es un mes vacío: es otra página (un bloqueo, o cambió el sitio).
+    if not event_urls and not re.search(r"No se encontraron resultados",
+                                        idx.get_text(" ", strip=True)):
+        marcar_fuente_caida(cine, "la agenda de bn.gov.ar no trae ni eventos ni el "
+                                  "cartel de «no se encontraron resultados»")
+        return []
 
     result: list[Screening] = []
-    seen_keys: set[tuple] = set()
+    sin_leer: list[str] = []
     for url in event_urls:
         try:
             soup = fetch_html(url)
-        except Exception:
+        except Exception as e:
+            print(f"[bn: no se pudo leer {url} — {e}]", end=" ", flush=True)
+            sin_leer.append(url.rsplit("/", 1)[-1])
             continue
         og = soup.find("meta", property="og:title")
         ciclo = (og["content"].strip() if og and og.get("content") else "")
         result.extend(_bn_parse_event(soup, ciclo, url))
+    if sin_leer:
+        marcar_fuente_caida(cine, f"no se pudo leer {len(sin_leer)} de "
+                                  f"{len(event_urls)} eventos: {', '.join(sin_leer)}")
     return result
 
 
