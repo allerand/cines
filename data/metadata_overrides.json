@@ -2462,6 +2462,38 @@
       "year": 1971,
       "genre": "Historia, Drama",
       "letterboxd": "https://letterboxd.com/film/guemes-la-tierra-en-armas/"
+    },
+    {
+      "_comment": "Semana de Cine de Cannes en el Gaumont (7 al 13/12/2026). El Gaumont publica el título argentino en mayúsculas («TIGRE DE PAPEL») y run.py prefiere entonces el de TMDb, que es el de España. Acá va el de la grilla argentina (Gaumont, Otros Cines).",
+      "title": "Paper Tiger. Negocios de familia",
+      "cine": "Cine Gaumont",
+      "title_es": "Tigre de papel"
+    },
+    {
+      "title": "Fiordo",
+      "cine": "Cine Gaumont",
+      "title_es": "Fjord"
+    },
+    {
+      "title": "Un hombre de nuestro tiempo",
+      "cine": "Cine Gaumont",
+      "title_es": "Un hombre de su tiempo"
+    },
+    {
+      "title": "El Ser Querido",
+      "cine": "Cine Gaumont",
+      "title_es": "El ser querido"
+    },
+    {
+      "title": "La Bola Negra",
+      "cine": "Cine Gaumont",
+      "title_es": "La bola negra"
+    },
+    {
+      "_comment": "El Gaumont lo escribe «Ryüsuke»; Letterboxd y la prensa, Ryusuke.",
+      "title": "Soudain",
+      "cine": "Cine Gaumont",
+      "director": "Ryusuke Hamaguchi"
     }
   ]
 }
