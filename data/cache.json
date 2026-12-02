@@ -24901,16 +24901,17 @@
     "sin_hints": "título y duración"
   },
   "avengers: doomsday": {
-    "url": "",
-    "title_en": "AVENGERS: DOOMSDAY",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null,
-    "sin_ficha": "se llama así pero no dura 150 min: Avengers: Doomsday (2026, 165 min)",
-    "fecha": "2026-11-28",
-    "con_duracion": true,
-    "desempate": ""
+    "url": "https://letterboxd.com/film/avengers-doomsday/",
+    "title_en": "Avengers: Doomsday",
+    "director": "Joe Russo, Anthony Russo",
+    "country": "USA",
+    "year": 2026,
+    "duration": 151,
+    "genre": "Acción, Aventura",
+    "clase_titulo": "exacto",
+    "title_es": "Vengadores: Doomsday",
+    "original_title": "Avengers: Doomsday",
+    "sin_hints": "título y duración"
   },
   "escuela de monstruos": {
     "url": "https://letterboxd.com/film/monster-mia/",
@@ -28018,15 +28019,17 @@
     "duration": null
   },
   "el resplandor": {
-    "url": "",
-    "title_en": "EL RESPLANDOR",
+    "url": "https://letterboxd.com/film/the-shining/",
+    "title_en": "The Shining",
     "director": "Stanley Kubrick",
-    "country": "United Kingdom, United States of America",
+    "country": "UK, USA",
     "year": 1980,
     "duration": 144,
     "genre": "Terror, Thriller",
+    "clase_titulo": "exacto",
     "title_es": "El resplandor",
-    "original_title": "The Shining"
+    "original_title": "The Shining",
+    "sin_hints": "la más popular que se llama así"
   },
   "la yegua de troya": {
     "url": "",
@@ -34057,17 +34060,16 @@
     "genre": "Drama"
   },
   "hechizo: bienvenidos a hexe": {
-    "url": "https://letterboxd.com/film/hexed-2026/",
-    "title_en": "Hexed",
-    "director": "Jason Hand, Fawn Veerasunthorn",
-    "country": "USA, Canada",
-    "year": 2026,
-    "duration": 103,
-    "genre": "Familiar, Animación",
-    "clase_titulo": "exacto",
-    "title_es": "Hechizo: Bienvenidos a Hexe",
-    "original_title": "Hexed",
-    "sin_hints": "título"
+    "url": "",
+    "title_en": "HECHIZO: BIENVENIDOS A HEXE",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
+    "fecha": "2026-12-02",
+    "con_duracion": true,
+    "desempate": ""
   },
   "queercinemad: camp": {
     "url": "https://letterboxd.com/film/camp-2025/",
@@ -38937,7 +38939,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-11-28",
+    "fecha": "2026-12-02",
     "con_duracion": true,
     "desempate": ""
   },
@@ -39527,14 +39529,14 @@
   },
   "one piece: doble aventura": {
     "url": "",
-    "title_en": "One Piece: Doble Aventura",
+    "title_en": "ONE PIECE: DOBLE AVENTURA",
     "director": "",
     "country": "",
     "year": null,
     "duration": null,
-    "sin_ficha": "ninguna se llama así y lo que aparece no es estreno: One Piece: Clockwork Island Adventure (2001), One Piece: Dead End Adventure (2003), One Piece: Adventure of Nebulandia (2015), One Piece: Episode of Luffy - Hand Island Adventure (2012)",
-    "fecha": "2026-12-01",
-    "con_duracion": false,
+    "sin_ficha": "ninguna película se llama así",
+    "fecha": "2026-12-02",
+    "con_duracion": true,
     "desempate": ""
   },
   "spider-man: un (nuevo) nuevo día": {
@@ -40149,8 +40151,10 @@
     "year": 2003,
     "duration": 92,
     "genre": "Drama, Comedia",
+    "clase_titulo": "exacto",
     "title_es": "Tokyo Godfathers",
-    "original_title": "東京ゴッドファーザーズ"
+    "original_title": "東京ゴッドファーザーズ",
+    "sin_hints": "la más popular que se llama así"
   },
   "la pietà": {
     "url": "https://letterboxd.com/film/la-pieta-2026/",
@@ -40871,7 +40875,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "la única que se llama así es The Party (1968), y puede ser otra",
-    "fecha": "2026-11-28",
+    "fecha": "2026-12-02",
     "con_duracion": false,
     "desempate": ""
   },
@@ -41416,10 +41420,13 @@
   "la navidad de la familia garci": {
     "url": "",
     "title_en": "LA NAVIDAD DE LA FAMILIA GARCI",
-    "director": "",
+    "director": "Samir Bitar, Pablo Bustos",
     "country": "",
-    "year": null,
-    "duration": null
+    "year": 2026,
+    "duration": 70,
+    "genre": "Comedia, Drama",
+    "original_title": "La Navidad de la familia García",
+    "sin_hints": "título local de un estreno"
   },
   "los días libres": {
     "url": "https://letterboxd.com/film/los-dias-libres/",
@@ -41979,10 +41986,12 @@
   "dark tales": {
     "url": "",
     "title_en": "Dark Tales",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "director": "Matias Akhmentis, Ezio Massa, Daniel Noblom",
+    "country": "Spain, United States",
+    "year": 2023,
+    "duration": 75,
+    "genre": "Drama, Terror",
+    "original_title": "Dark Tales"
   },
   "festín diabólico": {
     "url": "",
@@ -42015,5 +42024,279 @@
     "duration": 67,
     "genre": "Música, Documental",
     "original_title": "Suite Juárez"
+  },
+  "orlando|1992": {
+    "url": "https://letterboxd.com/film/orlando/",
+    "title_en": "Orlando",
+    "director": "Sally Potter",
+    "country": "France, Italy",
+    "year": 1992,
+    "duration": 94,
+    "genre": "Drama, Fantasía",
+    "original_title": "Orlando"
+  },
+  "el amor de swann|1984": {
+    "url": "https://letterboxd.com/film/swann-in-love/",
+    "title_en": "Swann in Love",
+    "director": "Volker Schlöndorff",
+    "country": "France, Germany",
+    "year": 1984,
+    "duration": 110,
+    "genre": "Drama, Romance",
+    "title_es": "El amor de Swann",
+    "original_title": "Un amour de Swann"
+  },
+  "la lectora|1988": {
+    "url": "https://letterboxd.com/film/la-lectrice/",
+    "title_en": "La Lectrice",
+    "director": "Michel Deville",
+    "country": "France",
+    "year": 1988,
+    "duration": 99,
+    "genre": "Comedia, Drama",
+    "title_es": "La lectora",
+    "original_title": "La Lectrice"
+  },
+  "cuento de invierno|1992": {
+    "url": "https://letterboxd.com/film/a-tale-of-winter/",
+    "title_en": "A Tale of Winter",
+    "director": "Éric Rohmer",
+    "country": "France",
+    "year": 1992,
+    "duration": 114,
+    "genre": "Romance, Drama",
+    "title_es": "Cuento de invierno",
+    "original_title": "Conte d'hiver"
+  },
+  "principiantes|1986": {
+    "url": "https://letterboxd.com/film/absolute-beginners/",
+    "title_en": "Absolute Beginners",
+    "director": "Julien Temple",
+    "country": "UK",
+    "year": 1986,
+    "duration": 108,
+    "genre": "Romance, Drama",
+    "title_es": "Principiantes",
+    "original_title": "Absolute Beginners"
+  },
+  "fanny y alexander|1982": {
+    "url": "https://letterboxd.com/film/fanny-and-alexander/",
+    "title_en": "Fanny and Alexander",
+    "director": "Ingmar Bergman",
+    "country": "Sweden, France",
+    "year": 1982,
+    "duration": 188,
+    "genre": "Misterio, Fantasía",
+    "title_es": "Fanny y Alexander",
+    "original_title": "Fanny och Alexander"
+  },
+  "la voz de la luna|1990": {
+    "url": "https://letterboxd.com/film/la-voce-della-luna/",
+    "title_en": "The Voice of the Moon",
+    "director": "Federico Fellini",
+    "country": "France, Italy",
+    "year": 1990,
+    "duration": 120,
+    "genre": "Fantasía, Aventura",
+    "title_es": "La voz de la Luna",
+    "original_title": "La voce della luna"
+  },
+  "i am not a witch|2017": {
+    "url": "https://letterboxd.com/film/i-am-not-a-witch/",
+    "title_en": "I Am Not a Witch",
+    "director": "Rungano Nyoni",
+    "country": "France, Germany",
+    "year": 2017,
+    "duration": 93,
+    "genre": "Drama",
+    "original_title": "I Am Not a Witch"
+  },
+  "el mal padre|2026": {
+    "url": "https://letterboxd.com/film/el-mal-padre/",
+    "title_en": "El mal padre",
+    "director": "Roberto Bueso",
+    "country": "Spain",
+    "year": 2026,
+    "duration": 120,
+    "genre": "Comedia, Drama",
+    "original_title": "El mal padre"
+  },
+  "wildwood (el bosque salvaje)": {
+    "url": "https://letterboxd.com/film/wildwood-2026/",
+    "title_en": "Wildwood",
+    "director": "Travis Knight",
+    "country": "USA",
+    "year": 2026,
+    "duration": 132,
+    "genre": "Animación, Fantasía",
+    "title_es": "Wildwood: El Bosque Salvaje",
+    "original_title": "Wildwood"
+  },
+  "el blasco": {
+    "url": "https://letterboxd.com/film/el-blasco/",
+    "title_en": "El Blasco",
+    "director": "Nacho Sánchez",
+    "country": "Spain",
+    "year": 2026,
+    "duration": 73,
+    "genre": "Documental",
+    "original_title": "El Blasco"
+  },
+  "corren las liebres (2026 )": {
+    "url": "https://letterboxd.com/film/corren-las-liebres/",
+    "title_en": "Corren las liebres",
+    "director": "Lorena Ros",
+    "country": "Argentina",
+    "year": 2025,
+    "duration": 70,
+    "genre": "Drama",
+    "clase_titulo": "exacto",
+    "sin_hints": "título"
+  },
+  "screening lav #37. jardín para el devenir": {
+    "url": "",
+    "title_en": "Screening LAV #37. Jardín para el devenir",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "ashima (阿诗玛, āshīmǎ)": {
+    "url": "",
+    "title_en": "Ashima (阿诗玛, Āshīmǎ)",
+    "director": "Liu Qiong",
+    "country": "China",
+    "year": 1965,
+    "duration": 88,
+    "genre": "Drama, Romance",
+    "original_title": "阿诗玛"
+  },
+  "chinatown cha-cha (女人世界, nǚrén shìjiè)": {
+    "url": "https://letterboxd.com/film/chinatown-cha-cha-2024/",
+    "title_en": "Chinatown Cha-Cha",
+    "director": "Luka Yuanyuan Yang",
+    "country": "China",
+    "year": 2024,
+    "duration": 85,
+    "genre": "Música, Historia"
+  },
+  "a long shot (老枪, lǎo qiāng)": {
+    "url": "",
+    "title_en": "A Long Shot (老枪, Lǎo Qiāng)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "carefree days (逍遥游, xiāoyáo yóu)": {
+    "url": "",
+    "title_en": "Carefree Days (逍遥游, Xiāoyáo Yóu)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "pegasus (飞驰人生, fēichí rénshēng)": {
+    "url": "https://letterboxd.com/film/pegasus-2019/",
+    "title_en": "Pegasus",
+    "director": "Han Han",
+    "country": "China",
+    "year": 2019,
+    "duration": 98,
+    "genre": "Acción, Comedia",
+    "title_es": "Pegasus",
+    "original_title": "飞驰人生"
+  },
+  "a story about fire (燃比娃, rán bǐ wá)": {
+    "url": "https://letterboxd.com/film/a-story-about-fire/",
+    "title_en": "A Story About Fire",
+    "director": "Li Wenyu",
+    "country": "China",
+    "year": 2025,
+    "duration": 75,
+    "genre": "Fantasía, Aventura",
+    "original_title": "燃比娃"
+  },
+  "primavera en un pueblo pequeño (小城之春, xiǎochéng zhī chūn)": {
+    "url": "",
+    "title_en": "Primavera en un pueblo pequeño (小城之春, Xiǎochéng zhī Chūn)",
+    "director": "Fei Mu",
+    "country": "China",
+    "year": 1948,
+    "duration": 94,
+    "genre": "Drama, Romance",
+    "title_es": "Primavera en un pequeño pueblo",
+    "original_title": "小城之春"
+  },
+  "el camino de tico tico": {
+    "url": "https://letterboxd.com/film/el-camino-de-tico-tico/",
+    "title_en": "El camino de Tico Tico",
+    "director": "Alejo Rébora",
+    "country": "Argentina",
+    "year": 2019,
+    "duration": 90,
+    "genre": "Documental, Comedia",
+    "original_title": "El camino de Tico Tico"
+  },
+  "la renga: totalmente poseídos|2024": {
+    "url": "https://letterboxd.com/film/la-renga-totalmente-poseidos/",
+    "title_en": "La Renga: Totalmente poseídos",
+    "director": "Gustavo Nápoli, Diego Stokelj",
+    "country": "Argentina",
+    "year": 2024,
+    "duration": 93,
+    "genre": "Documental, Música",
+    "original_title": "La Renga: Totalmente poseídos"
+  },
+  "abre los ojos": {
+    "url": "https://letterboxd.com/film/open-your-eyes/",
+    "title_en": "Open Your Eyes",
+    "director": "Alejandro Amenábar",
+    "country": "Spain, France",
+    "year": 1997,
+    "duration": 117,
+    "genre": "Thriller, Drama",
+    "clase_titulo": "exacto",
+    "original_title": "Abre los ojos",
+    "sin_hints": "la más popular que se llama así"
+  },
+  "dog day afternoon": {
+    "url": "https://letterboxd.com/film/dog-day-afternoon/",
+    "title_en": "Dog Day Afternoon",
+    "director": "Sidney Lumet",
+    "country": "USA",
+    "year": 1975,
+    "duration": 124,
+    "genre": "Thriller, Crimen",
+    "clase_titulo": "exacto",
+    "title_es": "Tarde de perros",
+    "original_title": "Dog Day Afternoon",
+    "sin_hints": "la más popular que se llama así"
+  },
+  "collateral": {
+    "url": "https://letterboxd.com/film/collateral/",
+    "title_en": "Collateral",
+    "director": "Michael Mann",
+    "country": "USA",
+    "year": 2004,
+    "duration": 120,
+    "genre": "Crimen, Drama",
+    "clase_titulo": "exacto",
+    "title_es": "Collateral",
+    "original_title": "Collateral",
+    "sin_hints": "la más popular que se llama así"
+  },
+  "behemoth - una vida en piezas": {
+    "url": "https://letterboxd.com/film/behemoth-2026/",
+    "title_en": "Behemoth!",
+    "director": "Tony Gilroy",
+    "country": "USA",
+    "year": 2026,
+    "duration": 127,
+    "genre": "Música, Drama",
+    "clase_titulo": "exacto",
+    "title_es": "¡Behemoth! Una vida. En piezas",
+    "original_title": "Behemoth!",
+    "sin_hints": "título y duración"
   }
 }
