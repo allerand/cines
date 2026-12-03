@@ -6,7 +6,7 @@
     "country": "Argentina, Uruguay",
     "year": 2025,
     "duration": 93,
-    "genre": "",
+    "genre": "Drama",
     "original_title": "Emi"
   },
   "san simón": {
@@ -9592,7 +9592,8 @@
     "duration": 82,
     "genre": "Thriller, Animación",
     "title_es": "Perfect Blue",
-    "original_title": "PERFECT BLUE"
+    "original_title": "PERFECT BLUE",
+    "clase_titulo": "exacto"
   },
   "marianela y el cadáver": {
     "url": "",
@@ -31128,7 +31129,8 @@
     "duration": 83,
     "genre": "Drama",
     "title_es": "Dublineses",
-    "original_title": "The Dead"
+    "original_title": "The Dead",
+    "clase_titulo": "exacto"
   },
   "aguirre, la ira de dios|1972": {
     "url": "https://letterboxd.com/film/aguirre-the-wrath-of-god/",
@@ -32273,7 +32275,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "varias se llaman así: The Apartment (2023), The Apartment (1960)",
-    "fecha": "2026-11-29",
+    "fecha": "2026-12-03",
     "con_duracion": false,
     "desempate": ""
   },
@@ -34067,7 +34069,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "con_duracion": true,
     "desempate": ""
   },
@@ -42298,5 +42300,138 @@
     "title_es": "¡Behemoth! Una vida. En piezas",
     "original_title": "Behemoth!",
     "sin_hints": "título y duración"
+  },
+  "el día que ella volvió": {
+    "url": "",
+    "title_en": "El día que ella volvió",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "cea cerrado": {
+    "url": "",
+    "title_en": "CEA CERRADO",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "ninguna se llama así y lo que aparece no es estreno: Algo de Errado Não Está Certo (2020)",
+    "fecha": "2026-12-03",
+    "con_duracion": false,
+    "desempate": ""
+  },
+  "pulp fiction|1994": {
+    "url": "https://letterboxd.com/film/pulp-fiction/",
+    "title_en": "Pulp Fiction",
+    "director": "Quentin Tarantino",
+    "country": "USA",
+    "year": 1994,
+    "duration": 154,
+    "genre": "Comedia, Thriller",
+    "clase_titulo": "exacto",
+    "title_es": "Tiempos Violentos",
+    "original_title": "Pulp Fiction"
+  },
+  "la granja de la libertad": {
+    "url": "https://letterboxd.com/film/la-granja-de-la-libertad/",
+    "title_en": "La granja de la libertad",
+    "director": "Luciano Militello",
+    "country": "",
+    "year": null,
+    "duration": 35,
+    "genre": "Documental",
+    "original_title": "La granja de la libertad"
+  },
+  "el nadador|2022": {
+    "url": "https://letterboxd.com/film/el-nadador/",
+    "title_en": "El nadador",
+    "director": "Gabriela Guillermo",
+    "country": "Uruguay",
+    "year": 2021,
+    "duration": 71,
+    "genre": "",
+    "original_title": "El nadador"
+  },
+  "julio, felices por siempre|2023": {
+    "url": "https://letterboxd.com/film/julio-felices-por-siempre/",
+    "title_en": "Julio, felices por siempre",
+    "director": "Juan Manuel Solé",
+    "country": "Uruguay",
+    "year": 2022,
+    "duration": 92,
+    "genre": "Romance, Comedia",
+    "original_title": "Julio, felices por siempre"
+  },
+  "las rutas en febrero|2020": {
+    "url": "https://letterboxd.com/film/roads-in-february/",
+    "title_en": "Roads in February",
+    "director": "Katherine Jerkovic",
+    "country": "Canada, Uruguay",
+    "year": 2018,
+    "duration": 84,
+    "genre": "Drama",
+    "title_es": "Las rutas en febrero",
+    "original_title": "Les routes en février"
+  },
+  "sidosa - 9 faq": {
+    "url": "",
+    "title_en": "SIDOSA - 9 FAQ",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "silencio - 9 faq": {
+    "url": "",
+    "title_en": "SILENCIO - 9 FAQ",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "alfredo arias, el hombre de las mil y una cabezas": {
+    "url": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+    "title_en": "Alfredo Arias, the man of a thousand and one heads",
+    "director": "Alejandro Martín Arias",
+    "country": "Argentina, France",
+    "year": 2022,
+    "duration": 70,
+    "genre": "Documental",
+    "original_title": "Alfredo Arias, el hombre de las mil y una cabezas"
+  },
+  "fantarias": {
+    "url": "https://letterboxd.com/film/fantarias/",
+    "title_en": "Fantarias",
+    "director": "Romina Ricci",
+    "country": "Argentina",
+    "year": 2022,
+    "duration": 63,
+    "genre": "Documental",
+    "original_title": "Fantarias"
+  },
+  "sonata de otoño": {
+    "url": "",
+    "title_en": "SONATA DE OTOÑO",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "la única que se llama así es Autumn Sonata (1978), y puede ser otra",
+    "fecha": "2026-12-03",
+    "con_duracion": false,
+    "desempate": ""
+  },
+  "un verano con mónica": {
+    "url": "",
+    "title_en": "UN VERANO CON MÓNICA",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "la única que se llama así es Summer with Monika (1953), y puede ser otra",
+    "fecha": "2026-12-03",
+    "con_duracion": false,
+    "desempate": ""
   }
 }
