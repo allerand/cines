@@ -5851,7 +5851,8 @@
     "duration": 101,
     "genre": "Romance, Drama",
     "title_es": "Antes de amanecer",
-    "original_title": "Before Sunrise"
+    "original_title": "Before Sunrise",
+    "clase_titulo": "exacto"
   },
   "antes del atardecer": {
     "url": "https://letterboxd.com/film/before-sunset/",
@@ -16072,7 +16073,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "la única que se llama así es One Piece: The Movie (2000), y puede ser otra",
-    "fecha": "2026-09-23",
+    "fecha": "2026-12-04",
     "con_duracion": false,
     "desempate": ""
   },
@@ -34069,7 +34070,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "con_duracion": true,
     "desempate": ""
   },
@@ -37687,7 +37688,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-11-30",
+    "fecha": "2026-12-04",
     "con_duracion": true,
     "desempate": ""
   },
@@ -39542,16 +39543,17 @@
     "desempate": ""
   },
   "spider-man: un (nuevo) nuevo día": {
-    "url": "",
-    "title_en": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null,
-    "sin_ficha": "se llama así pero no dura 163 min: Spider-Man: Brand New Day (2026, 145 min)",
-    "fecha": "2026-11-30",
-    "con_duracion": true,
-    "desempate": ""
+    "url": "https://letterboxd.com/film/spider-man-brand-new-day/",
+    "title_en": "Spider-Man: Brand New Day",
+    "director": "Destin Daniel Cretton",
+    "country": "USA",
+    "year": 2026,
+    "duration": 145,
+    "genre": "Ciencia ficción, Acción",
+    "clase_titulo": "exacto",
+    "title_es": "Spider-Man: Un nuevo día",
+    "original_title": "Spider-Man: Brand New Day",
+    "sin_hints": "título"
   },
   "reestreno - duna (2021)|2021": {
     "url": "",
@@ -40037,7 +40039,8 @@
     "duration": 96,
     "genre": "Drama, Romance",
     "title_es": "Cuando Harry encontró a Sally",
-    "original_title": "When Harry Met Sally..."
+    "original_title": "When Harry Met Sally...",
+    "clase_titulo": "exacto"
   },
   "41° festival internacional mdq en gaumont - la profesora de frances": {
     "url": "",
@@ -41986,14 +41989,13 @@
     "original_title": "Güemes, la tierra en armas"
   },
   "dark tales": {
-    "url": "",
+    "url": "https://letterboxd.com/film/dark-tales-2023/",
     "title_en": "Dark Tales",
     "director": "Matias Akhmentis, Ezio Massa, Daniel Noblom",
-    "country": "Spain, United States",
+    "country": "Spain, USA",
     "year": 2023,
     "duration": 75,
-    "genre": "Drama, Terror",
-    "original_title": "Dark Tales"
+    "genre": "Terror, Drama"
   },
   "festín diabólico": {
     "url": "",
@@ -42433,5 +42435,205 @@
     "fecha": "2026-12-03",
     "con_duracion": false,
     "desempate": ""
+  },
+  "ink. el escándalo es noticia": {
+    "url": "https://letterboxd.com/film/ink-2026/",
+    "title_en": "Ink",
+    "director": "Danny Boyle",
+    "country": "UK, USA",
+    "year": 2026,
+    "duration": 116,
+    "genre": "Drama, Historia",
+    "title_es": "Ink. El escándalo es noticia",
+    "original_title": "Ink"
+  },
+  "la differenza tra otto e nove/storie per sandro": {
+    "url": "",
+    "title_en": "La differenza tra otto e nove/Storie per Sandro",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "dal mio punto di vista/in un battito": {
+    "url": "",
+    "title_en": "Dal mio punto di vista/In un battito",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "still game/il figlio più bello": {
+    "url": "https://letterboxd.com/film/il-figlio-piu-bello/",
+    "title_en": "Il figlio più bello",
+    "director": "Giovanni Piperno, Stefano Rulli",
+    "country": "Italy",
+    "year": 2025,
+    "duration": 81,
+    "genre": "Documental"
+  },
+  "por qué no escribo nada": {
+    "url": "https://letterboxd.com/film/por-que-no-escribo-nada/",
+    "title_en": "Por qué no escribo nada",
+    "director": "Isabel Fernández",
+    "country": "Spain",
+    "year": 2026,
+    "duration": 103,
+    "genre": "Documental, Historia",
+    "original_title": "Por qué no escribo nada"
+  },
+  "aspettando mr. hyde/il mut, il çuet e il vuarp": {
+    "url": "",
+    "title_en": "Aspettando Mr. Hyde/Il mut, il çuet e il vuarp",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la herencia de flora/raíz": {
+    "url": "",
+    "title_en": "La herencia de Flora/Raíz",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "fuga/el corazón del lobo/islandia": {
+    "url": "",
+    "title_en": "Fuga/El corazón del lobo/Islandia",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "kinra/un mundo para julius/cuentos inmorales": {
+    "url": "",
+    "title_en": "Kinra/Un mundo para Julius/Cuentos inmorales",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "scream|1996": {
+    "url": "https://letterboxd.com/film/scream-1996/",
+    "title_en": "Scream",
+    "director": "Galyna Kuvivchak-Sakhno",
+    "country": "Ukraine",
+    "year": 1996,
+    "duration": null,
+    "genre": "Documental",
+    "clase_titulo": "exacto",
+    "original_title": "Крик"
+  },
+  "el expreso polar|2004": {
+    "url": "https://letterboxd.com/film/the-polar-express/",
+    "title_en": "The Polar Express",
+    "director": "Robert Zemeckis",
+    "country": "USA",
+    "year": 2004,
+    "duration": 100,
+    "genre": "Animación, Familiar",
+    "clase_titulo": "exacto",
+    "title_es": "Polar Express",
+    "original_title": "The Polar Express"
+  },
+  "antes del amanecer|1995": {
+    "url": "https://letterboxd.com/film/before-sunrise/",
+    "title_en": "Before Sunrise",
+    "director": "Richard Linklater",
+    "country": "Austria, USA",
+    "year": 1995,
+    "duration": 101,
+    "genre": "Romance, Drama",
+    "title_es": "Antes de amanecer",
+    "original_title": "Before Sunrise",
+    "clase_titulo": "exacto"
+  },
+  "el evangelio de la revolución": {
+    "url": "https://letterboxd.com/film/the-gospel-of-revolution/",
+    "title_en": "The Gospel of Revolution",
+    "director": "François-Xavier Drouet",
+    "country": "Belgium, France",
+    "year": 2024,
+    "duration": 115,
+    "genre": "Documental",
+    "original_title": "L'Évangile de la révolution"
+  },
+  "la vida como viene": {
+    "url": "",
+    "title_en": "La vida como viene",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "hojas de otoño": {
+    "url": "https://letterboxd.com/film/fallen-leaves-2023/",
+    "title_en": "Fallen Leaves",
+    "director": "Aki Kaurismäki",
+    "country": "Finland, Germany",
+    "year": 2023,
+    "duration": 81,
+    "genre": "Romance, Comedia",
+    "title_es": "Las hojas muertas",
+    "original_title": "Kuolleet lehdet"
+  },
+  "los inútiles": {
+    "url": "",
+    "title_en": "Los inútiles",
+    "director": "Federico Fellini",
+    "country": "France, Italy",
+    "year": 1953,
+    "duration": 103,
+    "genre": "Comedia, Drama",
+    "title_es": "Los inútiles",
+    "original_title": "I vitelloni"
+  },
+  "crónicas de un affair": {
+    "url": "https://letterboxd.com/film/diary-of-a-fleeting-affair/",
+    "title_en": "Diary of a Fleeting Affair",
+    "director": "Emmanuel Mouret",
+    "country": "France",
+    "year": 2022,
+    "duration": 100,
+    "genre": "Drama, Comedia"
+  },
+  "¡behemoth! una vida en piezas": {
+    "url": "https://letterboxd.com/film/behemoth-2026/",
+    "title_en": "Behemoth!",
+    "director": "Tony Gilroy",
+    "country": "USA",
+    "year": 2026,
+    "duration": 127,
+    "genre": "Música, Drama",
+    "clase_titulo": "exacto",
+    "title_es": "¡Behemoth! Una vida. En piezas",
+    "original_title": "Behemoth!",
+    "sin_hints": "título"
+  },
+  "oldboy": {
+    "url": "",
+    "title_en": "Oldboy",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "varias se llaman así: Oldboy (2003), Oldboy (2013)",
+    "fecha": "2026-12-04",
+    "con_duracion": false,
+    "desempate": ""
+  },
+  "shaun the sheep: the beast of mossy bottom": {
+    "url": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
+    "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "director": "Steve Cox, Matthew Walker",
+    "country": "UK, France",
+    "year": 2026,
+    "duration": 81,
+    "genre": "Comedia, Animación",
+    "clase_titulo": "exacto",
+    "title_es": "La oveja Shaun: Misión calabaza",
+    "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
+    "sin_hints": "título"
   }
 }
