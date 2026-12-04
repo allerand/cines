@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T05:17:34",
+  "updated": "2026-12-04T11:56:45",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 12,
@@ -23,7 +23,7 @@
       "publicadas": 1
     },
     "CCK": {
-      "scrapeadas": 4,
+      "scrapeadas": 0,
       "publicadas": 4
     },
     "CEA": {
@@ -48,7 +48,7 @@
       "publicadas": 2
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 20,
+      "scrapeadas": 0,
       "publicadas": 20
     },
     "Centro Cultural Munro": {
@@ -80,13 +80,13 @@
       "publicadas": 7
     },
     "Cinema Club Lomas de Zamora": {
-      "scrapeadas": 4,
-      "publicadas": 4,
+      "scrapeadas": 10,
+      "publicadas": 10,
       "fuente_caida": "hay funciones en un lugar que el scraper no conoce: sin lugar"
     },
     "Cinema Club Palermo": {
-      "scrapeadas": 5,
-      "publicadas": 5,
+      "scrapeadas": 14,
+      "publicadas": 14,
       "fuente_caida": "hay funciones en un lugar que el scraper no conoce: sin lugar"
     },
     "Cinema Club Recoleta": {
@@ -18594,22 +18594,6 @@
       "ciclo": ""
     },
     {
-      "cine": "CCK",
-      "fecha": "2026-12-06",
-      "hora": "18:00",
-      "title_es": "Julio, felices por siempre",
-      "title_en": "Julio, felices por siempre",
-      "original_title": "Julio, felices por siempre",
-      "director": "Juan Manuel Solé",
-      "country": "Uruguay",
-      "year": 2023,
-      "duration": 92,
-      "genre": "Romance, Comedia",
-      "letterboxd": "https://letterboxd.com/film/julio-felices-por-siempre/",
-      "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
-      "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
-    },
-    {
       "cine": "Centro Cultural Recoleta",
       "fecha": "2026-12-06",
       "hora": "18:00",
@@ -18624,6 +18608,22 @@
       "letterboxd": "https://letterboxd.com/film/death-race-2000/",
       "ticket_url": "http://centroculturalrecoleta.org/agenda/ciclos/rutas-salvajes",
       "ciclo": ""
+    },
+    {
+      "cine": "CCK",
+      "fecha": "2026-12-06",
+      "hora": "18:00",
+      "title_es": "Julio, felices por siempre",
+      "title_en": "Julio, felices por siempre",
+      "original_title": "Julio, felices por siempre",
+      "director": "Juan Manuel Solé",
+      "country": "Uruguay",
+      "year": 2023,
+      "duration": 92,
+      "genre": "Romance, Comedia",
+      "letterboxd": "https://letterboxd.com/film/julio-felices-por-siempre/",
+      "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
+      "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
     },
     {
       "cine": "Multiplex Lavalle",
@@ -38722,6 +38722,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-09",
+      "hora": "20:00",
+      "title_es": "El Cadáver de la Novia",
+      "title_en": "Corpse Bride",
+      "original_title": "Corpse Bride",
+      "director": "Tim Burton, Mike Johnson",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2005,
+      "duration": 77,
+      "genre": "Fantasía, Animación",
+      "letterboxd": "https://letterboxd.com/film/corpse-bride/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196859-el-cadaver-de-la-novia-2005-miercoles-0912-2000hs",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinema Club Recoleta",
       "fecha": "2026-12-09",
       "hora": "20:00",
@@ -39922,6 +39938,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-09",
+      "hora": "22:15",
+      "title_es": "Her",
+      "title_en": "Her",
+      "original_title": "Her",
+      "director": "Spike Jonze",
+      "country": "Estados Unidos",
+      "year": 2013,
+      "duration": 126,
+      "genre": "Ciencia ficción, Romance",
+      "letterboxd": "https://letterboxd.com/film/her/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196860-her-2013-miercoles-0912-2215hs",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Belgrano",
       "fecha": "2026-12-09",
       "hora": "22:15",
@@ -40898,6 +40930,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinema Club Lomas de Zamora",
+      "fecha": "2026-12-10",
+      "hora": "20:00",
+      "title_es": "Coraline - Doblada",
+      "title_en": "Coraline - Doblada",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": 2009,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196853-coraline-doblada-2009-jueves-1012-2000hs",
+      "ciclo": ""
+    },
+    {
       "cine": "Arthaus",
       "fecha": "2026-12-10",
       "hora": "20:00",
@@ -41103,6 +41151,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://multiplex.com.ar/peliculas/duna-re/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Lomas de Zamora",
+      "fecha": "2026-12-10",
+      "hora": "22:15",
+      "title_es": "Amelie",
+      "title_en": "Amélie",
+      "original_title": "Le Fabuleux Destin d'Amélie Poulain",
+      "director": "Jean-Pierre Jeunet",
+      "country": "Francia, Alemania",
+      "year": 2001,
+      "duration": 122,
+      "genre": "Romance, Comedia",
+      "letterboxd": "https://letterboxd.com/film/amelie/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196854-amelie-2001-jueves-1012-2215hs",
       "ciclo": ""
     },
     {
@@ -42098,6 +42162,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinema Club Lomas de Zamora",
+      "fecha": "2026-12-13",
+      "hora": "20:00",
+      "title_es": "The Santa Clause",
+      "title_en": "The Santa Clause",
+      "original_title": "The Santa Clause",
+      "director": "John Pasquin",
+      "country": "Estados Unidos",
+      "year": 1994,
+      "duration": 97,
+      "genre": "Familiar, Comedia",
+      "letterboxd": "https://letterboxd.com/film/the-santa-clause/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196855-santa-clausula-1994-domingo-1312-2000hs",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-13",
+      "hora": "20:00",
+      "title_es": "El Extraño Mundo de Jack",
+      "title_en": "The Nightmare Before Christmas",
+      "original_title": "The Nightmare Before Christmas",
+      "director": "Henry Selick",
+      "country": "Estados Unidos",
+      "year": 1993,
+      "duration": 76,
+      "genre": "Familiar, Animación",
+      "letterboxd": "https://letterboxd.com/film/the-nightmare-before-christmas/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196861-el-extrano-mundo-de-jack-1993-domingo-1312-2000hs",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Gaumont",
       "fecha": "2026-12-13",
       "hora": "20:00",
@@ -42287,6 +42383,38 @@
       "genre": "Aventura, Ciencia ficción",
       "letterboxd": "https://letterboxd.com/film/rebel-moon-part-two-the-scargiver/",
       "ticket_url": "https://multiplex.com.ar/peliculas/duna-parte-2-re/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Lomas de Zamora",
+      "fecha": "2026-12-13",
+      "hora": "22:15",
+      "title_es": "Mamma Mia!",
+      "title_en": "Mamma Mia!",
+      "original_title": "Mamma Mia!",
+      "director": "Phyllida Lloyd",
+      "country": "Alemania, Reino Unido",
+      "year": 2008,
+      "duration": 108,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/mamma-mia-2008/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196856-mamma-mia-2008-domingo-1312-2215hs",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-13",
+      "hora": "22:15",
+      "title_es": "Eterno Resplandor de una Mente sin Recuerdos",
+      "title_en": "Eternal Sunshine of the Spotless Mind",
+      "original_title": "Eternal Sunshine of the Spotless Mind",
+      "director": "Michel Gondry",
+      "country": "Estados Unidos",
+      "year": 2004,
+      "duration": 108,
+      "genre": "Ciencia ficción, Romance",
+      "letterboxd": "https://letterboxd.com/film/eternal-sunshine-of-the-spotless-mind/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196862-eterno-resplandor-de-una-mente-sin-recuerdos-2004-domingo-1312-2215hs",
       "ciclo": ""
     },
     {
@@ -48690,6 +48818,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-16",
+      "hora": "20:00",
+      "title_es": "The Santa Clause",
+      "title_en": "The Santa Clause",
+      "original_title": "The Santa Clause",
+      "director": "John Pasquin",
+      "country": "Estados Unidos",
+      "year": 1994,
+      "duration": 97,
+      "genre": "Familiar, Comedia",
+      "letterboxd": "https://letterboxd.com/film/the-santa-clause/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196863-the-santa-clause-1994-miercoles-1612-2000hs",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Lomas de Zamora",
+      "fecha": "2026-12-16",
+      "hora": "20:00",
+      "title_es": "El Expreso Polar",
+      "title_en": "The Polar Express",
+      "original_title": "The Polar Express",
+      "director": "Robert Zemeckis",
+      "country": "Estados Unidos",
+      "year": 2004,
+      "duration": 100,
+      "genre": "Animación, Familiar",
+      "letterboxd": "https://letterboxd.com/film/the-polar-express/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196857-el-expreso-polar-2004-miercoles-1612-2000hs",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-16",
       "hora": "20:30",
@@ -49490,6 +49650,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinema Club Lomas de Zamora",
+      "fecha": "2026-12-16",
+      "hora": "22:15",
+      "title_es": "Mi Pobre Angelito",
+      "title_en": "Home Alone",
+      "original_title": "Home Alone",
+      "director": "Chris Columbus",
+      "country": "Estados Unidos",
+      "year": 1990,
+      "duration": 103,
+      "genre": "Familiar, Comedia",
+      "letterboxd": "https://letterboxd.com/film/mi-pobre-angelito/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196858-mi-pobre-angelito-1990-miercoles-1612-2215hs",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinema Club Recoleta",
       "fecha": "2026-12-16",
       "hora": "22:15",
@@ -49503,6 +49679,22 @@
       "genre": "Romance, Drama",
       "letterboxd": "https://letterboxd.com/film/before-sunrise/",
       "ticket_url": "https://www.cinemaclubcompany.com/event/196821-antes-del-amanecer-1995-miercoles-1612-2215hs",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-16",
+      "hora": "22:15",
+      "title_es": "El Joven Manos de Tijera",
+      "title_en": "Edward Scissorhands",
+      "original_title": "Edward Scissorhands",
+      "director": "Tim Burton",
+      "country": "Estados Unidos",
+      "year": 1990,
+      "duration": 105,
+      "genre": "Fantasía, Drama",
+      "letterboxd": "https://letterboxd.com/film/edward-scissorhands/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196864-el-joven-manos-de-tijera-1990-miercoles-1612-2215hs",
       "ciclo": ""
     },
     {
@@ -68722,6 +68914,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-20",
+      "hora": "20:00",
+      "title_es": "El Expreso Polar",
+      "title_en": "The Polar Express",
+      "original_title": "The Polar Express",
+      "director": "Robert Zemeckis",
+      "country": "Estados Unidos",
+      "year": 2004,
+      "duration": 100,
+      "genre": "Animación, Familiar",
+      "letterboxd": "https://letterboxd.com/film/the-polar-express/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196865-el-expreso-polar-2004-domingo-2012-2000hs",
+      "ciclo": ""
+    },
+    {
       "cine": "Arthaus",
       "fecha": "2026-12-20",
       "hora": "20:00",
@@ -69551,6 +69759,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-20",
+      "hora": "22:15",
+      "title_es": "Love Actually",
+      "title_en": "Love Actually",
+      "original_title": "Love Actually",
+      "director": "Richard Curtis",
+      "country": "Francia, Reino Unido",
+      "year": 2003,
+      "duration": 135,
+      "genre": "Romance, Drama",
+      "letterboxd": "https://letterboxd.com/film/love-actually/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196866-love-actually-2003-domingo-2012-2215hs",
       "ciclo": ""
     },
     {
@@ -85839,6 +86063,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinema Club Palermo",
+      "fecha": "2026-12-27",
+      "hora": "20:00",
+      "title_es": "Mi Pobre Angelito 2",
+      "title_en": "Home Alone 2: Lost in New York",
+      "original_title": "Home Alone 2: Lost in New York",
+      "director": "Chris Columbus",
+      "country": "Estados Unidos",
+      "year": 1992,
+      "duration": 120,
+      "genre": "Familiar, Comedia",
+      "letterboxd": "https://letterboxd.com/film/home-alone-2-lost-in-new-york/",
+      "ticket_url": "https://www.cinemaclubcompany.com/event/196867-mi-pobre-angelito-2-1992-domingo-2712-2000hs",
       "ciclo": ""
     },
     {

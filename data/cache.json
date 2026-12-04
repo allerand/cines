@@ -13626,7 +13626,8 @@
     "duration": 105,
     "genre": "Fantasía, Drama",
     "title_es": "Eduardo Manostijeras",
-    "original_title": "Edward Scissorhands"
+    "original_title": "Edward Scissorhands",
+    "clase_titulo": "exacto"
   },
   "el gran pez|2003": {
     "url": "https://letterboxd.com/film/big-fish/",
@@ -18903,7 +18904,8 @@
     "duration": 77,
     "genre": "Fantasía, Animación",
     "title_es": "La novia cadáver",
-    "original_title": "Corpse Bride"
+    "original_title": "Corpse Bride",
+    "clase_titulo": "exacto"
   },
   "vicente lópez en pantalla: programa de cortos|2025": {
     "url": "",
@@ -32567,7 +32569,8 @@
     "duration": 108,
     "genre": "Ciencia ficción, Romance",
     "title_es": "¡Olvídate de mí!",
-    "original_title": "Eternal Sunshine of the Spotless Mind"
+    "original_title": "Eternal Sunshine of the Spotless Mind",
+    "clase_titulo": "exacto"
   },
   "mi vecino totoro|1988": {
     "url": "https://letterboxd.com/film/my-neighbor-totoro/",
@@ -42635,5 +42638,106 @@
     "title_es": "La oveja Shaun: Misión calabaza",
     "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
     "sin_hints": "título"
+  },
+  "en la trastienda de la música: jeff buckley – live in chicago": {
+    "url": "",
+    "title_en": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "volver a soñar: flow, un mundo que salvar": {
+    "url": "https://letterboxd.com/film/flow-2024/",
+    "title_en": "Flow",
+    "director": "Gints Zilbalodis",
+    "country": "Latvia, Belgium",
+    "year": 2024,
+    "duration": 85,
+    "genre": "Familiar, Animación"
+  },
+  "volver a soñar: la historia interminable": {
+    "url": "",
+    "title_en": "Volver a soñar: La historia interminable",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "música en cine: vida y amigos": {
+    "url": "",
+    "title_en": "Música en cine: Vida y Amigos",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "ninguna película se llama así",
+    "fecha": "2026-12-04",
+    "con_duracion": true,
+    "desempate": ""
+  },
+  "volver a soñar: big fish": {
+    "url": "",
+    "title_en": "Volver a soñar: Big fish",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "volver a soñar: regreso al futuro": {
+    "url": "",
+    "title_en": "Volver a soñar: Regreso al futuro",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "her|2013": {
+    "url": "https://letterboxd.com/film/her/",
+    "title_en": "Her",
+    "director": "Spike Jonze",
+    "country": "USA",
+    "year": 2013,
+    "duration": 126,
+    "genre": "Ciencia ficción, Romance",
+    "clase_titulo": "exacto",
+    "title_es": "Ella",
+    "original_title": "Her"
+  },
+  "santa cláusula|1994": {
+    "url": "https://letterboxd.com/film/the-santa-clause/",
+    "title_en": "The Santa Clause",
+    "director": "John Pasquin",
+    "country": "USA",
+    "year": 1994,
+    "duration": 97,
+    "genre": "Familiar, Comedia",
+    "clase_titulo": "exacto",
+    "title_es": "¡Vaya Santa Claus!",
+    "original_title": "The Santa Clause"
+  },
+  "the santa clause|1994": {
+    "url": "https://letterboxd.com/film/the-santa-clause/",
+    "title_en": "The Santa Clause",
+    "director": "John Pasquin",
+    "country": "USA",
+    "year": 1994,
+    "duration": 97,
+    "genre": "Familiar, Comedia",
+    "clase_titulo": "exacto",
+    "title_es": "¡Vaya Santa Claus!",
+    "original_title": "The Santa Clause"
+  },
+  "mi pobre angelito 2|1992": {
+    "url": "https://letterboxd.com/film/home-alone-2-lost-in-new-york/",
+    "title_en": "Home Alone 2: Lost in New York",
+    "director": "Chris Columbus",
+    "country": "USA",
+    "year": 1992,
+    "duration": 120,
+    "genre": "Familiar, Comedia",
+    "clase_titulo": "exacto",
+    "title_es": "Solo en casa 2: Perdido en Nueva York",
+    "original_title": "Home Alone 2: Lost in New York"
   }
 }
