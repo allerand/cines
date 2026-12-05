@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:40:16",
+  "updated": "2026-12-05T13:05:20",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 12,
@@ -24,7 +24,8 @@
     },
     "CCK": {
       "scrapeadas": 0,
-      "publicadas": 4
+      "publicadas": 4,
+      "fuente_caida": "no se pudo leer palaciolibertad.gob.ar/cine/"
     },
     "CEA": {
       "scrapeadas": 2,
@@ -48,8 +49,8 @@
       "publicadas": 2
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 17
+      "scrapeadas": 20,
+      "publicadas": 20
     },
     "Centro Cultural Munro": {
       "scrapeadas": 8,
@@ -34738,6 +34739,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "title_es": "EMI",
+      "title_en": "Emi",
+      "original_title": "Emi",
+      "director": "Ezequiel Erríquez",
+      "country": "Argentina, Uruguay",
+      "year": 2025,
+      "duration": 93,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/emi-2025-1/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/632",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Gaumont",
       "fecha": "2026-12-11",
       "hora": "20:00",
@@ -35599,6 +35616,38 @@
       "genre": "Thriller, Terror",
       "letterboxd": "https://letterboxd.com/film/train-to-busan/",
       "ticket_url": "https://lumiton.ar/evento/estacion-zombie/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-13",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-13",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
       "ciclo": ""
     },
     {
