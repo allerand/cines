@@ -1828,6 +1828,12 @@
     "titulo": "Amorina: la columna Ciclo trae el tipo de actividad («Cine») (1 caso, 10 funciones). No es un ciclo: va vacío. Por…",
     "efimero": false
    },
+   "categorias/ba/ciclo-escrito-distinto/-": {
+    "desde": "2026-12-05",
+    "sev": "AVISO",
+    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Sala Lúcida. La búsqueda por ciclo los separa: unificar…",
+    "efimero": false
+   },
    "categorias/ba/director-relleno/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1850,18 +1856,6 @@
     "desde": "2026-11-28",
     "sev": "ERROR",
     "titulo": "Centro Cultural 25 de Mayo: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
-    "efimero": false
-   },
-   "categorias/ba/titulo-parece-ciclo/Filo Cine": {
-    "desde": "2026-11-26",
-    "sev": "ERROR",
-    "titulo": "Filo Cine: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
-    "efimero": false
-   },
-   "categorias/madrid/ciclo-escrito-distinto/-": {
-    "desde": "2026-11-28",
-    "sev": "AVISO",
-    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la…",
     "efimero": false
    },
    "categorias/madrid/director-relleno/-": {
@@ -1912,12 +1906,6 @@
     "titulo": "Semana del Festival de Biarritz en Buenos Aires (6 funciones en Sala Lugones) aparece en la pestaña…",
     "efimero": false
    },
-   "festivales/-/web-no-abre/Semana de Cine Latinoamericano": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Semana de Cine Latinoamericano: no se pudo leer su web (HTTP 429): esta semana no se sabe si cambió la…",
-    "efimero": true
-   },
    "fichas/ba/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1960,16 +1948,16 @@
     "titulo": "Centro Cultural Recoleta: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
     "efimero": false
    },
-   "fichas/madrid/director-que-no-es-un-nombre/-": {
-    "desde": "2026-12-04",
-    "sev": "AVISO",
-    "titulo": "Director que no es un nombre: Cine Estudio ×1. Ejemplo (Cine Estudio): Fuga/El corazón del lobo/Islandia:…",
-    "efimero": false
-   },
    "fichas/madrid/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "Dos títulos en el mismo horario: Golem Madrid ×20, Artistic Metropol ×10, Embajadores Ercilla ×9,…",
+    "efimero": false
+   },
+   "fichas/madrid/sin-director/-": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "13 funciones sin director: Cines Callao (13/25).",
     "efimero": false
    },
    "fichas/madrid/sin-ningun-dato/-": {
@@ -2020,10 +2008,16 @@
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false
    },
-   "fuentes/ba/floja/Centro Cultural 25 de Mayo": {
-    "desde": "2026-11-29",
+   "fuentes/ba/fuente-inestable/Centro Cultural Borges": {
+    "desde": "2026-12-03",
     "sev": "AVISO",
-    "titulo": "Centro Cultural 25 de Mayo está por debajo de lo habitual: 3 funciones de 3 películas, contra ~8 de siempre.",
+    "titulo": "Centro Cultural Borges: su fuente contestó 4 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
+    "efimero": false
+   },
+   "fuentes/ba/horizonte/-": {
+    "desde": "2026-11-17",
+    "sev": "AVISO",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Museo del Cine (hasta el 6/12; suele tener ~5 días por…",
     "efimero": false
    },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
@@ -2079,6 +2073,12 @@
     "sev": "ERROR",
     "titulo": "Cines Ideal: publica 318 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
     "efimero": false
+   },
+   "fuentes/madrid/floja/Cine Doré": {
+    "desde": "2026-12-05",
+    "sev": "AVISO",
+    "titulo": "Cine Doré está por debajo de lo habitual: 8 funciones de 8 películas, contra ~56 de siempre.",
+    "efimero": false
    }
   },
   "cerrados": {
@@ -2088,13 +2088,6 @@
     "titulo": "Biblioteca del Congreso: la columna Ciclo trae el tipo de actividad («Cine») (1 caso). No es un ciclo: va vacío. Por ejemplo:…",
     "efimero": false,
     "cerrado": "2026-12-04"
-   },
-   "categorias/ba/ciclo-escrito-distinto/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Sala Lúcida. La búsqueda por ciclo los separa: unificar…",
-    "efimero": false,
-    "cerrado": "2026-11-20"
    },
    "categorias/ba/ciclo-gritado/Sala Lúcida": {
     "desde": "2026-11-16",
@@ -2173,12 +2166,26 @@
     "efimero": false,
     "cerrado": "2026-12-01"
    },
+   "categorias/ba/titulo-parece-ciclo/Filo Cine": {
+    "desde": "2026-11-26",
+    "sev": "ERROR",
+    "titulo": "Filo Cine: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
+    "efimero": false,
+    "cerrado": "2026-12-05"
+   },
    "categorias/ba/titulo-quizas-con-director/-": {
     "desde": "2026-11-25",
     "sev": "AVISO",
     "titulo": "Títulos que quizás traen al director pegado (terminan en «de Nombre Apellido») (1 caso) en Cacodelphia.…",
     "efimero": false,
     "cerrado": "2026-12-02"
+   },
+   "categorias/madrid/ciclo-escrito-distinto/-": {
+    "desde": "2026-11-28",
+    "sev": "AVISO",
+    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la…",
+    "efimero": false,
+    "cerrado": "2026-12-05"
    },
    "categorias/madrid/director-con-de/-": {
     "desde": "2026-11-16",
@@ -2369,6 +2376,13 @@
     "efimero": true,
     "cerrado": "2026-12-01"
    },
+   "festivales/-/web-no-abre/Semana de Cine Latinoamericano": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Semana de Cine Latinoamericano: no se pudo leer su web (HTTP 429): esta semana no se sabe si cambió la…",
+    "efimero": true,
+    "cerrado": "2026-12-05"
+   },
    "fichas/ba/director-que-no-es-un-nombre/-": {
     "desde": "2026-11-24",
     "sev": "AVISO",
@@ -2397,12 +2411,12 @@
     "efimero": false,
     "cerrado": "2026-11-17"
    },
-   "fichas/madrid/sin-director/-": {
-    "desde": "2026-11-24",
+   "fichas/madrid/director-que-no-es-un-nombre/-": {
+    "desde": "2026-12-04",
     "sev": "AVISO",
-    "titulo": "13 funciones sin director: Cines Callao (13/19).",
+    "titulo": "Director que no es un nombre: Cine Estudio ×1. Ejemplo (Cine Estudio): Fuga/El corazón del lobo/Islandia:…",
     "efimero": false,
-    "cerrado": "2026-12-03"
+    "cerrado": "2026-12-05"
    },
    "fichas/madrid/sin-letterboxd/-": {
     "desde": "2026-11-24",
@@ -2495,6 +2509,13 @@
     "efimero": false,
     "cerrado": "2026-12-03"
    },
+   "fuentes/ba/floja/Centro Cultural 25 de Mayo": {
+    "desde": "2026-11-29",
+    "sev": "AVISO",
+    "titulo": "Centro Cultural 25 de Mayo está por debajo de lo habitual: 3 funciones de 3 películas, contra ~8 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-05"
+   },
    "fuentes/ba/floja/Centro Cultural Borges": {
     "desde": "2026-11-24",
     "sev": "AVISO",
@@ -2571,20 +2592,6 @@
     "titulo": "Casa del Bicentenario: su fuente contestó 2 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
     "efimero": false,
     "cerrado": "2026-11-20"
-   },
-   "fuentes/ba/fuente-inestable/Centro Cultural Borges": {
-    "desde": "2026-12-03",
-    "sev": "AVISO",
-    "titulo": "Centro Cultural Borges: su fuente contestó 2 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
-    "efimero": false,
-    "cerrado": "2026-12-04"
-   },
-   "fuentes/ba/horizonte/-": {
-    "desde": "2026-11-17",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Centro Cultural 25 de Mayo (hasta el 4/12; suele tener ~13…",
-    "efimero": false,
-    "cerrado": "2026-12-04"
    },
    "fuentes/ba/scraper-avisa/Casa del Bicentenario": {
     "desde": "2026-11-16",
