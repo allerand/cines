@@ -15171,17 +15171,12 @@
     "genre": "Drama"
   },
   "islandia": {
-    "url": "https://letterboxd.com/film/islandia-2025/",
+    "url": "",
     "title_en": "Islandia",
-    "director": "Leandro Cerro",
-    "country": "Argentina",
-    "year": 2025,
-    "duration": 93,
-    "genre": "Música, Documental",
-    "clase_titulo": "exacto",
-    "title_es": "Iceland",
-    "original_title": "Islandia",
-    "sin_hints": "título y duración"
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   },
   "until the sky falls quiet|2026": {
     "url": "",
@@ -29828,13 +29823,15 @@
   },
   "perfume": {
     "url": "",
-    "title_en": "PERFUME",
-    "director": "Lucía S. Ruiz, Andrea Testa",
-    "country": "Argentina",
-    "year": 2026,
-    "duration": 97,
-    "genre": "Documental",
-    "original_title": "Perfume"
+    "title_en": "Perfume",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "varias se llaman así: Perfume (2001), Perfume: The Story of a Murderer (2006), Perfume (2018), Perfume (2022)",
+    "fecha": "2026-12-05",
+    "con_duracion": false,
+    "desempate": ""
   },
   "tu me abrasas|2024": {
     "url": "https://letterboxd.com/film/you-burn-me/",
@@ -34073,7 +34070,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "con_duracion": true,
     "desempate": ""
   },
@@ -38530,7 +38527,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "hay películas que se llaman así: Salta Conmigo (None); Stand by Me (1986) sólo se le parece",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-05",
     "con_duracion": false,
     "desempate": ""
   },
@@ -41303,16 +41300,16 @@
     "sin_hints": "título y duración"
   },
   "la navidad de la familia garcía": {
-    "url": "",
-    "title_en": "LA NAVIDAD DE LA FAMILIA GARCÍA",
-    "director": "",
+    "url": "https://letterboxd.com/film/la-navidad-de-la-familia-garcia/",
+    "title_en": "The García Family Christmas",
+    "director": "Samir Bitar, Pablo Bustos",
     "country": "",
-    "year": null,
-    "duration": null,
-    "sin_ficha": "se llama así pero no dura 70 min: La Navidad de la familia García (None, 110 min)",
-    "fecha": "2026-12-01",
-    "con_duracion": true,
-    "desempate": ""
+    "year": 2026,
+    "duration": 70,
+    "genre": "Comedia, Familiar",
+    "clase_titulo": "exacto",
+    "original_title": "La Navidad de la familia García",
+    "sin_hints": "título y duración"
   },
   "¡behemoth! una vida. en piezas.": {
     "url": "https://letterboxd.com/film/behemoth-2026/",
@@ -41396,7 +41393,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-05",
     "con_duracion": true,
     "desempate": ""
   },
@@ -41454,7 +41451,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "la única que se llama así es Los chicos y la calle (2002), y puede ser otra",
-    "fecha": "2026-12-01",
+    "fecha": "2026-12-05",
     "con_duracion": false,
     "desempate": ""
   },
@@ -42739,5 +42736,189 @@
     "clase_titulo": "exacto",
     "title_es": "Solo en casa 2: Perdido en Nueva York",
     "original_title": "Home Alone 2: Lost in New York"
+  },
+  "animación de estonia: clásicos deliciosos para peques": {
+    "url": "",
+    "title_en": "Animación de Estonia: Clásicos deliciosos para peques",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "tommy tom: en busca del peluche perdido": {
+    "url": "https://letterboxd.com/film/tummy-tom-and-the-lost-teddybear/",
+    "title_en": "Tummy Tom and the Lost Teddybear",
+    "director": "Joost van den Bosch, Erik Verkerk",
+    "country": "Belgium, Netherlands",
+    "year": 2024,
+    "duration": 62,
+    "genre": "Familiar, Aventura",
+    "title_es": "Tommy Tom: En busca del peluche perdido",
+    "original_title": "Dikkie Dik en de verdwenen knuffel"
+  },
+  "we are aliens": {
+    "url": "https://letterboxd.com/film/we-are-aliens-2026/",
+    "title_en": "We Are Aliens",
+    "director": "Kohei Kadowaki",
+    "country": "Japan, France",
+    "year": 2026,
+    "duration": 117,
+    "genre": "Animación, Drama",
+    "original_title": "我々は宇宙人"
+  },
+  "la differenza tra otto e nove": {
+    "url": "",
+    "title_en": "La differenza tra otto e nove",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "storie per sandro": {
+    "url": "https://letterboxd.com/film/stories-for-sandro/",
+    "title_en": "Stories for Sandro",
+    "director": "Giacomo Boeri",
+    "country": "Italy",
+    "year": 2026,
+    "duration": 81,
+    "genre": "Documental",
+    "original_title": "Storie per Sandro"
+  },
+  "dal mio punto di vista": {
+    "url": "https://letterboxd.com/film/dal-mio-punto-di-vista/",
+    "title_en": "Dal mio punto di vista",
+    "director": "Roberto Marra",
+    "country": "Italy",
+    "year": 2026,
+    "duration": 79,
+    "genre": "Documental",
+    "original_title": "Dal mio punto di vista"
+  },
+  "in un battito": {
+    "url": "https://letterboxd.com/film/in-un-battito/",
+    "title_en": "In un battito",
+    "director": "Giovanni Troilo",
+    "country": "Italy",
+    "year": 2026,
+    "duration": 102,
+    "genre": "Documental",
+    "original_title": "In un battito"
+  },
+  "still game": {
+    "url": "",
+    "title_en": "Still Game",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "aspettando mr. hyde": {
+    "url": "",
+    "title_en": "Aspettando Mr. Hyde",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "il mut, il çuet e il vuarp": {
+    "url": "",
+    "title_en": "Il mut, il çuet e il vuarp",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la herencia de flora": {
+    "url": "https://letterboxd.com/film/la-herencia-de-flora/",
+    "title_en": "The Inheritance of Flora",
+    "director": "Augusto Tamayo San Román",
+    "country": "Peru",
+    "year": 2024,
+    "duration": 133,
+    "genre": "Drama, Historia",
+    "original_title": "La herencia de Flora"
+  },
+  "raíz": {
+    "url": "https://letterboxd.com/film/through-rocks-and-clouds/",
+    "title_en": "Through Rocks and Clouds",
+    "director": "Franco García Becerra",
+    "country": "Chile, Peru",
+    "year": 2024,
+    "duration": 83,
+    "genre": "Drama, Familiar",
+    "original_title": "Raíz"
+  },
+  "fuga": {
+    "url": "https://letterboxd.com/film/fugue-2024/",
+    "title_en": "Fugue",
+    "director": "Bénédicte Liénard, Mary Jiménez Freeman-Morris",
+    "country": "Belgium, France",
+    "year": 2024,
+    "duration": 89,
+    "genre": "Drama, Documental",
+    "original_title": "Fuga"
+  },
+  "el corazón del lobo": {
+    "url": "",
+    "title_en": "El corazón del lobo",
+    "director": "Francisco J. Lombardi",
+    "country": "Peru",
+    "year": 2025,
+    "duration": 100,
+    "genre": "Drama",
+    "original_title": "El corazón del lobo"
+  },
+  "cuentos inmorales": {
+    "url": "https://letterboxd.com/film/cuentos-inmorales/",
+    "title_en": "Cuentos inmorales",
+    "director": "Pili Flores-Guerra, Francisco J. Lombardi, José Carlos Huayhuaca",
+    "country": "Peru",
+    "year": 1978,
+    "duration": 115,
+    "genre": "Drama, Comedia",
+    "original_title": "Cuentos inmorales"
+  },
+  "un mundo para julius": {
+    "url": "https://letterboxd.com/film/a-world-for-julius/",
+    "title_en": "A World For Julius",
+    "director": "Rossana Díaz-Costa",
+    "country": "Argentina, Peru",
+    "year": 2021,
+    "duration": 88,
+    "genre": "Drama",
+    "original_title": "Un mundo para Julius"
+  },
+  "kinra": {
+    "url": "https://letterboxd.com/film/kinra/",
+    "title_en": "Motherland",
+    "director": "Marco Panatonic",
+    "country": "Peru",
+    "year": 2023,
+    "duration": 157,
+    "genre": "Drama",
+    "title_es": "Kinra",
+    "original_title": "Kinra"
+  },
+  "la naranja mecánica|1971": {
+    "url": "https://letterboxd.com/film/a-clockwork-orange/",
+    "title_en": "A Clockwork Orange",
+    "director": "Stanley Kubrick",
+    "country": "UK, USA",
+    "year": 1971,
+    "duration": 137,
+    "genre": "Crimen, Ciencia ficción",
+    "clase_titulo": "exacto",
+    "title_es": "La naranja mecánica",
+    "original_title": "A Clockwork Orange"
+  },
+  "malecón": {
+    "url": "https://letterboxd.com/film/malecon/",
+    "title_en": "Malecón",
+    "director": "Carlos Larrazabal",
+    "country": "Cuba, USA",
+    "year": 2025,
+    "duration": 93,
+    "genre": "Drama",
+    "original_title": "Malecón"
   }
 }
