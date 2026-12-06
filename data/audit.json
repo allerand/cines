@@ -1828,12 +1828,6 @@
     "titulo": "Amorina: la columna Ciclo trae el tipo de actividad («Cine») (1 caso, 10 funciones). No es un ciclo: va vacío. Por…",
     "efimero": false
    },
-   "categorias/ba/ciclo-escrito-distinto/-": {
-    "desde": "2026-12-05",
-    "sev": "AVISO",
-    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Sala Lúcida. La búsqueda por ciclo los separa: unificar…",
-    "efimero": false
-   },
    "categorias/ba/director-relleno/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2008,6 +2002,12 @@
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false
    },
+   "fuentes/ba/fuente-inestable/CCK": {
+    "desde": "2026-12-03",
+    "sev": "AVISO",
+    "titulo": "CCK: su fuente contestó 4 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
+    "efimero": false
+   },
    "fuentes/ba/fuente-inestable/Centro Cultural Borges": {
     "desde": "2026-12-03",
     "sev": "AVISO",
@@ -2064,8 +2064,8 @@
    },
    "fuentes/ba/sin-funciones/Club Lucero": {
     "desde": "2026-11-28",
-    "sev": "ERROR",
-    "titulo": "Club Lucero: lleva 1 día sin ninguna función (traía ~6 por día), pero la fuente publica 1 entradas por venir en la…",
+    "sev": "AVISO",
+    "titulo": "Club Lucero lleva 9 días sin ninguna función (traía ~6 por día) y su sonda tampoco ve nada publicado. Si…",
     "efimero": false
    },
    "fuentes/madrid/de-cache/Cines Ideal": {
@@ -2088,6 +2088,13 @@
     "titulo": "Biblioteca del Congreso: la columna Ciclo trae el tipo de actividad («Cine») (1 caso). No es un ciclo: va vacío. Por ejemplo:…",
     "efimero": false,
     "cerrado": "2026-12-04"
+   },
+   "categorias/ba/ciclo-escrito-distinto/-": {
+    "desde": "2026-12-05",
+    "sev": "AVISO",
+    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Sala Lúcida. La búsqueda por ciclo los separa: unificar…",
+    "efimero": false,
+    "cerrado": "2026-12-06"
    },
    "categorias/ba/ciclo-gritado/Sala Lúcida": {
     "desde": "2026-11-16",
@@ -2578,13 +2585,6 @@
     "titulo": "Universidad del Cine está por debajo de lo habitual: 10 funciones de 10 películas, contra ~26 de siempre.",
     "efimero": false,
     "cerrado": "2026-11-28"
-   },
-   "fuentes/ba/fuente-inestable/CCK": {
-    "desde": "2026-12-03",
-    "sev": "AVISO",
-    "titulo": "CCK: su fuente contestó 2 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
-    "efimero": false,
-    "cerrado": "2026-12-04"
    },
    "fuentes/ba/fuente-inestable/Casa del Bicentenario": {
     "desde": "2026-11-16",
