@@ -7534,9 +7534,10 @@ def _fetch_filo_film_meta(url: str) -> dict:
         txt = p.get_text(" ", strip=True)
         if len(txt) > 300:
             continue
-        m = re.match(r"^Director(?:a|es|as)?\s*:\s*(.+)$", txt, re.I)
+        # "Director: X" o "Dirección: X y Z" (Naza, 10/12/2026).
+        m = re.match(r"^(?:Director(?:a|es|as)?|Direcci[oó]n)\s*:\s*(.+)$", txt, re.I)
         if m and "director" not in out:
-            out["director"] = m.group(1).strip().rstrip(".")
+            out["director"] = re.sub(r"\s+y\s+", ", ", m.group(1).strip().rstrip("."))
             continue
         m = re.match(r"^Duración\s*:?\s*(\d{1,3})", txt, re.I)
         if m:
@@ -7562,6 +7563,17 @@ def _fetch_filo_film_meta(url: str) -> dict:
             continue
 
     return out
+
+
+# Cuando una película se da dos veces, Filo publica cada función como un
+# evento aparte y le cuelga el número al título: "Naza | Segunda función".
+_FILO_SUFIJO = re.compile(
+    r"\s*[|\-–]\s*(?:primera|segunda|tercera|cuarta|[uú]ltima|nueva|otra)\s+funci[oó]n\s*$",
+    re.I)
+
+
+def _filo_titulo(titulo: str) -> str:
+    return _FILO_SUFIJO.sub("", titulo).strip()
 
 
 def scrape_filo() -> list[Screening]:
@@ -7620,7 +7632,7 @@ def scrape_filo() -> list[Screening]:
         if d > cutoff:
             continue
 
-        title = title_link.get_text(" ", strip=True)
+        title = _filo_titulo(title_link.get_text(" ", strip=True))
         href = title_link.get("href", "")
         detail_url = href if href.startswith("http") else f"{FILO_BASE}{href}"
 
