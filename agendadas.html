@@ -470,7 +470,18 @@ function conteosGuardados() {
   const frescos = fetch(ENDPOINT + '?action=counts', { cache: 'no-store' }).then(r => {
     if (!r.ok) throw new Error(r.status);
     return r.json();
-  }).then(d => d.counts || {});
+  }).then(d => d.counts || {}).then(async c => {
+    // Funciones renombradas: los agendados de la clave vieja van a la nueva
+    // (mismo archivo que usa index.html).
+    try {
+      const r = await fetch('data/claves_renombradas.json', { cache: 'no-store' });
+      const claves = r.ok ? ((await r.json()).claves || {}) : {};
+      for (const [vieja, nueva] of Object.entries(claves)) {
+        if (c[vieja]) { c[nueva] = (c[nueva] || 0) + c[vieja]; delete c[vieja]; }
+      }
+    } catch (_) {}
+    return c;
+  });
   frescos.catch(() => {});
   const [cart, fest] = await Promise.all([bajarJSON('data/cartelera.json'), bajarJSON('data/festivales.json')]);
   const cartelera = cart.screenings || [];

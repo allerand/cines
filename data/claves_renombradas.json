@@ -1,0 +1,6 @@
+{
+  "_nota": "Funciones que cambiaron de título después de que alguien las agendó. Clave vieja -> clave nueva (cine|título|fecha|hora). La web suma los agendados de la vieja a la nueva y pasa la marca de quien la agendó.",
+  "claves": {
+    "Filo Cine|Naza | Segunda función|2026-12-10|18:00": "Filo Cine|Naza|2026-12-10|18:00"
+  }
+}

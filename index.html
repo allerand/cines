@@ -1659,6 +1659,33 @@ function filmKey(s) {
   return `${s.cine}|${s.title_es || s.title_en}|${s.fecha}|${s.hora}`;
 }
 
+// Cuando se corrige el título de una función ya agendada ("Naza | Segunda
+// función" → "Naza", 6/12/2026), su clave cambia. data/claves_renombradas.json
+// dice qué clave vieja pasó a cuál: los agendados de la vieja se suman a la
+// nueva y quien la había agendado la sigue viendo marcada.
+let renombres = {};
+const renombresListos = fetch('data/claves_renombradas.json', { cache: 'no-store' })
+  .then(r => r.ok ? r.json() : {})
+  .then(j => {
+    renombres = (j && j.claves) || {};
+    const s = starredSet();
+    let cambio = false;
+    for (const [vieja, nueva] of Object.entries(renombres)) {
+      if (s.has(vieja)) { s.delete(vieja); s.add(nueva); cambio = true; }
+    }
+    if (cambio) try { localStorage.setItem('sd:starred', JSON.stringify([...s])); } catch (_) {}
+  })
+  .catch(() => {});
+function conRenombres(counts) {
+  for (const [vieja, nueva] of Object.entries(renombres)) {
+    if (counts[vieja]) {
+      counts[nueva] = (counts[nueva] || 0) + counts[vieja];
+      delete counts[vieja];
+    }
+  }
+  return counts;
+}
+
 function starredSet() {
   try { return new Set(JSON.parse(localStorage.getItem('sd:starred') || '[]')); }
   catch (_) { return new Set(); }
@@ -1673,6 +1700,8 @@ async function fetchStarCounts() {
     const res = await fetch(STAR_ENDPOINT + '?action=counts', { cache: 'no-store' });
     if (!res.ok) return;
     const data = await res.json();
+    await renombresListos;
+    data.counts = conRenombres(data.counts || {});
     // Para la pestaña Más agendadas (agendadas.html): con esto la lista sale al
     // instante en vez de esperar de nuevo al Apps Script. Mismo nombre allá.
     try { localStorage.setItem('sd:conteos', JSON.stringify({ t: Date.now(), counts: data.counts || {} })); } catch (_) {}
@@ -1765,6 +1794,16 @@ function pingStar(s, on) {
       hora: s.hora || '',
     });
     fetch(STAR_ENDPOINT, { method: 'POST', mode: 'no-cors', body });
+    // Quien desagenda una función renombrada la había agendado con la clave
+    // vieja: se baja también esa, para que no siga sumando.
+    if (!on) {
+      for (const [vieja, nueva] of Object.entries(renombres)) {
+        if (nueva !== filmKey(s)) continue;
+        const b = new URLSearchParams(body);
+        b.set('key', vieja);
+        fetch(STAR_ENDPOINT, { method: 'POST', mode: 'no-cors', body: b });
+      }
+    }
   } catch (_) {}
 }
 
