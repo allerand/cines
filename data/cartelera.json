@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T04:13:02",
+  "updated": "2026-12-06T12:59:38",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 11,
@@ -23,7 +23,7 @@
       "publicadas": 1
     },
     "CCK": {
-      "scrapeadas": 0,
+      "scrapeadas": 4,
       "publicadas": 4
     },
     "CEA": {
@@ -48,8 +48,8 @@
       "publicadas": 2
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 16
+      "scrapeadas": 18,
+      "publicadas": 18
     },
     "Centro Cultural Munro": {
       "scrapeadas": 8,
@@ -2322,22 +2322,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cinépolis Houssay",
-      "fecha": "2026-12-06",
-      "hora": "15:30",
-      "title_es": "Bichos del mar",
-      "title_en": "Bichos del mar",
-      "original_title": "Bichos del mar",
-      "director": "Tatiana Lichtensztein, Francisco Bendomir",
-      "country": "Argentina",
-      "year": 2026,
-      "duration": 81,
-      "genre": "Historia, Acción",
-      "letterboxd": "https://letterboxd.com/film/bichos-del-mar/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
       "cine": "CCK",
       "fecha": "2026-12-06",
       "hora": "15:30",
@@ -2352,6 +2336,22 @@
       "letterboxd": "https://letterboxd.com/film/el-nadador/",
       "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
       "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
+    },
+    {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-06",
+      "hora": "15:30",
+      "title_es": "Bichos del mar",
+      "title_en": "Bichos del mar",
+      "original_title": "Bichos del mar",
+      "director": "Tatiana Lichtensztein, Francisco Bendomir",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 81,
+      "genre": "Historia, Acción",
+      "letterboxd": "https://letterboxd.com/film/bichos-del-mar/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
     },
     {
       "cine": "Multiplex Pilar",
@@ -4594,22 +4594,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Centro Cultural Recoleta",
-      "fecha": "2026-12-06",
-      "hora": "18:00",
-      "title_es": "Año 2000: Carrera mortal",
-      "title_en": "Death Race 2000",
-      "original_title": "Death Race 2000",
-      "director": "Paul Bartel",
-      "country": "Estados Unidos",
-      "year": 1975,
-      "duration": 80,
-      "genre": "Comedia, Acción",
-      "letterboxd": "https://letterboxd.com/film/death-race-2000/",
-      "ticket_url": "http://centroculturalrecoleta.org/agenda/ciclos/rutas-salvajes",
-      "ciclo": ""
-    },
-    {
       "cine": "CCK",
       "fecha": "2026-12-06",
       "hora": "18:00",
@@ -4624,6 +4608,22 @@
       "letterboxd": "https://letterboxd.com/film/julio-felices-por-siempre/",
       "ticket_url": "https://palaciolibertad.gob.ar/events/red-de-casas-de-la-cultura-foco-uruguay/",
       "ciclo": "Red de Casas de la Cultura: Foco Uruguay"
+    },
+    {
+      "cine": "Centro Cultural Recoleta",
+      "fecha": "2026-12-06",
+      "hora": "18:00",
+      "title_es": "Año 2000: Carrera mortal",
+      "title_en": "Death Race 2000",
+      "original_title": "Death Race 2000",
+      "director": "Paul Bartel",
+      "country": "Estados Unidos",
+      "year": 1975,
+      "duration": 80,
+      "genre": "Comedia, Acción",
+      "letterboxd": "https://letterboxd.com/film/death-race-2000/",
+      "ticket_url": "http://centroculturalrecoleta.org/agenda/ciclos/rutas-salvajes",
+      "ciclo": ""
     },
     {
       "cine": "Multiplex Lavalle",
@@ -5167,6 +5167,22 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/fantarias/",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-06",
+      "hora": "19:00",
+      "title_es": "La Virgen de la Tosquera",
+      "title_en": "The Virgin of the Quarry Lake",
+      "original_title": "La virgen de la tosquera",
+      "director": "Laura Casabé",
+      "country": "Argentina, España",
+      "year": 2025,
+      "duration": 95,
+      "genre": "Thriller, Terror",
+      "letterboxd": "https://letterboxd.com/film/la-virgen-de-la-tosquera/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/633",
       "ciclo": ""
     },
     {
@@ -28511,6 +28527,22 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/fantarias/",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-12",
+      "hora": "19:00",
+      "title_es": "Ls83",
+      "title_en": "LS83",
+      "original_title": "",
+      "director": "Herman Szwarcbart",
+      "country": "Argentina, Alemania",
+      "year": 2025,
+      "duration": 83,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/ls83/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/631",
       "ciclo": ""
     },
     {
