@@ -34070,7 +34070,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-05",
+    "fecha": "2026-12-06",
     "con_duracion": true,
     "desempate": ""
   },
@@ -39531,16 +39531,16 @@
     "duration": null
   },
   "one piece: doble aventura": {
-    "url": "",
-    "title_en": "ONE PIECE: DOBLE AVENTURA",
+    "url": "https://letterboxd.com/film/one-piece-doble-aventura/",
+    "title_en": "One Piece: Doble Aventura",
     "director": "",
     "country": "",
-    "year": null,
-    "duration": null,
-    "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-02",
-    "con_duracion": true,
-    "desempate": ""
+    "year": 2026,
+    "duration": 124,
+    "genre": "Animación, Aventura",
+    "clase_titulo": "exacto",
+    "original_title": "One Piece: Doble Aventura",
+    "sin_hints": "título y duración"
   },
   "spider-man: un (nuevo) nuevo día": {
     "url": "https://letterboxd.com/film/spider-man-brand-new-day/",
@@ -42920,5 +42920,26 @@
     "duration": 93,
     "genre": "Drama",
     "original_title": "Malecón"
+  },
+  "carol": {
+    "url": "",
+    "title_en": "Carol",
+    "director": "Todd Haynes",
+    "country": "United Kingdom, United States",
+    "year": 2015,
+    "duration": 118,
+    "genre": "Romance, Drama",
+    "title_es": "Carol",
+    "original_title": "Carol"
+  },
+  "desiderio: reflexiones sobre un autorretrato": {
+    "url": "https://letterboxd.com/film/desiderio-reflexiones-sobre-un-autorretrato/",
+    "title_en": "Desiderio: Reflexiones sobre un autorretrato",
+    "director": "Juliana Fischbein",
+    "country": "Argentina",
+    "year": 2023,
+    "duration": 66,
+    "genre": "Documental",
+    "original_title": "Desiderio: Reflexiones sobre un autorretrato"
   }
 }
