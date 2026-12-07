@@ -2261,10 +2261,11 @@
     "country": "USA",
     "year": 1986,
     "duration": 120,
+    "genre": "Crimen, Misterio",
+    "clase_titulo": "exacto",
     "title_es": "Terciopelo azul",
     "original_title": "Blue Velvet",
-    "genre": "Crimen, Misterio",
-    "clase_titulo": "exacto"
+    "sin_hints": "la más popular que se llama así"
   },
   "scary movie": {
     "url": "https://letterboxd.com/film/scary-movie-2026/",
@@ -32274,8 +32275,8 @@
     "country": "",
     "year": null,
     "duration": null,
-    "sin_ficha": "varias se llaman así: The Apartment (2023), The Apartment (1960)",
-    "fecha": "2026-12-03",
+    "sin_ficha": "varias se llaman así: The Apartment (2023), The Apartment (1960), Wicker Park (2004)",
+    "fecha": "2026-12-07",
     "con_duracion": false,
     "desempate": ""
   },
@@ -34070,7 +34071,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-06",
+    "fecha": "2026-12-07",
     "con_duracion": true,
     "desempate": ""
   },
@@ -42941,5 +42942,23 @@
     "duration": 66,
     "genre": "Documental",
     "original_title": "Desiderio: Reflexiones sobre un autorretrato"
+  },
+  "tango en aquilea": {
+    "url": "",
+    "title_en": "Tango en Aquilea",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el (im)posible olvido": {
+    "url": "https://letterboxd.com/film/el-imposible-olvido/",
+    "title_en": "El (im)posible olvido",
+    "director": "Andrés Habegger",
+    "country": "Argentina, Brazil",
+    "year": 2016,
+    "duration": 81,
+    "genre": "Documental",
+    "original_title": "El (im)posible olvido"
   }
 }
