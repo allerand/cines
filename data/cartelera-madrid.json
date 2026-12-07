@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-07T04:32:01",
+  "updated": "2026-12-07T14:34:23",
   "fuentes": {
     "Artistic Metropol": {
-      "scrapeadas": 25,
-      "publicadas": 25
+      "scrapeadas": 27,
+      "publicadas": 27
     },
     "Cine Doré": {
       "scrapeadas": 50,
@@ -4926,22 +4926,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-08",
-      "hora": "20:15",
-      "title_es": "Universo Villenueve: Prisioneros",
-      "title_en": "Prisoners",
-      "original_title": "",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos",
-      "year": 2013,
-      "duration": 153,
-      "genre": "Thriller, Crimen",
-      "letterboxd": "https://letterboxd.com/film/prisoners/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/universo-villenueve-prisioneros-vose/20614/",
-      "ciclo": ""
-    },
-    {
       "cine": "Cines Ideal",
       "fecha": "2026-12-08",
       "hora": "20:15",
@@ -5050,7 +5034,7 @@
       "duration": 82,
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/fatherland-vose/21171/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/fatherland-vose/21217/",
       "ciclo": ""
     },
     {
@@ -5067,6 +5051,22 @@
       "genre": "Comedia, Crimen",
       "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/wild-horse-nine-vose/21169/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-08",
+      "hora": "20:30",
+      "title_es": "Universo Villenueve: Prisioneros",
+      "title_en": "Prisoners",
+      "original_title": "",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos",
+      "year": 2013,
+      "duration": 153,
+      "genre": "Thriller, Crimen",
+      "letterboxd": "https://letterboxd.com/film/prisoners/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/universo-villenueve-prisioneros-vose/21218/",
       "ciclo": ""
     },
     {
@@ -11568,17 +11568,17 @@
     {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-14",
-      "hora": "20:00",
-      "title_es": "Palestina en pantalla: Vals con Bashir",
-      "title_en": "Waltz with Bashir",
-      "original_title": "",
-      "director": "Ari Folman",
-      "country": "Australia, Bélgica",
-      "year": 2008,
-      "duration": 87,
-      "genre": "Animación, Documental",
-      "letterboxd": "https://letterboxd.com/film/waltz-with-bashir/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/palestina-en-pantalla-vals-con-bashir-vose/39559/",
+      "hora": "19:45",
+      "title_es": "Todos somos Gaza",
+      "title_en": "Todos somos Gaza",
+      "original_title": "Todos somos Gaza",
+      "director": "Hernán Zin",
+      "country": "España",
+      "year": 2025,
+      "duration": 106,
+      "genre": "Documental",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/todos-somos-gaza-vose/40125/",
       "ciclo": ""
     },
     {
@@ -11740,6 +11740,22 @@
       "letterboxd": "",
       "ticket_url": "https://www.cinetecamadrid.com/programacion/relatos-de-los-relatos-historias-y-genealogias-de-las-musicas-experimentales-y-el-arte",
       "ciclo": "Jornadas Relatos del Ruido"
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-15",
+      "hora": "20:00",
+      "title_es": "ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes",
+      "title_en": "ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-2-estudios-de-cine-diciembre-2026-con-alejandro-mucientes-5/",
+      "ciclo": ""
     },
     {
       "cine": "Embajadores Ercilla",
@@ -11979,6 +11995,22 @@
       "genre": "Drama, Bélica",
       "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
       "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=2969",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-17",
+      "hora": "11:00",
+      "title_es": "ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes",
+      "title_en": "ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-2-estudios-de-cine-diciembre-2026-con-alejandro-mucientes-6/",
       "ciclo": ""
     },
     {

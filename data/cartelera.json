@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T04:32:01",
+  "updated": "2026-12-07T14:34:23",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 11,
@@ -23,7 +23,11 @@
       "publicadas": 1
     },
     "CCK": {
-      "scrapeadas": 0,
+      "scrapeadas": 2,
+      "publicadas": 2
+    },
+    "CEA": {
+      "scrapeadas": 2,
       "publicadas": 2
     },
     "Cacodelphia": {
@@ -44,8 +48,8 @@
       "publicadas": 1
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 14
+      "scrapeadas": 15,
+      "publicadas": 15
     },
     "Centro Cultural Munro": {
       "scrapeadas": 6,
@@ -172,16 +176,16 @@
     {
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-07",
-      "hora": "00:40",
-      "title_es": "Yo soy Rocky",
-      "title_en": "I Play Rocky",
-      "original_title": "I Play Rocky",
-      "director": "Peter Farrelly",
-      "country": "Estados Unidos, Australia",
+      "hora": "01:00",
+      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "director": "Francis Lawrence",
+      "country": "Estados Unidos, Alemania",
       "year": 2026,
-      "duration": 127,
-      "genre": "Drama, Historia",
-      "letterboxd": "https://letterboxd.com/film/i-play-rocky/",
+      "duration": 158,
+      "genre": "Acción, Ciencia ficción",
+      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
@@ -3533,22 +3537,6 @@
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-07",
       "hora": "17:00",
-      "title_es": "Shaun,el Cordero: El Monstruo De Mossy Bottom",
-      "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "director": "Steve Cox, Matthew Walker",
-      "country": "Reino Unido, Francia",
-      "year": 2026,
-      "duration": 81,
-      "genre": "Comedia, Animación",
-      "letterboxd": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-07",
-      "hora": "17:00",
       "title_es": "La psicópata",
       "title_en": "Victorian Psycho",
       "original_title": "Victorian Psycho",
@@ -3558,6 +3546,22 @@
       "duration": 102,
       "genre": "Terror, Thriller",
       "letterboxd": "https://letterboxd.com/film/victorian-psycho/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-07",
+      "hora": "17:00",
+      "title_es": "Shaun,el Cordero: El Monstruo De Mossy Bottom",
+      "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "director": "Steve Cox, Matthew Walker",
+      "country": "Reino Unido, Francia",
+      "year": 2026,
+      "duration": 81,
+      "genre": "Comedia, Animación",
+      "letterboxd": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
       "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
@@ -5469,22 +5473,6 @@
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-07",
       "hora": "19:50",
-      "title_es": "Caballo salvaje nueve",
-      "title_en": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "country": "Reino Unido, Estados Unidos",
-      "year": 2026,
-      "duration": 117,
-      "genre": "Comedia, Crimen",
-      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-07",
-      "hora": "19:50",
       "title_es": "Yo soy Rocky",
       "title_en": "I Play Rocky",
       "original_title": "I Play Rocky",
@@ -5494,6 +5482,22 @@
       "duration": 127,
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/i-play-rocky/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-07",
+      "hora": "19:50",
+      "title_es": "Caballo salvaje nueve",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
@@ -19162,22 +19166,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Amorina",
-      "fecha": "2026-12-09",
-      "hora": "21:00",
-      "title_es": "Tango en Aquilea",
-      "title_en": "Tango en Aquilea",
-      "original_title": "",
-      "director": "",
-      "country": "",
-      "year": null,
-      "duration": null,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.amorina.club/peliculas",
-      "ciclo": "Tango"
-    },
-    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-09",
       "hora": "21:00",
@@ -20954,6 +20942,22 @@
       "ciclo": "Shōhei Imamura"
     },
     {
+      "cine": "Amorina",
+      "fecha": "2026-12-10",
+      "hora": "21:00",
+      "title_es": "Tango en Aquilea",
+      "title_en": "Tango en Aquilea",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.amorina.club/peliculas",
+      "ciclo": "Tango"
+    },
+    {
       "cine": "Sala Lúcida",
       "fecha": "2026-12-10",
       "hora": "21:00",
@@ -21240,6 +21244,22 @@
       "letterboxd": "https://letterboxd.com/film/annemarie/",
       "ticket_url": "https://malba.org.ar/evento/annemarie/",
       "ciclo": "Continúa"
+    },
+    {
+      "cine": "CEA",
+      "fecha": "2026-12-11",
+      "hora": "19:00",
+      "title_es": "Nueve Reinas",
+      "title_en": "Nine Queens",
+      "original_title": "Nueve reinas",
+      "director": "Fabián Bielinsky",
+      "country": "Argentina",
+      "year": 2000,
+      "duration": 114,
+      "genre": "Crimen, Drama",
+      "letterboxd": "https://letterboxd.com/film/nine-queens/",
+      "ticket_url": "https://cea.mda.gob.ar/funcion/17",
+      "ciclo": ""
     },
     {
       "cine": "Sala Lúcida",
@@ -21608,6 +21628,22 @@
       "letterboxd": "https://letterboxd.com/film/tokyo-story/",
       "ticket_url": "https://entradasba.buenosaires.gob.ar/evento/91d91e45-00cd-4baf-83f9-06c0643992ba",
       "ciclo": "Grandes actrices de la época dorada del cine japonés"
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-12",
+      "hora": "17:00",
+      "title_es": "La Virgen de la Tosquera",
+      "title_en": "The Virgin of the Quarry Lake",
+      "original_title": "La virgen de la tosquera",
+      "director": "Laura Casabé",
+      "country": "Argentina, España",
+      "year": 2025,
+      "duration": 95,
+      "genre": "Thriller, Terror",
+      "letterboxd": "https://letterboxd.com/film/la-virgen-de-la-tosquera/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/633",
+      "ciclo": ""
     },
     {
       "cine": "MALBA",
@@ -22168,6 +22204,22 @@
       "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
       "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
       "ciclo": "Continúa"
+    },
+    {
+      "cine": "CEA",
+      "fecha": "2026-12-13",
+      "hora": "18:00",
+      "title_es": "This is Spinal Tap",
+      "title_en": "This Is Spinal Tap",
+      "original_title": "This Is Spinal Tap",
+      "director": "Rob Reiner",
+      "country": "Estados Unidos",
+      "year": 1984,
+      "duration": 82,
+      "genre": "Comedia, Música",
+      "letterboxd": "https://letterboxd.com/film/this-is-spinal-tap/",
+      "ticket_url": "https://cea.mda.gob.ar/funcion/18",
+      "ciclo": ""
     },
     {
       "cine": "Cine York",
