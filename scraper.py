@@ -11952,6 +11952,135 @@ def scrape_turdera(semanas: int = 9) -> list[Screening]:
 
 
 # ---------------------------------------------------------------------------
+# Videoclub Ichi — por Instagram (@videoclub.ichi)
+# ---------------------------------------------------------------------------
+# La videoteca de Yoichiro Higa (el del videoclub Aliens, que cerró en octubre
+# de 2026) pasa una película por mes en Club Lupín, Honduras 4137, con feria de
+# películas antes. Entrada libre. No tiene web: todo sale en su Instagram, que
+# se lee con la Business Discovery API como el de Turdera.
+#
+# Un post por función, siempre con el mismo armado (sonda del 8/12/2026, posts
+# de septiembre a diciembre):
+#
+#   🎬Vamos a proyectar “Nazareno Cruz y el lobo” (1975) de Leonardo Favio, …
+#   📅Viernes 18 de diciembre
+#   🕣HORARIO: 20hs (feria) y 21hs (proyección)
+#   🎬Duración: 92min
+#
+# La película es la primera entre comillas, con el año entre paréntesis y "de
+# Director" detrás cuando están (a veces falta uno o los dos). La hora es la
+# de "(proyección)"; si el horario trae una sola hora, ésa. El año de la fecha
+# sale del post y se confirma con el día de la semana. Por cada fecha manda el
+# post más nuevo.
+
+ICHI_CINE = "Videoclub Ichi"
+ICHI_IG = "videoclub.ichi"
+_ICHI_FECHA_RE = re.compile(
+    r"(lunes|martes|mi[ée]rcoles|jueves|viernes|s[áa]bado|domingo)\s+(\d{1,2})\s+de\s+"
+    r"(enero|febrero|marzo|abril|mayo|junio|julio|agosto|septiembre|setiembre|octubre|"
+    r"noviembre|diciembre)", re.IGNORECASE)
+_ICHI_HORARIO_RE = re.compile(r"HORARIO\s*:?\s*(.+)", re.IGNORECASE)
+_ICHI_HORA_RE = re.compile(r"(\d{1,2})(?:[:.](\d{2}))?\s*hs?\b\.?\s*(\([^)]*\))?", re.IGNORECASE)
+_ICHI_PELI_RE = re.compile(
+    r"[“\"«](?P<titulo>[^”\"»\n]{2,80})[”\"»]\s*(?:\((?P<anio>(?:18|19|20)\d{2})\))?"
+    r"(?:\s*de\s+(?P<director>[A-ZÁÉÍÓÚÑ][^,.;:!?\n(]{2,60}?)\s*(?=[,.;:!?\n(]|$))?")
+_ICHI_DUR_RE = re.compile(r"Duraci[óo]n\s*:?\s*(\d{2,3})\s*m", re.IGNORECASE)
+
+
+def _ichi_hora(caption: str) -> Optional[str]:
+    """La hora de la proyección: la marcada "(proyección)" o, si el horario
+    trae una sola hora, ésa."""
+    m = _ICHI_HORARIO_RE.search(caption or "")
+    if not m:
+        return None
+    horas = [h for h in _ICHI_HORA_RE.finditer(m.group(1)) if 0 <= int(h.group(1)) <= 23]
+    elegida = next((h for h in horas if h.group(3) and re.search(r"proyec", h.group(3), re.I)), None)
+    if not elegida and len(horas) == 1 and not horas[0].group(3):
+        elegida = horas[0]
+    if not elegida:
+        return None
+    return f"{int(elegida.group(1)):02d}:{elegida.group(2) or '00'}"
+
+
+def _ichi_post(caption: str, publicado: date, permalink: str = "") -> list[Screening]:
+    """La función que anuncia un post, o nada si le falta fecha, hora o título."""
+    caption = caption or ""
+    hora = _ichi_hora(caption)
+    peli = _ICHI_PELI_RE.search(caption)
+    if not hora or not peli:
+        return []
+    fechas = []
+    for m in _ICHI_FECHA_RE.finditer(caption):
+        fecha = _moron_fecha(MESES_ES[_sin_acentos(m.group(3)).lower()], int(m.group(2)),
+                             _MORON_DIAS[_sin_acentos(m.group(1)).lower()], publicado)
+        if fecha and fecha not in fechas:
+            fechas.append(fecha)
+    if len(fechas) != 1:
+        return []              # sin fecha, o el día no coincide, o dos fechas distintas
+    dur = _ICHI_DUR_RE.search(caption)
+    return [Screening(
+        cine=ICHI_CINE, title=peli.group("titulo").strip(), fecha=fechas[0].isoformat(),
+        hora=hora, ticket_url=permalink,
+        director=(peli.group("director") or "").strip(),
+        year=int(peli.group("anio")) if peli.group("anio") else None,
+        duration=int(dur.group(1)) if dur else None,
+    )]
+
+
+def _ichi_funciones(posts: list) -> list[Screening]:
+    """De todos los posts, una función por fecha: la del post más nuevo."""
+    cubiertas: set[str] = set()
+    result: list[Screening] = []
+    for p in sorted((p for p in posts if isinstance(p, dict)),
+                    key=lambda p: str(p.get("timestamp", "")), reverse=True):
+        publicado = _turdera_publicado(p)
+        if not publicado:
+            continue
+        for s in _ichi_post(p.get("caption") or "", publicado, p.get("permalink", "")):
+            if s.fecha not in cubiertas:
+                cubiertas.add(s.fecha)
+                result.append(s)
+    result.sort(key=lambda s: (s.fecha, s.hora))
+    return result
+
+
+def scrape_ichi(semanas: int = 9) -> list[Screening]:
+    token = os.environ.get("IG_ACCESS_TOKEN", "").strip()
+    if not token:
+        marcar_fuente_caida(ICHI_CINE, "falta IG_ACCESS_TOKEN para leer su Instagram")
+        return []
+    consulta = os.environ.get("IG_USER_ID", "").strip() or COSMOS_IG_CONSULTA
+    campos = (f"business_discovery.username({ICHI_IG})"
+              "{media.limit(30){caption,timestamp,permalink}}")
+    try:
+        data = _graph_get(consulta, {"fields": campos, "access_token": token})
+    except Exception as e:
+        marcar_fuente_caida(ICHI_CINE, f"Instagram no contestó: {e}")
+        return []
+    posts = [p for p in data.get("business_discovery", {}).get("media", {}).get("data", [])
+             if isinstance(p, dict)]
+    if not posts:
+        marcar_fuente_caida(ICHI_CINE, f"Instagram no devolvió ningún post de @{ICHI_IG}")
+        return []
+    funciones = _ichi_funciones(posts)
+    if not funciones:
+        marcar_fuente_caida(ICHI_CINE, f"ninguno de sus {len(posts)} posts trae una función "
+                                       f"con el formato de siempre (película entre comillas, "
+                                       f"fecha con el día y hora de la proyección)")
+    today = date.today()
+    cutoff = today + timedelta(weeks=semanas)
+    result = [s for s in funciones if today <= date.fromisoformat(s.fecha) <= cutoff]
+    if not result:
+        ultimo = max((d for d in map(_turdera_publicado, posts) if d), default=None)
+        ultima = max((s.fecha for s in funciones), default="")
+        print(f"[ichi: {len(posts)} posts"
+              + (f", el último del {ultimo:%d/%m}" if ultimo else "")
+              + (f"; la última función anunciada, el {date.fromisoformat(ultima):%d/%m}" if ultima else "")
+              + "]", end=" ", flush=True)
+    return result
+
+
+# ---------------------------------------------------------------------------
 # La Mula Club de Cine — su sitio en Passline
 # ---------------------------------------------------------------------------
 # La Mula vende por Passline y su página lista lo que viene, una tarjeta por
