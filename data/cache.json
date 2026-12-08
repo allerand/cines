@@ -40103,12 +40103,13 @@
     "genre": "Documental"
   },
   "el activista|2026": {
-    "url": "",
-    "title_en": "EL ACTIVISTA",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "url": "https://letterboxd.com/film/the-activist-2025/",
+    "title_en": "The Activist",
+    "director": "Romas Zabarauskas",
+    "country": "Lithuania",
+    "year": 2025,
+    "duration": 94,
+    "genre": "Thriller"
   },
   "fatherland|2026": {
     "url": "https://letterboxd.com/film/fatherland-2026/",
@@ -43022,5 +43023,34 @@
     "duration": 70,
     "genre": "",
     "original_title": "Peter Bartok Jr."
+  },
+  "gurú": {
+    "url": "https://letterboxd.com/film/guru-2025/",
+    "title_en": "Guru",
+    "director": "Yann Gozlan",
+    "country": "France",
+    "year": 2025,
+    "duration": 126,
+    "genre": "Drama, Thriller",
+    "title_es": "Gurú",
+    "original_title": "Gourou"
+  },
+  "lejos de los árboles": {
+    "url": "https://letterboxd.com/film/far-from-the-trees-2026/",
+    "title_en": "Far From the Trees",
+    "director": "Meritxell Colell Aparicio",
+    "country": "Spain, Peru",
+    "year": 2026,
+    "duration": 117,
+    "genre": "Drama, Aventura",
+    "original_title": "Lejos de los árboles"
+  },
+  "palestina en pantalla: todos somos gaza": {
+    "url": "",
+    "title_en": "Palestina en pantalla: Todos somos Gaza",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
