@@ -16070,7 +16070,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "la única que se llama así es One Piece: The Movie (2000), y puede ser otra",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-08",
     "con_duracion": false,
     "desempate": ""
   },
@@ -34071,7 +34071,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-08",
     "con_duracion": true,
     "desempate": ""
   },
@@ -37689,7 +37689,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-08",
     "con_duracion": true,
     "desempate": ""
   },
@@ -42620,7 +42620,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "varias se llaman así: Oldboy (2003), Oldboy (2013)",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-08",
     "con_duracion": false,
     "desempate": ""
   },
@@ -42670,7 +42670,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-08",
     "con_duracion": true,
     "desempate": ""
   },
@@ -42991,5 +42991,36 @@
     "genre": "Comedia, Música",
     "title_es": "Así es Spinal Tap",
     "original_title": "This Is Spinal Tap"
+  },
+  "requiem para un amor eterno": {
+    "url": "https://letterboxd.com/film/requiem-para-un-amor-eterno/",
+    "title_en": "Réquiem para un amor eterno",
+    "director": "Marcelo Adrián Sánchez",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "genre": "",
+    "original_title": "Réquiem para un amor eterno"
+  },
+  "the innocents / los inocentes|1961": {
+    "url": "https://letterboxd.com/film/the-innocents/",
+    "title_en": "The Innocents",
+    "director": "Jack Clayton",
+    "country": "UK",
+    "year": 1961,
+    "duration": 100,
+    "genre": "Terror, Misterio",
+    "title_es": "Suspense",
+    "original_title": "The Innocents"
+  },
+  "peter bartok jr": {
+    "url": "https://letterboxd.com/film/peter-bartok-jr/",
+    "title_en": "Peter Bartok Jr.",
+    "director": "Andrés Andreani",
+    "country": "",
+    "year": 2017,
+    "duration": 70,
+    "genre": "",
+    "original_title": "Peter Bartok Jr."
   }
 }
