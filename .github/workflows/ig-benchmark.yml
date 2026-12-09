@@ -17,10 +17,15 @@ on:
 permissions:
   contents: read
 
+concurrency:
+  group: ig-benchmark
+
 jobs:
   benchmark:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    # Si la app ya gastó buena parte de su límite de pedidos (las stories y el
+    # scrape usan la misma), el script espera hasta 80 minutos a que baje.
+    timeout-minutes: 100
     steps:
       - uses: actions/checkout@v4
 

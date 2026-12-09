@@ -14,12 +14,19 @@ informe por mail a la casilla de la auditoría.
         python3 scripts/ig_benchmark.py
 
 Corre en GitHub (ig-benchmark.yml) al pushear un cambio al pedido, que es donde
-está el token. Al log, que es público, van sólo los totales y las cuentas que no
+está el token. La app de Meta es la misma que publica las stories y lee algunas
+salas en el scrape: si ya usó USO_TOPE% de su límite de pedidos por hora, el
+benchmark espera a que baje en vez de gastárselo. Al log, que es público, van sólo los totales y las cuentas que no
 se pudieron leer: los textos de los posteos van por mail.
 """
+import json
 import re
 import statistics
 import sys
+import time
+import urllib.error
+import urllib.parse
+import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -33,6 +40,9 @@ MINIMO = 8            # posteos con me gusta para que una cuenta entre en los to
 TOPE = 50             # cuántos posteos van en la lista de los que más rindieron
 CAMPOS = "caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink"
 LIMITE = {4, 17, 32, 613}     # códigos de Meta para "demasiados pedidos"
+USO_TOPE = 60         # % del límite de pedidos de la app desde el que el benchmark espera
+ESPERA = 300          # segundos entre una mirada y otra mientras espera
+ESPERA_MAX = 80 * 60  # lo más que espera en total; después corta y lo dice
 BA = timezone(timedelta(hours=-3))
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio",
          "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
@@ -103,16 +113,69 @@ def formato(m: dict) -> str:
     return {"CAROUSEL_ALBUM": "carrusel", "IMAGE": "foto", "VIDEO": "video"}.get(m.get("media_type"), "otro")
 
 
-def leer(cuenta: str, campos: str = CAMPOS) -> dict:
+def uso_de(headers) -> int:
+    """El porcentaje más alto que Meta dice que la app ya usó de su límite de pedidos (0 si no dice)."""
+    picos = []
+    for clave in ("x-app-usage", "x-business-use-case-usage"):
+        try:
+            datos = json.loads((headers or {}).get(clave) or "null")
+        except ValueError:
+            continue
+        if not isinstance(datos, dict):
+            continue
+        filas = [datos] if clave == "x-app-usage" else [f for v in datos.values() for f in (v or [])]
+        for f in filas:
+            if isinstance(f, dict):
+                picos += [int(f.get(k) or 0) for k in ("call_count", "total_cputime", "total_time")]
+    return max(picos, default=0)
+
+
+def pedir(camino: str, **params) -> tuple:
+    """GET a la Graph API como diag.pedir, pero devuelve también el uso del límite de la app."""
+    params.setdefault("access_token", diag.TOKEN)
+    url = f"{diag.API}{camino}?{urllib.parse.urlencode(params)}"
+    ultimo = ""
+    for _ in range(3):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url), timeout=30) as r:
+                return json.loads(r.read()), uso_de(r.headers)
+        except urllib.error.HTTPError as e:
+            try:
+                err = json.loads(e.read().decode("utf-8", "replace")).get("error", {})
+            except ValueError:
+                err = {}
+            uso = max(uso_de(e.headers), 100 if err.get("code") in LIMITE else 0)
+            return {"_error": {"http": e.code, "codigo": err.get("code"),
+                               "mensaje": diag.limpio(err.get("message", ""))}}, uso
+        except (urllib.error.URLError, OSError) as e:
+            ultimo = diag.limpio(e)
+    return {"_error": {"mensaje": f"sin red: {ultimo}"}}, 0
+
+
+def esperar(uso: int, esperado: list) -> bool:
+    """Mientras la app tenga usado USO_TOPE% o más de su límite, espera. False si no bajó a tiempo."""
+    while uso >= USO_TOPE:
+        if esperado[0] + ESPERA > ESPERA_MAX:
+            return False
+        print(f"La app de Instagram lleva usado el {uso}% de su límite de pedidos: espero "
+              f"{ESPERA // 60} minutos.", flush=True)
+        time.sleep(ESPERA)
+        esperado[0] += ESPERA
+        _, uso = pedir(f"/{diag.USUARIO}", fields="id")
+    return True
+
+
+def leer(cuenta: str, campos: str = CAMPOS) -> tuple:
+    """(lo que trae Business Discovery de la cuenta, uso del límite de la app)."""
     pedido = (f"business_discovery.username({cuenta})"
               f"{{username,name,followers_count,media_count,media.limit({POSTEOS}){{{campos}}}}}")
-    r = diag.pedir(f"/{diag.USUARIO}", fields=pedido)
+    r, uso = pedir(f"/{diag.USUARIO}", fields=pedido)
     err = r.get("_error")
     if err and "media_product_type" in campos and "media_product_type" in str(err.get("mensaje", "")):
         return leer(cuenta, campos.replace(",media_product_type", ""))
     if err:
-        return {"_error": err}
-    return r.get("business_discovery") or {"_error": {"mensaje": "Instagram no devolvió nada"}}
+        return {"_error": err}, uso
+    return r.get("business_discovery") or {"_error": {"mensaje": "Instagram no devolvió nada"}}, uso
 
 
 def mediana(xs):
@@ -296,10 +359,17 @@ def main() -> int:
         print("✗ faltan IG_USER_ID / IG_ACCESS_TOKEN", file=sys.stderr)
         return 1
     lista = pedidas()
-    cuentas, errores, sin_tipo = [], {}, False
-    for grupo, cuenta in lista:
-        bd = leer(cuenta)
+    cuentas, errores, sin_tipo, esperado = [], {}, False, [0]
+    _, uso = pedir(f"/{diag.USUARIO}", fields="id")
+    if not esperar(uso, esperado):
+        print("✗ el límite de pedidos de la app no bajó a tiempo: no leí ninguna cuenta", file=sys.stderr)
+        return 1
+    for i, (grupo, cuenta) in enumerate(lista):
+        bd, uso = leer(cuenta)
         err = bd.get("_error")
+        if err and err.get("codigo") in LIMITE and esperar(100, esperado):
+            bd, uso = leer(cuenta)
+            err = bd.get("_error")
         if err:
             errores[cuenta] = (err.get("mensaje") or "sin mensaje")[:160]
             if err.get("codigo") in LIMITE:
@@ -310,6 +380,11 @@ def main() -> int:
         if posts and not any("media_product_type" in p for p in posts):
             sin_tipo = True
         cuentas.append(analizar(grupo, cuenta, bd))
+        if i < len(lista) - 1 and not esperar(uso, esperado):
+            errores["(el resto)"] = "el límite de pedidos de la app no bajó a tiempo: no se leyeron"
+            break
+    if esperado[0]:
+        print(f"Esperé {esperado[0] // 60} minutos a que se liberara el límite de pedidos.")
     print(f"Leídas {len(cuentas)} de {len(lista)} cuentas.")
     if errores:
         print("No se pudieron leer: " + ", ".join(errores))
