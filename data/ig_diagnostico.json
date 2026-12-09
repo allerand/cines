@@ -1,5 +1,5 @@
 {
-  "corrida": "2026-12-09 11:43",
+  "corrida": "2026-12-09 17:27",
   "token": {
     "tipo": "PAGE",
     "valido": true,
@@ -14,7 +14,7 @@
       "public_profile"
     ],
     "acceso_a_datos_hasta": "2026-12-11 13:30",
-    "dias_de_acceso_a_datos": 2.1
+    "dias_de_acceso_a_datos": 1.8
   },
   "cuenta": {
     "usuario": "sitedigocine",
@@ -39,13 +39,42 @@
       "motivos": {}
     },
     "stories": {
-      "miradas": 0,
-      "se_pueden": 0,
+      "miradas": 4,
+      "se_pueden": 4,
       "no_se_pueden": 0,
       "sin_dato": 0,
       "motivos": {}
     }
   },
   "feed": [],
-  "stories": []
+  "stories": [
+    {
+      "cuando": "2026-12-09T15:26",
+      "tipo": "STORY",
+      "promocion": {
+        "se_puede": true
+      }
+    },
+    {
+      "cuando": "2026-12-09T14:56",
+      "tipo": "STORY",
+      "promocion": {
+        "se_puede": true
+      }
+    },
+    {
+      "cuando": "2026-12-09T14:55",
+      "tipo": "STORY",
+      "promocion": {
+        "se_puede": true
+      }
+    },
+    {
+      "cuando": "2026-12-09T14:54",
+      "tipo": "STORY",
+      "promocion": {
+        "se_puede": true
+      }
+    }
+  ]
 }
