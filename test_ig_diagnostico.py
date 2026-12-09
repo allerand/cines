@@ -205,7 +205,7 @@ if mails:
     ver(m["To"] == "alguien+cartelera@example.com", f"va a la casilla de la auditoría: {m['To']}")
     ver(m["Subject"] == "Instagram: 1234 seguidores y si se puede promocionar", f"el asunto: {m['Subject']}")
     for esperado in ("Seguidores: 1234", "Seguidores sumados en 2 días: 7", "Alcance: 5678",
-                     "Toques en el link del perfil: Instagram no lo dio",
+                     "Toques en los botones de contacto: Instagram no lo dio",
                      "Feed: de 3, 1 se pueden promocionar, 1 no, 1 sin dato (COPYRIGHTED_MUSIC: 1)",
                      "Stories de hoy: de 2, 2 se pueden promocionar, 0 no", "Tipo PAGE, vence: nunca",
                      "La página de Facebook: no puede promocionar (NO_PAYMENT_METHOD)",

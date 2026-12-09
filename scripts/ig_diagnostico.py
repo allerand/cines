@@ -48,7 +48,7 @@ PUBLICACIONES = 15      # cuántas del feed se miran una por una
 STORIES = 4
 ESTADISTICAS = (("reach", "Alcance"), ("views", "Vistas"), ("profile_views", "Visitas al perfil"),
                 ("accounts_engaged", "Cuentas que interactuaron"),
-                ("profile_links_taps", "Toques en el link del perfil"))
+                ("profile_links_taps", "Toques en los botones de contacto"))
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio",
          "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
