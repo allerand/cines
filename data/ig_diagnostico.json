@@ -1,0 +1,47 @@
+{
+  "corrida": "2026-12-09 11:38",
+  "token": {
+    "tipo": "PAGE",
+    "valido": true,
+    "vence": "nunca",
+    "permisos": [
+      "business_management",
+      "instagram_basic",
+      "instagram_content_publish",
+      "instagram_manage_insights",
+      "pages_read_engagement",
+      "pages_show_list",
+      "public_profile"
+    ],
+    "acceso_a_datos_hasta": "2026-12-11 13:30",
+    "dias_de_acceso_a_datos": 2.1
+  },
+  "cuenta": {
+    "usuario": "sitedigocine",
+    "seguidores": 782,
+    "seguidos": 61,
+    "publicaciones": 0
+  },
+  "pagina": {
+    "unida_a_esta_cuenta": true,
+    "publicada": true
+  },
+  "promocion": {
+    "feed": {
+      "miradas": 0,
+      "se_pueden": 0,
+      "no_se_pueden": 0,
+      "sin_dato": 0,
+      "motivos": {}
+    },
+    "stories": {
+      "miradas": 0,
+      "se_pueden": 0,
+      "no_se_pueden": 0,
+      "sin_dato": 0,
+      "motivos": {}
+    }
+  },
+  "feed": [],
+  "stories": []
+}
