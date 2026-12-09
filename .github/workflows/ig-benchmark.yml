@@ -1,0 +1,37 @@
+name: Benchmark de Instagram
+
+# Lee cuentas públicas de Instagram parecidas a @sitedigocine
+# (scripts/ig_benchmark.py): seguidores, cuánto publican, qué formato y qué
+# tipo de pieza les rinde más. Sólo lee. El informe va por mail a la casilla
+# de la auditoría; al log, que es público, sólo los totales.
+#
+# Corre cada vez que se pushea un cambio a data/ig_benchmark.pedido, que es la
+# lista de cuentas (el token de la Mac no puede disparar workflows).
+
+on:
+  push:
+    paths:
+      - 'data/ig_benchmark.pedido'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Leer las cuentas y mandar el informe
+        env:
+          IG_USER_ID:         ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN:    ${{ secrets.IG_ACCESS_TOKEN }}
+          GMAIL_USER:         ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+        run: python3 scripts/ig_benchmark.py
