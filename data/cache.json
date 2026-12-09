@@ -43283,12 +43283,15 @@
     "duration": null
   },
   "stalker": {
-    "url": "",
-    "title_en": "STALKER",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "url": "https://letterboxd.com/film/stalker/",
+    "title_en": "Stalker",
+    "director": "Andrei Tarkovsky",
+    "country": "USSR",
+    "year": 1979,
+    "duration": 162,
+    "genre": "Drama, Ciencia ficción",
+    "title_es": "Stalker",
+    "original_title": "Сталкер"
   },
   "el despertar del diablo 2": {
     "url": "https://letterboxd.com/film/the-hills-have-eyes-2/",
@@ -43302,5 +43305,59 @@
     "title_es": "El retorno de los malditos (Las colinas tienen ojos 2)",
     "original_title": "The Hills Have Eyes 2",
     "sin_hints": "la más nueva que se llama así"
+  },
+  "cartografías de lo invisible: música de angélica castelló": {
+    "url": "",
+    "title_en": "Cartografías de lo invisible: Música de Angélica Castelló",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "charlie, el superperro": {
+    "url": "https://letterboxd.com/film/charlie-the-wonderdog/",
+    "title_en": "Charlie the Wonderdog",
+    "director": "Shea Wageman",
+    "country": "Canada",
+    "year": 2025,
+    "duration": 92,
+    "genre": "Acción, Animación",
+    "title_es": "Charlie el superperro",
+    "original_title": "Charlie the Wonderdog"
+  },
+  "hansel y gretel: misión bella durmiente": {
+    "url": "https://letterboxd.com/film/secret-magic-control-agency-ii-mission-sleeping/",
+    "title_en": "Secret Magic Control Agency II: Mission Sleeping Beauty",
+    "director": "Vladimir Nikolaev",
+    "country": "Russia",
+    "year": 2025,
+    "duration": 96,
+    "genre": "Animación",
+    "title_es": "Hansel y Gretel: Misión \"La Bella Durmiente\"",
+    "original_title": "Ганзель и Гретель: Миссия «Спящая красавица»"
+  },
+  "cine para perdedores: club kid": {
+    "url": "",
+    "title_en": "Cine para perdedores: Club Kid",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "cometiendo aciertos": {
+    "url": "",
+    "title_en": "Cometiendo aciertos",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "presentación de from where do you start when drawing a flower?": {
+    "url": "",
+    "title_en": "Presentación de From Where Do You Start When Drawing a Flower?",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
