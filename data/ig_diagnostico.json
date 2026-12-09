@@ -1,5 +1,5 @@
 {
-  "corrida": "2026-12-09 11:38",
+  "corrida": "2026-12-09 11:43",
   "token": {
     "tipo": "PAGE",
     "valido": true,
@@ -20,11 +20,15 @@
     "usuario": "sitedigocine",
     "seguidores": 782,
     "seguidos": 61,
-    "publicaciones": 0
+    "publicaciones": 0,
+    "link_del_perfil": "http://sitedigo.com"
   },
   "pagina": {
     "unida_a_esta_cuenta": true,
-    "publicada": true
+    "publicada": true,
+    "promocion": {
+      "se_puede": true
+    }
   },
   "promocion": {
     "feed": {
