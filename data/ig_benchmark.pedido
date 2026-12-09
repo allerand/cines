@@ -1,9 +1,16 @@
 # Cuentas para el benchmark de Instagram (scripts/ig_benchmark.py). Una línea por
-# grupo: "grupo: cuenta cuenta ...". Pushear un cambio acá corre ig-benchmark.yml.
+# grupo: "región, tipo: cuenta cuenta ...". Lo que va antes de la coma es la región:
+# el informe compara las regiones entre sí. Pushear un cambio acá corre ig-benchmark.yml.
 # Si una cuenta no existe con ese nombre, el informe lo dice y no pasa nada.
-si te digo: sitedigocine
-carteleras curadas: screenslate cinefilechicago radiantcircus kinotopia kinotopiamelb theretroscope filmrevivalnyc finde.club
-salas de buenos aires: cinecosmos.uba cineclubfarus cineclubturdera videoclub.ichi malba_museo malba.museo malbacine complejoteatral complejoteatralba cinegaumont espaciosincaa cacodelphia cacodelphia.cine cineyork cine.york centroculturalborges cinelorca bafici lumiton museolumiton
-medios de cine de acá: otroscines micropsia micropsiacine haciendocine cinesargentinos cinecropsia cinefilosoficial
-salas de afuera: metrograph filmforumnyc ifccenter anthologyfilmarchives newbevcinema thenewbev americancinematheque nitehawkcinema alamodrafthouse princecharlescinema bfi closeupfilmcentre cinemathequefr cinetecamadrid filmotecaesp cinetecamx
-medios y comunidades de cine: letterboxd mubi criterioncollection a24 neonrated littlewhitelies sightandsoundmag cinephiliabeyond fotogramas_es espinof caimancdc filmin
+Argentina, si te digo: sitedigocine
+Argentina, carteleras curadas: finde.club
+Argentina, salas: cineyork cinelorca cinecosmos.uba cineclubturdera videoclub.ichi cineclubfarus
+Argentina, medios: cinefilosoficial otroscines
+Latinoamérica, salas y medios: cinecropsia lacasadelcinemx salonrojocine ficunam
+EE.UU., carteleras curadas: screenslate filmrevivalnyc revivalhubla lacinemacal revivalhouses chicagofilmevents cincyfilmcalendar filmnycevents resistancecinemaatl
+EE.UU., salas: metrograph filmforumnyc ifccenter anthologyfilmarchives nitehawkcinema quadcinema filmlinc bam_brooklyn filmcenter musicboxchicago brattletheatre coolidgecorner roxietheater sfcinematheque trylon_cinema icfilmscene vidiotsfoundation academymuseum austinfilmsociety hollywoodtheatre
+EE.UU., medios y distribuidoras: criterioncollection a24 neonrated janusfilms kinolorber filmcomment marqueemixtape
+Europa, carteleras curadas: londonsbestindependentcinemas pariscineinfo cinemas_independants_parisiens avant_premieres_paris cinema_lisboa openairkinoberlin bcnculturacat agenda.lx
+Europa, salas: princecharlescinema closeupfilmcentre curzonbloomsbury richmixlondon chiswickcinema thegardencinema barbicancentre cinemathequefr cinemadupantheon escurialpanorama cinema_arlequin cinema.des.cineastes mk2 forumdesimages cinetecamadrid cineverdimadrid cinesembajadoresmad cinesrenoir cinemesboliche kinointernational yorck.kinogruppe kinolichtblickberlin eye_film filmhallen_amsterdam cinemadeipiccoli cinema.mexico cinemabeltrade
+Europa, medios: fotogramas_es cahiersducinema allocine sensacine filmaffinity
+Global, plataformas: letterboxd mubi

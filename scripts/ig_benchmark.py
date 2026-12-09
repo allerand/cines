@@ -2,12 +2,13 @@
 """
 Benchmark de cuentas de Instagram parecidas a @sitedigocine. Sólo lee.
 
-Lee data/ig_benchmark.pedido (una línea por grupo: "grupo: cuenta cuenta ...")
-y trae por Business Discovery, de cada cuenta pública de empresa o creador, los
-seguidores y sus últimas publicaciones. Mide qué formato y qué tipo de pieza le
-rinde más a cada una (los me gusta de cada posteo contra la mediana de esa
-cuenta, para poder comparar una cuenta chica con una grande) y manda el informe
-por mail a la casilla de la auditoría.
+Lee data/ig_benchmark.pedido (una línea por grupo: "región, tipo: cuenta cuenta
+...") y trae por Business Discovery, de cada cuenta pública de empresa o creador,
+los seguidores y sus últimas publicaciones. Lo que va antes de la coma es la
+región, y el informe compara las regiones entre sí. Mide qué formato y qué tipo
+de pieza le rinde más a cada una (los me gusta de cada posteo contra la mediana
+de esa cuenta, para poder comparar una cuenta chica con una grande) y manda el
+informe por mail a la casilla de la auditoría.
 
     IG_USER_ID=... IG_ACCESS_TOKEN=... GMAIL_USER=... GMAIL_APP_PASSWORD=... \\
         python3 scripts/ig_benchmark.py
@@ -29,32 +30,52 @@ RAIZ = Path(__file__).resolve().parent.parent
 PEDIDO = RAIZ / "data" / "ig_benchmark.pedido"
 POSTEOS = 30
 MINIMO = 8            # posteos con me gusta para que una cuenta entre en los totales
+TOPE = 50             # cuántos posteos van en la lista de los que más rindieron
 CAMPOS = "caption,media_type,media_product_type,timestamp,like_count,comments_count,permalink"
 LIMITE = {4, 17, 32, 613}     # códigos de Meta para "demasiados pedidos"
 BA = timezone(timedelta(hours=-3))
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio",
          "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
 
-# Qué tipo de pieza es, por lo que dice el texto. Un posteo puede ser de varios.
+# Qué tipo de pieza es, por lo que dice el texto (en castellano, inglés, francés,
+# italiano, portugués y alemán). Un posteo puede ser de varios.
 TIPOS = {
-    "lista o ranking": r"\btop ?\d|\b\d+ (?:films?|movies|pel[ií]culas|pelis|filmes|t[ií]tulos|titles)\b"
-                       r"|\bmejores\b|\bbest\b|\bfavou?rite|\branking\b",
+    "lista o ranking": r"\btop ?\d|\b\d+ (?:films?|movies|pel[ií]culas|pelis|filmes?|t[ií]tulos|titles|titres)\b"
+                       r"|\bmejores\b|\bbest\b|\bfavou?rite|\branking\b|\bmeilleur|\bmigliori\b|\bmelhores\b"
+                       r"|\bbeste[nr]?\b|\bclassement\b|\bclassifica\b",
     "agenda o programación": r"\bthis week\b|\besta semana\b|\bweekend\b|\bfinde\b|\bfin de semana\b|\btonight\b"
                              r"|\besta noche\b|\bthis month\b|\beste mes\b|\bcalendar\b|\bagenda\b"
-                             r"|\bprogramaci[oó]n\b|\bline-?up\b|\bschedule\b|\bcette semaine\b|\bcoming soon\b",
+                             r"|\bprogramaci[oó]n\b|\bline-?up\b|\bschedule\b|\bcoming soon\b"
+                             r"|\bcette semaine\b|\bce soir\b|\bce week-?end\b|\bce mois\b|\bprogramme\b"
+                             r"|\bquesta settimana\b|\bstasera\b|\bprogramma\b|\bfim de semana\b"
+                             r"|\bprograma[çc][ãa]o\b|\bdiese woche\b|\bheute abend\b|\bprogramm\b",
     "recomendación": r"\bpicks?\b|\brecommend|\brecomend|\bmust[- ]see\b|\bdon'?t miss\b|\bno te pierdas\b"
-                     r"|\bimperdible\b|\bwhat to (?:see|watch)\b|\bqu[eé] ver\b",
+                     r"|\bimperdible\b|\bwhat to (?:see|watch)\b|\bqu[eé] ver\b|\b[àa] voir\b|\bne manquez pas\b"
+                     r"|\bda non perdere\b|\bconsigli|\bimperd[ií]vel\b|\bnicht verpassen\b|\bempfehl",
     "estreno o entradas": r"\bnow playing\b|\bopens\b|\bopening\b|\bestren|\bin theaters\b|\ben cines?\b"
-                          r"|\bpremiere\b|\bnow showing\b|\btickets?\b|\bentradas\b|\bon sale\b|\bsold out\b|\bagotad",
+                          r"|\bpremiere\b|\bnow showing\b|\btickets?\b|\bentradas\b|\bon sale\b|\bsold out\b|\bagotad"
+                          r"|\ben salles?\b|\bsortie\b|\bavant-premi[eè]re\b|\bbillets?\b|\bcomplet\b|\bal cinema\b"
+                          r"|\bin sala\b|\banteprima\b|\bbiglietti\b|\bestreia\b|\bingressos\b|\bim kino\b|\bausverkauft\b",
     "efeméride o aniversario": r"\banniversary\b|\baniversario\b|\bborn\b|\bnaci[oó]\b|\bcumple|\byears ago\b"
-                               r"|\bon this day\b|\bhace \d+ a[ñn]os\b|\bbirthday\b",
+                               r"|\bon this day\b|\bhace \d+ a[ñn]os\b|\bbirthday\b|\banniversaire\b"
+                               r"|\bil y a \d+ ans\b|\banniversario\b|\b\d+ anni fa\b|\banivers[aá]rio\b"
+                               r"|\bh[aá] \d+ anos\b|\bjubil[aä]um\b|\bgeburtstag\b|\bvor \d+ jahren\b"
+                               r"|\bnée? le\b|\bnasceu\b",
     "homenaje por una muerte": r"\brip\b|\bin memoriam\b|\bmuri[oó]\b|\bfalleci|\brest in peace\b|\bpassed away\b"
-                               r"|\b1[89]\d\d ?[-–] ?20\d\d\b",
+                               r"|\b1[89]\d\d ?[-–] ?20\d\d\b|\bnous a quitt|\bd[ée]c[ée]d[ée]|\bdisparu"
+                               r"|\bscompars[oa]\b|\b[èe] morto\b|\bfaleceu\b|\bmorreu\b|\bverstorben\b|\bgestorben\b",
     "archivo, rodaje o fílmico": r"\bbehind the scenes\b|\bbts\b|\bon set\b|\brodaje\b|\barchive\b|\barchivo\b"
-                                 r"|\b(?:16|35|70) ?mm\b|\bf[ií]lmico\b|\bcelluloid\b|\bprint\b",
-    "sorteo": r"\bgiveaway\b|\bsorteo\b|\bsorteamos\b|\bconcurso\b|\bgan[aá]\b|\bwin (?:a|two|tickets)\b",
+                                 r"|\b(?:16|35|70) ?mm\b|\bf[ií]lmico\b|\bcelluloid\b|\bprint\b|\bpellicule\b"
+                                 r"|\btournage\b|\bpellicola\b|\bdreharbeiten\b",
+    "restauración o reestreno": r"\brestor(?:ed|ation)\b|\brestaurad[ao]s?\b|\brestauraci[oó]n\b|\brestaur[ée]e?s?\b"
+                                r"|\brestauration\b|\brestaurat[ao]\b|\brestauro\b|\brestauriert\b|\b4k\b"
+                                r"|\bremaster|\bre-?release|\breestren|\bressortie\b|\breprise\b",
+    "sorteo": r"\bgiveaway\b|\bsorteo\b|\bsorteamos\b|\bconcurso\b|\bgan[aá]\b|\bwin (?:a|two|tickets)\b"
+              r"|\bconcours\b|\b[àa] gagner\b|\bconcorso\b|\bin palio\b|\bsorteio\b|\bgewinnspiel\b|\bverlos",
     "charla o invitado": r"\bq ?& ?a\b|\bin person\b|\bcharla\b|\bintroduced by\b|\bin conversation\b"
-                         r"|\bconversatorio\b|\bdebate\b|\bwith (?:the )?director\b|\bcon (?:la |el )?director",
+                         r"|\bconversatorio\b|\bdebate\b|\bwith (?:the )?director\b|\bcon (?:la |el )?director"
+                         r"|\brencontre\b|\ben pr[ée]sence\b|\bincontro\b|\bin presenza\b|\bconversa\b"
+                         r"|\bgespr[aä]ch\b|\bzu gast\b",
 }
 
 
@@ -161,27 +182,53 @@ def r(x) -> str:
     return "-" if x is None else f"{x:.1f}".replace(".", ",")
 
 
+def region(grupo: str) -> str:
+    """Lo que va antes de la coma en el nombre del grupo: "EE.UU., salas" es EE.UU."""
+    return grupo.split(",", 1)[0].strip()
+
+
+def activa(c: dict, hoy: datetime) -> bool:
+    """Publicó algo en el último año."""
+    return bool(c["ultimo"]) and c["ultimo"] >= (hoy - timedelta(days=365)).date().isoformat()
+
+
 def linea_posteo(f: dict, con_cuenta: bool = True) -> str:
     tipos = f" [{', '.join(f['tipos'])}]" if f["tipos"] else ""
-    quien = f"@{f['cuenta']}, " if con_cuenta else ""
+    quien = f"@{f['cuenta']} ({region(f['grupo'])}), " if con_cuenta else ""
     return (f"{r(f['rinde'])}x {quien}{f['formato']}, {f['dia']}, {n(f['me_gusta'])} me gusta{tipos}: "
             f"{f['texto']}\n      {f['link']}")
 
 
 def informe(cuentas: list, errores: dict, pedidas: int, sin_tipo_de_producto: bool) -> str:
     hoy = datetime.now(BA)
-    validas = [c for c in cuentas if c["con_me_gusta"] >= MINIMO and c["me_gusta_tipico"]]
+    validas = [c for c in cuentas if c["con_me_gusta"] >= MINIMO and c["me_gusta_tipico"] and activa(c, hoy)]
+    quietas = [c for c in cuentas if c["posteos"] and not activa(c, hoy)]
     filas = [f for c in validas for f in c["posteos"]]
     grupos = list(dict.fromkeys(c["grupo"] for c in cuentas))
+    regiones = list(dict.fromkeys(region(c["grupo"]) for c in validas))
     out = [f"Benchmark de Instagram, {hoy.day} de {MESES[hoy.month - 1]} de {hoy.year}", "",
            f"Cuentas leídas: {len(cuentas)} de {pedidas}. Las demás no existen con ese nombre o no son de "
            "empresa ni de creador, y Business Discovery no las deja leer.",
            f"De cada una, sus últimos {POSTEOS} posteos. \"Rinde\" es cuántas veces los me gusta típicos de la "
            "cuenta sacó ese posteo: 1,0 es lo normal de esa cuenta, 2,0 el doble.",
            f"En los totales entran las {len(validas)} cuentas con al menos {MINIMO} posteos con me gusta a la vista "
-           f"({len(filas)} posteos)."]
+           f"y alguno del último año ({len(filas)} posteos)."]
+    if quietas:
+        out.append("Sin posteos en el último año, fuera de los totales: "
+                   + ", ".join(f"@{c['cuenta']}" for c in quietas) + ".")
     if sin_tipo_de_producto:
         out.append("Instagram no dio el tipo de producto: los reels cuentan como video.")
+    if len(regiones) > 1:
+        out += ["", "POR REGIÓN"]
+        for rg in regiones:
+            cs = [c for c in validas if region(c["grupo"]) == rg]
+            fs = [f for f in filas if region(f["grupo"]) == rg]
+            out.append(f"  {rg}: {len(cs)} cuenta{'' if len(cs) == 1 else 's'}, {len(fs)} posteos; seguidores típicos "
+                       f"{n(mediana([c['seguidores'] for c in cs]))}, {r(mediana([c['por_semana'] for c in cs]))} "
+                       f"posteos por semana, interacción típica {r(mediana([c['interaccion'] for c in cs]))}%")
+            out.append("    formato: " + "; ".join(f"{v} {r(m)} ({k})" for v, m, k, _ in resumen_por("formato", fs)))
+            tipos = [x for x in resumen_por("tipos", fs) if x[2] >= 5]
+            out.append("    tipo: " + ("; ".join(f"{v} {r(m)} ({k})" for v, m, k, _ in tipos) or "-"))
     out += ["", "CUENTAS"]
     for g in grupos:
         out.append(f"[{g}]")
@@ -206,12 +253,18 @@ def informe(cuentas: list, errores: dict, pedidas: int, sin_tipo_de_producto: bo
         mejores = [x for x in resumen_por("tipos", fs) if x[2] >= 3][:4]
         if mejores:
             out.append(f"  {g}: " + "; ".join(f"{v} {r(m)} ({k})" for v, m, k, _ in mejores))
-    out += ["", "LOS 40 POSTEOS QUE MÁS RINDIERON (de cuentas con 10 o más me gusta típicos)"]
     grandes = [f for c in validas if c["me_gusta_tipico"] >= 10 for f in c["posteos"] if f["rinde"] is not None]
-    for f in sorted(grandes, key=lambda f: -f["rinde"])[:40]:
+    out += ["", "LOS 3 MEJORES DE CADA TIPO (de cuentas con 10 o más me gusta típicos)"]
+    for v, m, k, _ in resumen_por("tipos", filas):
+        mejores = sorted((f for f in grandes if v in f["tipos"]), key=lambda f: -f["rinde"])[:3]
+        if k >= 5 and mejores:
+            out.append(f"  {v} ({r(m)} típico, {k} posteos)")
+            out += ["    " + linea_posteo(f) for f in mejores]
+    out += ["", f"LOS {TOPE} POSTEOS QUE MÁS RINDIERON (de cuentas con 10 o más me gusta típicos)"]
+    for f in sorted(grandes, key=lambda f: -f["rinde"])[:TOPE]:
         out.append("  " + linea_posteo(f))
     out += ["", "LOS 3 MEJORES DE CADA CUENTA"]
-    for c in cuentas:
+    for c in validas:
         mejores = sorted((f for f in c["posteos"] if f["rinde"] is not None), key=lambda f: -f["rinde"])[:3]
         if mejores:
             out.append(f"  @{c['cuenta']} ({c['grupo']})")
