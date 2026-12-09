@@ -21,7 +21,9 @@ name: Diagnóstico de Instagram
 
 on:
   schedule:
-    - cron: '23 12 * * 1'      # lunes 09:23 de Buenos Aires
+    # Lunes 15:23 de Buenos Aires: a esa hora las stories del día ya salieron
+    # (duran 24 horas) y se puede mirar si se dejan promocionar.
+    - cron: '23 18 * * 1'
   push:
     paths:
       - 'data/ig_diagnostico.pedido'

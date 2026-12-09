@@ -20,9 +20,10 @@ Qué va a cada lado, porque el repositorio y el log de Actions son públicos:
 - data/ig_diagnostico.json, data/ig_historial.json y el log llevan sólo lo que
   ya se ve en el perfil (seguidores, publicaciones, links) más si cada
   publicación se puede promocionar y cuánto le queda al token.
-- El alcance, las vistas y el resto de las estadísticas no son públicas: van
-  por mail a la casilla de la auditoría (la misma de mandar_auditoria.py),
-  cuando la corrida se pide a mano (IG_DIAG_MAIL=1) o cuando hay un problema.
+- El alcance, las vistas, de dónde son los seguidores y el estado de las
+  cuentas publicitarias no son públicos: van por mail a la casilla de la
+  auditoría (la misma de mandar_auditoria.py), cuando la corrida se pide a
+  mano (IG_DIAG_MAIL=1) o cuando hay un problema.
 - Nunca se escribe el token, ni identificadores de la app o de la página.
 
 Sale con 1 si el token no sirve o si al acceso a datos le quedan menos de
@@ -124,6 +125,14 @@ def mirar_pagina() -> dict:
     extra = pedir("/me", fields="is_published")
     if "is_published" in extra:
         out["publicada"] = extra["is_published"]
+    # Lo que Meta dice de si la página puede usar el botón de promocionar.
+    promo = pedir("/me", fields="promotion_eligible,promotion_ineligible_reason")
+    if "_error" in promo:
+        out["promocion"] = {"error": promo["_error"]}
+    else:
+        out["promocion"] = {"se_puede": promo.get("promotion_eligible")}
+        if promo.get("promotion_ineligible_reason"):
+            out["promocion"]["motivo"] = promo["promotion_ineligible_reason"]
     return out
 
 
@@ -146,6 +155,7 @@ def promocionable(media_id: str) -> dict:
 
 
 def mirar_publicaciones() -> tuple:
+    """El feed y las stories que están en el aire, y los id de esas stories."""
     campos = "id,permalink,media_type,media_product_type,timestamp,like_count,comments_count"
     feed = pedir(f"/{USUARIO}/media", fields=campos, limit=PUBLICACIONES)
     stories = pedir(f"/{USUARIO}/stories", fields="id,media_type,media_product_type,timestamp")
@@ -165,7 +175,54 @@ def mirar_publicaciones() -> tuple:
                     fila[k] = m[k]
             filas.append(fila)
         salida[nombre] = filas
-    return salida.get("feed"), salida.get("stories")
+    ids = [m["id"] for m in (stories.get("data") or [])[:STORIES]] if "_error" not in stories else []
+    return salida.get("feed"), salida.get("stories"), ids
+
+
+def alcance_de_stories(ids: list) -> list:
+    """A cuántas cuentas llegó cada story que está en el aire."""
+    out = []
+    for i in ids:
+        r = pedir(f"/{i}/insights", metric="reach")
+        try:
+            out.append(r["data"][0]["values"][0]["value"])
+        except (KeyError, IndexError, TypeError):
+            out.append({"error": r.get("_error") or "sin dato"})
+    return out
+
+
+def donde_estan(desglose: str, tope: int = 6) -> object:
+    """De dónde son los seguidores: las primeras ciudades o países."""
+    base = dict(metric="follower_demographics", period="lifetime", metric_type="total_value", breakdown=desglose)
+    r = pedir(f"/{USUARIO}/insights", **base)
+    if "_error" in r:
+        r = pedir(f"/{USUARIO}/insights", timeframe="last_90_days", **base)
+    if "_error" in r:
+        return {"error": r["_error"]}
+    try:
+        filas = r["data"][0]["total_value"]["breakdowns"][0]["results"]
+    except (KeyError, IndexError, TypeError):
+        return {"sin_dato": True}
+    filas = sorted(filas, key=lambda f: -(f.get("value") or 0))[:tope]
+    return [{"lugar": ", ".join(f.get("dimension_values") or []), "seguidores": f.get("value")} for f in filas]
+
+
+def cuentas_publicitarias() -> object:
+    """El estado de las cuentas publicitarias del negocio dueño de la página
+    (1 es activa). Con un token de página Meta puede no dejar leerlo: en ese
+    caso queda el error, que también es un dato."""
+    negocio = pedir("/me", fields="business")
+    if "_error" in negocio:
+        return {"error": negocio["_error"]}
+    negocio = (negocio.get("business") or {}).get("id")
+    if not negocio:
+        return {"sin_negocio": True}
+    out = {}
+    for borde in ("owned_ad_accounts", "client_ad_accounts"):
+        r = pedir(f"/{negocio}/{borde}", fields="account_status,disable_reason", limit=10)
+        out[borde] = {"error": r["_error"]} if "_error" in r else [
+            {"estado": a.get("account_status"), "motivo_de_baja": a.get("disable_reason")} for a in r.get("data") or []]
+    return out
 
 
 def total(metric: str, dias: int = 28) -> object:
@@ -254,11 +311,25 @@ def texto_mail(informe: dict, privado: dict, problemas: list) -> str:
     if isinstance(nuevos, dict) and "total" in nuevos:
         out.append(f"Seguidores sumados en {nuevos['dias']} días: {nuevos['total']}")
     out += ["", "Promoción (lo que dice Instagram de cada publicación)",
-            _linea_promocion("Feed", p["feed"]), _linea_promocion("Stories de hoy", p["stories"]),
-            "", "Últimos 28 días"]
+            _linea_promocion("Feed", p["feed"]), _linea_promocion("Stories de hoy", p["stories"])]
+    pag = informe["pagina"].get("promocion") or {}
+    if pag.get("se_puede") is not None:
+        out.append(f"  La página de Facebook: {'puede promocionar' if pag['se_puede'] else 'no puede promocionar'}"
+                   + (f" ({pag['motivo']})" if pag.get("motivo") else ""))
+    out += ["", "Últimos 28 días"]
     for clave, nombre in ESTADISTICAS:
         v = privado["ultimos_28_dias"].get(clave)
         out.append(f"  {nombre}: {v if isinstance(v, int) else 'Instagram no lo dio'}")
+    alcances = [a for a in privado.get("alcance_de_las_stories_de_hoy") or [] if isinstance(a, int)]
+    if alcances:
+        out.append("  Alcance de las stories que están en el aire: " + ", ".join(str(a) for a in alcances))
+    lugares = []
+    for clave, nombre in (("ciudades", "Ciudades"), ("paises", "Países")):
+        filas = privado.get("seguidores_por_lugar", {}).get(clave)
+        if isinstance(filas, list) and filas:
+            lugares.append(f"  {nombre}: " + ", ".join(f"{f['lugar']} ({f['seguidores']})" for f in filas))
+    if lugares:
+        out += ["", "De dónde son los seguidores"] + lugares
     out += ["", "Token", f"  Tipo {t.get('tipo')}, vence: {t.get('vence')}"]
     if t.get("acceso_a_datos_hasta"):
         out.append(f"  Acceso a datos hasta el {t['acceso_a_datos_hasta']} (quedan {t['dias_de_acceso_a_datos']} días)")
@@ -301,19 +372,23 @@ def main() -> int:
     ahora = datetime.now(BA)
     informe = {"corrida": ahora.strftime("%Y-%m-%d %H:%M"), "token": mirar_token()}
 
-    cuenta = pedir(f"/{USUARIO}", fields="username,followers_count,follows_count,media_count")
+    cuenta = pedir(f"/{USUARIO}", fields="username,followers_count,follows_count,media_count,website")
     informe["cuenta"] = {"error": cuenta["_error"]} if "_error" in cuenta else {
         "usuario": cuenta.get("username"), "seguidores": cuenta.get("followers_count"),
-        "seguidos": cuenta.get("follows_count"), "publicaciones": cuenta.get("media_count")}
+        "seguidos": cuenta.get("follows_count"), "publicaciones": cuenta.get("media_count"),
+        "link_del_perfil": cuenta.get("website") or ""}
     informe["pagina"] = mirar_pagina()
 
-    feed, stories = mirar_publicaciones()
+    feed, stories, ids_de_stories = mirar_publicaciones()
     informe["promocion"] = {"feed": resumen(feed), "stories": resumen(stories)}
     informe["feed"], informe["stories"] = feed, stories
 
     # Lo que no es público: no va al repositorio ni al log.
     privado = {"ultimos_28_dias": {clave: total(clave) for clave, _ in ESTADISTICAS},
-               "seguidores_nuevos": seguidores_nuevos()}
+               "seguidores_nuevos": seguidores_nuevos(),
+               "alcance_de_las_stories_de_hoy": alcance_de_stories(ids_de_stories),
+               "seguidores_por_lugar": {"ciudades": donde_estan("city"), "paises": donde_estan("country")},
+               "cuentas_publicitarias": cuentas_publicitarias()}
     problemas = problemas_de(informe)
 
     texto = limpio(json.dumps(informe, ensure_ascii=False, indent=2)) + "\n"
