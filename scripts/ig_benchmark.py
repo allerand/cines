@@ -165,6 +165,18 @@ def esperar(uso: int, esperado: list) -> bool:
     return True
 
 
+def leer_con_paciencia(cuenta: str, esperado: list) -> tuple:
+    """leer(), pero si Instagram frena por límite de pedidos, espera y reintenta esa misma lectura.
+    (El 9/12/2026 la consulta liviana decía que había cupo y cada Business Discovery seguía frenado.)"""
+    bd, uso = leer(cuenta)
+    while (bd.get("_error") or {}).get("codigo") in LIMITE and esperado[0] + ESPERA <= ESPERA_MAX:
+        print(f"Instagram frenó por límite de pedidos: espero {ESPERA // 60} minutos y vuelvo a probar.", flush=True)
+        time.sleep(ESPERA)
+        esperado[0] += ESPERA
+        bd, uso = leer(cuenta)
+    return bd, uso
+
+
 def leer(cuenta: str, campos: str = CAMPOS) -> tuple:
     """(lo que trae Business Discovery de la cuenta, uso del límite de la app)."""
     pedido = (f"business_discovery.username({cuenta})"
@@ -365,15 +377,13 @@ def main() -> int:
         print("✗ el límite de pedidos de la app no bajó a tiempo: no leí ninguna cuenta", file=sys.stderr)
         return 1
     for i, (grupo, cuenta) in enumerate(lista):
-        bd, uso = leer(cuenta)
+        bd, uso = leer_con_paciencia(cuenta, esperado)
         err = bd.get("_error")
-        if err and err.get("codigo") in LIMITE and esperar(100, esperado):
-            bd, uso = leer(cuenta)
-            err = bd.get("_error")
         if err:
             errores[cuenta] = (err.get("mensaje") or "sin mensaje")[:160]
             if err.get("codigo") in LIMITE:
-                errores["(el resto)"] = "Instagram cortó por demasiados pedidos: no se leyeron"
+                errores["(el resto)"] = (f"Instagram siguió frenando por límite de pedidos después de esperar "
+                                         f"{esperado[0] // 60} minutos: no se leyeron")
                 break
             continue
         posts = (bd.get("media") or {}).get("data") or []

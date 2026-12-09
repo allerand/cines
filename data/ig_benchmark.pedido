@@ -3,7 +3,8 @@
 # el informe compara las regiones entre sí. Pushear un cambio acá corre ig-benchmark.yml.
 # Si una cuenta no existe con ese nombre, el informe lo dice y no pasa nada.
 # 9/12/2026: Argentina, Latinoamérica y EE.UU. se leyeron con 987bff1. Esta vuelta es
-# Europa y las plataformas globales, que quedaron afuera por el límite de pedidos.
+# Europa y las plataformas globales, que quedaron afuera por el límite de pedidos
+# (segundo intento: el primero chocó con el límite otra vez).
 Europa, carteleras curadas: cinemas_independants_parisiens openairkinoberlin pariscineinfo agenda.lx
 Europa, salas: princecharlescinema closeupfilmcentre curzonbloomsbury richmixlondon chiswickcinema thegardencinema barbicancentre cinemathequefr cinemadupantheon escurialpanorama cinema_arlequin cinema.des.cineastes mk2 forumdesimages cinetecamadrid cineverdimadrid cinesembajadoresmad cinesrenoir cinemesboliche kinointernational yorck.kinogruppe kinolichtblickberlin eye_film filmhallen_amsterdam cinemadeipiccoli cinema.mexico cinemabeltrade
 Europa, medios: fotogramas_es cahiersducinema allocine sensacine filmaffinity
