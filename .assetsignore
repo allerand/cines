@@ -32,6 +32,14 @@ data/audit_excepciones.json
 data/festivales_radar.json
 data/festivales_web.json
 
+# El diagnóstico de la cuenta de Instagram (scripts/ig_diagnostico.py)
+data/ig_diagnostico.json
+data/ig_diagnostico.pedido
+data/ig_historial.json
+
+# Las cuentas de Instagram de las salas, para el texto del posteo semanal
+data/salas_ig.json
+
 # Las stories y el feed de Instagram: Meta las baja de raw.githubusercontent.com
 # (PUBLIC_BASE_URL en post-ig.yml y weekly-feed.yml) y la web no las usa. Son
 # casi todo el peso del repo: con ellas el sitio pasa los 400 MB, y GitHub

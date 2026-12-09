@@ -1,0 +1,79 @@
+name: Diagnóstico de Instagram
+
+# Lee la cuenta de Instagram y no cambia nada (scripts/ig_diagnostico.py):
+#   - si lo publicado por la API se puede promocionar, publicación por publicación;
+#   - los seguidores, con un renglón por corrida en data/ig_historial.json;
+#   - cuánto le queda al acceso a datos del token.
+#
+# Corre los lunes, y cada vez que se pushea un cambio a data/ig_diagnostico.pedido
+# (el token de la Mac no puede disparar workflows: se dispara pusheando). Si al
+# token le quedan menos de 14 días de acceso a datos el job termina en rojo y
+# además llega un mail que dice qué hay que hacer, antes de que se caigan las
+# stories.
+#
+# Qué va a cada lado, porque el repositorio y este log son públicos:
+#   - data/ig_diagnostico.json y el log: lo que ya se ve en el perfil, si cada
+#     publicación se puede promocionar y el estado del token. No se sirve en la
+#     web (.assetsignore).
+#   - el alcance y el resto de las estadísticas: sólo por mail, a la casilla de
+#     la auditoría, cuando la corrida se pidió a mano o hay un problema. Los
+#     lunes sin novedades no se manda nada.
+
+on:
+  schedule:
+    - cron: '23 12 * * 1'      # lunes 09:23 de Buenos Aires
+  push:
+    paths:
+      - 'data/ig_diagnostico.pedido'
+  workflow_dispatch:
+
+concurrency:
+  group: ig-diagnostico
+  cancel-in-progress: false
+
+permissions:
+  contents: write     # el commit con el informe
+
+jobs:
+  diagnostico:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Leer la cuenta
+        id: leer
+        continue-on-error: true
+        env:
+          IG_USER_ID:      ${{ secrets.IG_USER_ID }}
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_APP_ID:       ${{ secrets.IG_APP_ID }}
+          IG_APP_SECRET:   ${{ secrets.IG_APP_SECRET }}
+          GMAIL_USER:         ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          IG_DIAG_MAIL:       ${{ github.event_name != 'schedule' && '1' || '' }}
+        run: python3 scripts/ig_diagnostico.py
+
+      - name: Guardar el informe
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ig_diagnostico.json data/ig_historial.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No hay informe nuevo"
+          else
+            git commit -m "data: diagnóstico de Instagram $(TZ='America/Argentina/Buenos_Aires' date +%Y-%m-%d)"
+            git pull --rebase -X theirs origin "${{ github.ref_name }}"
+            git push origin "HEAD:${{ github.ref_name }}"
+          fi
+
+      # El aviso va al final para que el informe quede guardado igual.
+      - name: Avisar si el token necesita atención
+        if: steps.leer.outcome == 'failure'
+        run: |
+          echo "::error::El diagnóstico encontró un problema con el token de Instagram: mirar el paso 'Leer la cuenta'."
+          exit 1
