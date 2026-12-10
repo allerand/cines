@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:32:47",
+  "updated": "2026-12-10T19:20:15",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 37,
@@ -14,8 +14,8 @@
       "publicadas": 31
     },
     "Cines Callao": {
-      "scrapeadas": 44,
-      "publicadas": 44
+      "scrapeadas": 54,
+      "publicadas": 54
     },
     "Cines Ideal": {
       "scrapeadas": 0,
@@ -23,24 +23,24 @@
       "fuente_caida": "yelmocines.es no devolvió la cartelera (¿Cloudflare?)"
     },
     "Cines Princesa": {
-      "scrapeadas": 258,
-      "publicadas": 258
+      "scrapeadas": 269,
+      "publicadas": 269
     },
     "Cineteca Madrid": {
-      "scrapeadas": 59,
-      "publicadas": 59
+      "scrapeadas": 60,
+      "publicadas": 60
     },
     "Embajadores Ercilla": {
       "scrapeadas": 87,
       "publicadas": 87
     },
     "Embajadores Glorieta": {
-      "scrapeadas": 89,
-      "publicadas": 89
+      "scrapeadas": 90,
+      "publicadas": 90
     },
     "Golem Madrid": {
-      "scrapeadas": 118,
-      "publicadas": 118
+      "scrapeadas": 109,
+      "publicadas": 113
     },
     "Museo Reina Sofía": {
       "scrapeadas": 4,
@@ -494,38 +494,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-10",
-      "hora": "16:10",
-      "title_es": "Hermanas",
-      "title_en": "Hermanas",
-      "original_title": "Hermanas",
-      "director": "Ione Hernández Sáenz",
-      "country": "España",
-      "year": 2026,
-      "duration": 110,
-      "genre": "Drama",
-      "letterboxd": "",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101203&eventCode=116984",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-10",
-      "hora": "16:10",
-      "title_es": "Rose",
-      "title_en": "Rose",
-      "original_title": "Rose",
-      "director": "Markus Schleinzer",
-      "country": "Austria, Alemania",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama, Historia",
-      "letterboxd": "https://letterboxd.com/film/rose-2026/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101215&eventCode=116223",
-      "ciclo": ""
-    },
-    {
       "cine": "Renoir Plaza de España",
       "fecha": "2026-12-10",
       "hora": "16:15",
@@ -574,22 +542,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-10",
-      "hora": "16:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101207&eventCode=117039",
-      "ciclo": ""
-    },
-    {
       "cine": "Cines Ideal",
       "fecha": "2026-12-10",
       "hora": "16:30",
@@ -622,22 +574,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-10",
-      "hora": "17:00",
-      "title_es": "Wild Horse Nine",
-      "title_en": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "country": "Reino Unido, Estados Unidos",
-      "year": 2026,
-      "duration": 116,
-      "genre": "Comedia, Crimen",
-      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101217&eventCode=112974",
-      "ciclo": ""
-    },
-    {
       "cine": "Cine Estudio",
       "fecha": "2026-12-10",
       "hora": "17:00",
@@ -652,6 +588,22 @@
       "letterboxd": "",
       "ticket_url": "https://www.circulobellasartes.com/ciclos-cine/peliculas/still-game-il-figlio-piu-bello/",
       "ciclo": "19.º Festival de Cine Italiano de Madrid · Festival OFF"
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-10",
+      "hora": "17:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101217&eventCode=112974",
+      "ciclo": ""
     },
     {
       "cine": "Cines Ideal",
@@ -1054,38 +1006,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-10",
-      "hora": "18:10",
-      "title_es": "Forqué. El oficio de hacer cine",
-      "title_en": "Forqué. El oficio de hacer cine",
-      "original_title": "Forqué. El oficio de hacer cine",
-      "director": "Gaizka Urresti, Rafael Maluenda",
-      "country": "España",
-      "year": 2026,
-      "duration": 103,
-      "genre": "Documental",
-      "letterboxd": "https://letterboxd.com/film/forque-el-oficio-de-hacer-cine/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101204&eventCode=116549",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-10",
-      "hora": "18:10",
-      "title_es": "Rose",
-      "title_en": "Rose",
-      "original_title": "Rose",
-      "director": "Markus Schleinzer",
-      "country": "Austria, Alemania",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama, Historia",
-      "letterboxd": "https://letterboxd.com/film/rose-2026/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101214&eventCode=116223",
-      "ciclo": ""
-    },
-    {
       "cine": "Renoir Retiro",
       "fecha": "2026-12-10",
       "hora": "18:15",
@@ -1342,19 +1262,35 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
+      "cine": "Cine Estudio",
       "fecha": "2026-12-10",
       "hora": "19:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
+      "title_es": "Por qué no escribo nada",
+      "title_en": "Por qué no escribo nada",
+      "original_title": "Por qué no escribo nada",
+      "director": "Isabel Fernández",
+      "country": "España",
       "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101208&eventCode=117039",
+      "duration": 103,
+      "genre": "Documental, Historia",
+      "letterboxd": "https://letterboxd.com/film/por-que-no-escribo-nada/",
+      "ticket_url": "https://www.circulobellasartes.com/ciclos-cine/peliculas/por-que-no-escribo-nada/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Sala Equis",
+      "fecha": "2026-12-10",
+      "hora": "19:30",
+      "title_es": "Naza",
+      "title_en": "NAZA",
+      "original_title": "NAZA",
+      "director": "Yuval Abraham, Rachel Szor",
+      "country": "Reino Unido",
+      "year": 2026,
+      "duration": 80,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/naza/",
+      "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=2991",
       "ciclo": ""
     },
     {
@@ -1387,38 +1323,6 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101211&eventCode=114112",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cine Estudio",
-      "fecha": "2026-12-10",
-      "hora": "19:30",
-      "title_es": "Por qué no escribo nada",
-      "title_en": "Por qué no escribo nada",
-      "original_title": "Por qué no escribo nada",
-      "director": "Isabel Fernández",
-      "country": "España",
-      "year": 2026,
-      "duration": 103,
-      "genre": "Documental, Historia",
-      "letterboxd": "https://letterboxd.com/film/por-que-no-escribo-nada/",
-      "ticket_url": "https://www.circulobellasartes.com/ciclos-cine/peliculas/por-que-no-escribo-nada/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Sala Equis",
-      "fecha": "2026-12-10",
-      "hora": "19:30",
-      "title_es": "Naza",
-      "title_en": "NAZA",
-      "original_title": "NAZA",
-      "director": "Yuval Abraham, Rachel Szor",
-      "country": "Reino Unido",
-      "year": 2026,
-      "duration": 80,
-      "genre": "Documental",
-      "letterboxd": "https://letterboxd.com/film/naza/",
-      "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=2991",
       "ciclo": ""
     },
     {
@@ -2545,6 +2449,22 @@
       "cine": "Cines Princesa",
       "fecha": "2026-12-11",
       "hora": "15:50",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101372/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-11",
+      "hora": "15:50",
       "title_es": "Trinidad",
       "title_en": "Trinidad",
       "original_title": "Trinidad",
@@ -3057,6 +2977,22 @@
       "cine": "Cines Princesa",
       "fecha": "2026-12-11",
       "hora": "18:00",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101373/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-11",
+      "hora": "18:00",
       "title_es": "Wild Horse Nine",
       "title_en": "Wild Horse Nine",
       "original_title": "Wild Horse Nine",
@@ -3438,22 +3374,6 @@
       "ciclo": "Competición Internacional de Cortometrajes - Animario 2026"
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-11",
-      "hora": "19:30",
-      "title_es": "The Holiday (Vacaciones)",
-      "title_en": "The Holiday (Vacaciones)",
-      "original_title": "The Holiday",
-      "director": "Nancy Meyers",
-      "country": "Estados Unidos",
-      "year": 2006,
-      "duration": 138,
-      "genre": "Comedia, Romance",
-      "letterboxd": "",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/the-holiday-vacaciones-vose/21050/",
-      "ciclo": ""
-    },
-    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-11",
       "hora": "19:30",
@@ -3467,6 +3387,22 @@
       "genre": "Drama, Bélica",
       "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/la-bola-negra/40145/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-11",
+      "hora": "19:30",
+      "title_es": "The Holiday (Vacaciones)",
+      "title_en": "The Holiday (Vacaciones)",
+      "original_title": "The Holiday",
+      "director": "Nancy Meyers",
+      "country": "Estados Unidos",
+      "year": 2006,
+      "duration": 138,
+      "genre": "Comedia, Romance",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/the-holiday-vacaciones-vose/21050/",
       "ciclo": ""
     },
     {
@@ -4382,22 +4318,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-11",
-      "hora": "22:30",
-      "title_es": "Wildwood (El bosque salvaje)",
-      "title_en": "Wildwood",
-      "original_title": "Wildwood",
-      "director": "Travis Knight",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 130,
-      "genre": "Animación, Fantasía",
-      "letterboxd": "https://letterboxd.com/film/wildwood-2026/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/wildwood-el-bosque-salvaje-vose/21240/",
-      "ciclo": ""
-    },
-    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-11",
       "hora": "22:30",
@@ -4411,6 +4331,22 @@
       "genre": "Animación, Drama",
       "letterboxd": "https://letterboxd.com/film/we-are-aliens-2026/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/we-are-aliens-vose/40105/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-11",
+      "hora": "22:30",
+      "title_es": "Wildwood (El bosque salvaje)",
+      "title_en": "Wildwood",
+      "original_title": "Wildwood",
+      "director": "Travis Knight",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 130,
+      "genre": "Animación, Fantasía",
+      "letterboxd": "https://letterboxd.com/film/wildwood-2026/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/wildwood-el-bosque-salvaje-vose/21240/",
       "ciclo": ""
     },
     {
@@ -4827,6 +4763,22 @@
       "genre": "Drama, Thriller",
       "letterboxd": "https://letterboxd.com/film/the-weight-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/oro-sin-ley-el-peso-de-la-libertad/1100643/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-12",
+      "hora": "15:50",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101374/",
       "ciclo": ""
     },
     {
@@ -5435,6 +5387,22 @@
       "genre": "Drama, Aventura",
       "letterboxd": "https://letterboxd.com/film/far-from-the-trees-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/lejos-de-los-arboles/1100645/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-12",
+      "hora": "18:00",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101375/",
       "ciclo": ""
     },
     {
@@ -6814,22 +6782,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-12",
-      "hora": "22:35",
-      "title_es": "The Holiday (Vacaciones)",
-      "title_en": "The Holiday (Vacaciones)",
-      "original_title": "The Holiday",
-      "director": "Nancy Meyers",
-      "country": "Estados Unidos",
-      "year": 2006,
-      "duration": 138,
-      "genre": "Comedia, Romance",
-      "letterboxd": "",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/the-holiday-vacaciones-vose/21255/",
-      "ciclo": ""
-    },
-    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-12",
       "hora": "22:35",
@@ -6843,6 +6795,22 @@
       "genre": "Animación, Drama",
       "letterboxd": "https://letterboxd.com/film/we-are-aliens-2026/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/we-are-aliens-vose/40106/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-12",
+      "hora": "22:35",
+      "title_es": "The Holiday (Vacaciones)",
+      "title_en": "The Holiday (Vacaciones)",
+      "original_title": "The Holiday",
+      "director": "Nancy Meyers",
+      "country": "Estados Unidos",
+      "year": 2006,
+      "duration": 138,
+      "genre": "Comedia, Romance",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/the-holiday-vacaciones-vose/21255/",
       "ciclo": ""
     },
     {
@@ -6954,7 +6922,7 @@
       "duration": 155,
       "genre": "Drama, Bélica",
       "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bola-negra/21256/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bola-negra/20927/",
       "ciclo": ""
     },
     {
@@ -7050,7 +7018,7 @@
       "duration": 90,
       "genre": "Animación, Aventura",
       "letterboxd": "",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/hechizo-bienvenidos-a-hexe-doblada-al-espanol/20927/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/hechizo-bienvenidos-a-hexe-doblada-al-espanol/21256/",
       "ciclo": ""
     },
     {
@@ -7211,6 +7179,22 @@
       "genre": "Drama, Thriller",
       "letterboxd": "https://letterboxd.com/film/the-weight-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/oro-sin-ley-el-peso-de-la-libertad/1100650/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-13",
+      "hora": "15:50",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101376/",
       "ciclo": ""
     },
     {
@@ -7642,7 +7626,7 @@
       "duration": 78,
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/naquerar/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/naquerar-13-nov",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/naquerar-13-nov/2026-12-13",
       "ciclo": "O Dikhipen. Pluralidad Gitana"
     },
     {
@@ -7771,6 +7755,22 @@
       "genre": "Drama, Aventura",
       "letterboxd": "https://letterboxd.com/film/far-from-the-trees-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/lejos-de-los-arboles/1100652/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-13",
+      "hora": "18:00",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101377/",
       "ciclo": ""
     },
     {
@@ -8337,22 +8337,6 @@
       "cine": "Cines Princesa",
       "fecha": "2026-12-13",
       "hora": "20:10",
-      "title_es": "El director",
-      "title_en": "El director",
-      "original_title": "El director",
-      "director": "Dani De La Orden",
-      "country": "España",
-      "year": 2026,
-      "duration": 115,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/el-director-2026/",
-      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/el-director/1100718/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cines Princesa",
-      "fecha": "2026-12-13",
-      "hora": "20:10",
       "title_es": "Wild Horse Nine",
       "title_en": "Wild Horse Nine",
       "original_title": "Wild Horse Nine",
@@ -8586,7 +8570,7 @@
       "duration": 107,
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/mientras-dure-la-guerra/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/mientras-dure-la-guerra-12-nov",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/mientras-dure-la-guerra-12-nov/2026-12-13",
       "ciclo": "Guerra Civil. 90 Años"
     },
     {
@@ -8603,6 +8587,22 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/ruega-por-nosotras/40166/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-13",
+      "hora": "20:40",
+      "title_es": "El director",
+      "title_en": "El director",
+      "original_title": "El director",
+      "director": "Dani De La Orden",
+      "country": "España",
+      "year": 2026,
+      "duration": 115,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/el-director-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/el-director/1101371/",
       "ciclo": ""
     },
     {
@@ -8929,22 +8929,6 @@
       "cine": "Cines Princesa",
       "fecha": "2026-12-13",
       "hora": "22:20",
-      "title_es": "El director",
-      "title_en": "El director",
-      "original_title": "El director",
-      "director": "Dani De La Orden",
-      "country": "España",
-      "year": 2026,
-      "duration": 115,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/el-director-2026/",
-      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/el-director/1100720/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cines Princesa",
-      "fecha": "2026-12-13",
-      "hora": "22:20",
       "title_es": "Wild Horse Nine",
       "title_en": "Wild Horse Nine",
       "original_title": "Wild Horse Nine",
@@ -9243,6 +9227,22 @@
       "genre": "Drama, Thriller",
       "letterboxd": "https://letterboxd.com/film/the-weight-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/oro-sin-ley-el-peso-de-la-libertad/1100657/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-14",
+      "hora": "15:50",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101378/",
       "ciclo": ""
     },
     {
@@ -9713,6 +9713,22 @@
       "cine": "Cines Princesa",
       "fecha": "2026-12-14",
       "hora": "18:00",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101379/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-14",
+      "hora": "18:00",
       "title_es": "Wild Horse Nine",
       "title_en": "Wild Horse Nine",
       "original_title": "Wild Horse Nine",
@@ -10091,6 +10107,38 @@
       "genre": "Comedia, Crimen",
       "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101292&eventCode=112974",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-14",
+      "hora": "19:30",
+      "title_es": "La bola negra",
+      "title_en": "La Bola Negra",
+      "original_title": "",
+      "director": "Javier Ambrossi, Javier Calvo",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 155,
+      "genre": "Drama, Bélica",
+      "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/la-bola-negra/565?proximamente=true&",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-14",
+      "hora": "19:30",
+      "title_es": "Ruega por nosotras",
+      "title_en": "Pray for Us",
+      "original_title": "Ruega por nosotras",
+      "director": "Daniel Monzón",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 136,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568?proximamente=true&",
       "ciclo": ""
     },
     {
@@ -10766,6 +10814,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-14",
+      "hora": "22:15",
+      "title_es": "Ruega por nosotras",
+      "title_en": "Pray for Us",
+      "original_title": "Ruega por nosotras",
+      "director": "Daniel Monzón",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 136,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568?proximamente=true&",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Princesa",
       "fecha": "2026-12-14",
       "hora": "22:20",
@@ -10875,6 +10939,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/fatherland-vose/21268/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-14",
+      "hora": "22:30",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.reservaentradas.com/cine/madrid/callao/",
       "ciclo": ""
     },
     {
@@ -11147,6 +11227,22 @@
       "genre": "Drama, Thriller",
       "letterboxd": "https://letterboxd.com/film/the-weight-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/oro-sin-ley-el-peso-de-la-libertad/1100664/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-15",
+      "hora": "15:50",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101380/",
       "ciclo": ""
     },
     {
@@ -11502,6 +11598,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-15",
+      "hora": "16:30",
+      "title_es": "La bola negra",
+      "title_en": "La Bola Negra",
+      "original_title": "",
+      "director": "Javier Ambrossi, Javier Calvo",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 155,
+      "genre": "Drama, Bélica",
+      "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/la-bola-negra/565?proximamente=true&",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-15",
       "hora": "17:00",
@@ -11659,6 +11771,22 @@
       "genre": "Drama, Aventura",
       "letterboxd": "https://letterboxd.com/film/far-from-the-trees-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/lejos-de-los-arboles/1100666/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-15",
+      "hora": "18:00",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101381/",
       "ciclo": ""
     },
     {
@@ -12001,6 +12129,22 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-15",
       "hora": "19:30",
+      "title_es": "Ensayos para una revolución",
+      "title_en": "Rehearsals for a Revolution",
+      "original_title": "تمرین‌هایی برای یک انقلاب",
+      "director": "Pegah Ahangarani",
+      "country": "España, República Checa",
+      "year": 2026,
+      "duration": 95,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/rehearsals-for-a-revolution/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101325&eventCode=129824",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-15",
+      "hora": "19:30",
       "title_es": "Cartas de estado",
       "title_en": "Yellow Letters",
       "original_title": "Sarı Zarflar",
@@ -12027,6 +12171,22 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/club-kid/",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101296&eventCode=117039",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-15",
+      "hora": "19:30",
+      "title_es": "Ruega por nosotras",
+      "title_en": "Pray for Us",
+      "original_title": "Ruega por nosotras",
+      "director": "Daniel Monzón",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 136,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568?proximamente=true&",
       "ciclo": ""
     },
     {
@@ -12702,6 +12862,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-15",
+      "hora": "22:00",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.reservaentradas.com/cine/madrid/callao/",
+      "ciclo": ""
+    },
+    {
       "cine": "Renoir Retiro",
       "fecha": "2026-12-15",
       "hora": "22:15",
@@ -13067,6 +13243,22 @@
       "genre": "Drama, Thriller",
       "letterboxd": "https://letterboxd.com/film/the-weight-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/oro-sin-ley-el-peso-de-la-libertad/1100671/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-16",
+      "hora": "15:50",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101382/",
       "ciclo": ""
     },
     {
@@ -13547,6 +13739,22 @@
       "genre": "Drama, Aventura",
       "letterboxd": "https://letterboxd.com/film/far-from-the-trees-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/lejos-de-los-arboles/1100673/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Princesa",
+      "fecha": "2026-12-16",
+      "hora": "18:00",
+      "title_es": "Primavera",
+      "title_en": "Primavera",
+      "original_title": "Primavera",
+      "director": "Damiano Michieletto",
+      "country": "Francia, Italia",
+      "year": 2025,
+      "duration": 111,
+      "genre": "Música, Historia",
+      "letterboxd": "https://letterboxd.com/film/primavera-2025/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/primavera/1101383/",
       "ciclo": ""
     },
     {
@@ -14942,6 +15150,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-17",
+      "hora": "16:00",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.reservaentradas.com/cine/madrid/callao/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Ideal",
       "fecha": "2026-12-17",
       "hora": "16:15",
@@ -15115,6 +15339,22 @@
       "genre": "Drama, Thriller",
       "letterboxd": "https://letterboxd.com/film/guru-2025/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/guru-vose/40198/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-17",
+      "hora": "18:15",
+      "title_es": "Ruega por nosotras",
+      "title_en": "Pray for Us",
+      "original_title": "Ruega por nosotras",
+      "director": "Daniel Monzón",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 136,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568?proximamente=true&",
       "ciclo": ""
     },
     {
@@ -15387,6 +15627,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://compra.yelmocines.es/?cinemaVistaId=780&showtimeVistaId=36937",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-17",
+      "hora": "20:45",
+      "title_es": "La bola negra",
+      "title_en": "La Bola Negra",
+      "original_title": "",
+      "director": "Javier Ambrossi, Javier Calvo",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 155,
+      "genre": "Drama, Bélica",
+      "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/la-bola-negra/565?proximamente=true&",
       "ciclo": ""
     },
     {
@@ -16494,22 +16750,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Glorieta",
-      "fecha": "2026-12-20",
-      "hora": "12:00",
-      "title_es": "Bailar en la oscuridad",
-      "title_en": "Dancer in the Dark",
-      "original_title": "Dancer in the Dark",
-      "director": "Lars Von Trier",
-      "country": "Dinamarca, Finlandia",
-      "year": 2000,
-      "duration": 140,
-      "genre": "Drama, Crimen",
-      "letterboxd": "https://letterboxd.com/film/dancer-in-the-dark/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/domingo-de-clasicos-bailar-en-la-oscuridad-vose/39244/",
-      "ciclo": "Domingo de clásicos"
-    },
-    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-20",
       "hora": "12:00",
@@ -16524,6 +16764,22 @@
       "letterboxd": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-oveja-shaun-mision-calabaza-doblada-al-espanol/20928/",
       "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "title_es": "Bailar en la oscuridad",
+      "title_en": "Dancer in the Dark",
+      "original_title": "Dancer in the Dark",
+      "director": "Lars Von Trier",
+      "country": "Dinamarca, Finlandia",
+      "year": 2000,
+      "duration": 140,
+      "genre": "Drama, Crimen",
+      "letterboxd": "https://letterboxd.com/film/dancer-in-the-dark/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/domingo-de-clasicos-bailar-en-la-oscuridad-vose/39244/",
+      "ciclo": "Domingo de clásicos"
     },
     {
       "cine": "Cines Ideal",
@@ -17936,6 +18192,22 @@
     {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-27",
+      "hora": "11:45",
+      "title_es": "¡Qué bello es vivir!",
+      "title_en": "It's a Wonderful Life",
+      "original_title": "It's a Wonderful Life",
+      "director": "Frank Capra",
+      "country": "Estados Unidos",
+      "year": 1946,
+      "duration": 130,
+      "genre": "Familiar, Fantasía",
+      "letterboxd": "https://letterboxd.com/film/its-a-wonderful-life/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/domingo-de-clasicos-que-bello-es-vivir-vose/40212/",
+      "ciclo": "Domingo de clásicos"
+    },
+    {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-27",
       "hora": "12:00",
       "title_es": "¡Qué bello es vivir!",
       "title_en": "It's a Wonderful Life",
@@ -18811,6 +19083,22 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/fjord-2026/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/fjord-vose/21180/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cineteca Madrid",
+      "fecha": "2027-01-13",
+      "hora": "19:00",
+      "title_es": "Capítulo XXXVII: Botánica musical (sonidos que florecen)",
+      "title_en": "Capítulo XXXVII: Botánica musical (sonidos que florecen)",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinetecamadrid.com/programacion/capitulo-xxxvii-botanica-musical-sonidos-que-florecen",
       "ciclo": ""
     },
     {
