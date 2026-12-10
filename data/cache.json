@@ -25355,10 +25355,12 @@
     "director": "Joe Russo, Anthony Russo",
     "country": "USA",
     "year": 2026,
-    "duration": 165,
+    "duration": 152,
     "genre": "Acción, Aventura",
+    "clase_titulo": "exacto",
     "title_es": "Vengadores: Doomsday",
-    "original_title": "Avengers: Doomsday"
+    "original_title": "Avengers: Doomsday",
+    "sin_hints": "título"
   },
   "¿querés ser mi hijo?": {
     "url": "https://letterboxd.com/film/queres-ser-mi-hijo/",
@@ -34071,7 +34073,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-10",
     "con_duracion": true,
     "desempate": ""
   },
@@ -39202,8 +39204,8 @@
     "original_title": "La La Land"
   },
   "salen las lobas": {
-    "url": "",
-    "title_en": "Salen las lobas",
+    "url": "https://letterboxd.com/film/salen-las-lobas/",
+    "title_en": "The Bitch Pack",
     "director": "Claudia Estrada Tarascó",
     "country": "Spain, Belgium",
     "year": 2026,
@@ -43359,5 +43361,110 @@
     "country": "",
     "year": null,
     "duration": null
+  },
+  "taller de análisis fílmico y metacine sobre amor en el trabajo [renoir]": {
+    "url": "",
+    "title_en": "TALLER DE ANÁLISIS FÍLMICO Y METACINE SOBRE AMOR EN EL TRABAJO [RENOIR]",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "cartas de estado": {
+    "url": "https://letterboxd.com/film/yellow-letters/",
+    "title_en": "Yellow Letters",
+    "director": "İlker Çatak",
+    "country": "France, Germany",
+    "year": 2026,
+    "duration": 128,
+    "genre": "Drama",
+    "title_es": "Cartas de estado",
+    "original_title": "Sarı Zarflar"
+  },
+  "el mal padre sesión teta|2026": {
+    "url": "",
+    "title_en": "EL MAL PADRE Sesión Teta",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "todos mienten": {
+    "url": "",
+    "title_en": "Todos mienten",
+    "director": "Matías Piñeiro",
+    "country": "Argentina",
+    "year": 2009,
+    "duration": 75,
+    "genre": "Drama",
+    "original_title": "Todos mienten"
+  },
+  "realmente amor": {
+    "url": "https://letterboxd.com/film/love-actually/",
+    "title_en": "Love Actually",
+    "director": "Richard Curtis",
+    "country": "France, UK",
+    "year": 2003,
+    "duration": 135,
+    "genre": "Romance, Drama",
+    "clase_titulo": "exacto",
+    "title_es": "Realmente amor",
+    "original_title": "Love Actually",
+    "sin_hints": "título y duración"
+  },
+  "tsutsué": {
+    "url": "",
+    "title_en": "TSUTSUÉ",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "concrete moves": {
+    "url": "https://letterboxd.com/film/concrete-moves/",
+    "title_en": "Concrete Moves",
+    "director": "Fagamou Fama Ndiaye",
+    "country": "Senegal",
+    "year": 2026,
+    "duration": 12,
+    "genre": "Documental",
+    "original_title": "Concrete Moves"
+  },
+  "murmurs from the wind": {
+    "url": "https://letterboxd.com/film/murmurs-from-the-wind/",
+    "title_en": "Murmurs from the Wind",
+    "director": "Remy Ryumugabe",
+    "country": "Rwanda",
+    "year": 2025,
+    "duration": 11,
+    "genre": "",
+    "original_title": "Murmurs from the Wind"
+  },
+  "à vos mots, mon âme danse": {
+    "url": "",
+    "title_en": "À VOS MOTS, MON ÂME DANSE",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la aventura de contar américa latina": {
+    "url": "",
+    "title_en": "La aventura de contar América Latina",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "duna": {
+    "url": "https://letterboxd.com/film/dune-part-three/",
+    "title_en": "Dune: Part Three",
+    "director": "Denis Villeneuve",
+    "country": "USA, United Arab Emirates",
+    "year": 2026,
+    "duration": 151,
+    "genre": "Ciencia ficción, Aventura",
+    "clase_titulo": "exacto",
+    "sin_hints": "el único estreno entre varias que se llaman así"
   }
 }
