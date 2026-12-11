@@ -2543,13 +2543,13 @@
     "genre": "Drama"
   },
   "el día de la bestia": {
-    "url": "https://letterboxd.com/film/beast-2026-1/",
-    "title_en": "Beast",
-    "director": "Tyler Atkins",
-    "country": "USA, Australia",
-    "year": 2026,
-    "duration": 115,
-    "genre": "Drama, Acción",
+    "url": "https://letterboxd.com/film/el-dia-de-la-bestia/",
+    "title_en": "The Day of the Beast",
+    "director": "Álex de la Iglesia",
+    "country": "Italy, Spain",
+    "year": 1995,
+    "duration": 104,
+    "genre": "Acción, Terror",
     "title_es": "El día de la bestia",
     "original_title": "El día de la bestia"
   },
@@ -22818,9 +22818,11 @@
     "director": "Yuval Abraham, Rachel Szor",
     "country": "USA, UK",
     "year": 2026,
-    "duration": 80,
+    "duration": 77,
     "genre": "Documental",
-    "original_title": "NAZA"
+    "clase_titulo": "exacto",
+    "original_title": "NAZA",
+    "sin_hints": "título y duración"
   },
   "la voz quebrada": {
     "url": "https://letterboxd.com/film/the-broken-voice/",
@@ -29828,13 +29830,15 @@
   },
   "perfume": {
     "url": "",
-    "title_en": "PERFUME",
-    "director": "Lucía S. Ruiz, Andrea Testa",
-    "country": "Argentina",
-    "year": 2026,
-    "duration": 97,
-    "genre": "Documental",
-    "original_title": "Perfume"
+    "title_en": "Perfume",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "varias se llaman así: Perfume (2001), Perfume: The Story of a Murderer (2006), Perfume (2018)",
+    "fecha": "2026-12-11",
+    "con_duracion": false,
+    "desempate": ""
   },
   "tu me abrasas|2024": {
     "url": "https://letterboxd.com/film/you-burn-me/",
@@ -32278,7 +32282,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "varias se llaman así: The Apartment (2023), The Apartment (1960), Wicker Park (2004)",
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-11",
     "con_duracion": false,
     "desempate": ""
   },
@@ -34073,7 +34077,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-10",
+    "fecha": "2026-12-11",
     "con_duracion": true,
     "desempate": ""
   },
@@ -37587,12 +37591,16 @@
     "original_title": "¡Qué cojones es un hombre?"
   },
   "dune|1984": {
-    "url": "",
-    "title_en": "DUNE",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "url": "https://letterboxd.com/film/dune/",
+    "title_en": "Dune",
+    "director": "David Lynch",
+    "country": "USA",
+    "year": 1984,
+    "duration": 136,
+    "genre": "Aventura, Ciencia ficción",
+    "clase_titulo": "exacto",
+    "title_es": "Dunas",
+    "original_title": "Dune"
   },
   "memotest|2026": {
     "url": "https://letterboxd.com/film/memotest/",
@@ -38851,7 +38859,8 @@
     "duration": 150,
     "genre": "Ciencia ficción, Aventura",
     "title_es": "Dune: Parte dos",
-    "original_title": "Dune: Part Two"
+    "original_title": "Dune: Part Two",
+    "clase_titulo": "exacto"
   },
   "dune: parte dos": {
     "url": "https://letterboxd.com/film/dune-part-two/",
@@ -43251,14 +43260,16 @@
     "original_title": "El agua nunca dolió"
   },
   "yendo": {
-    "url": "https://letterboxd.com/film/yendo/",
+    "url": "",
     "title_en": "Yendo",
-    "director": "Ezequiel Tronconi",
-    "country": "Argentina",
+    "director": "",
+    "country": "",
     "year": null,
     "duration": null,
-    "genre": "Romance, Comedia",
-    "original_title": "Yendo"
+    "sin_ficha": "ninguna película se llama así",
+    "fecha": "2026-12-11",
+    "con_duracion": false,
+    "desempate": ""
   },
   "el abrazo verdadero/volver al abrazo": {
     "url": "",
@@ -43494,5 +43505,21 @@
     "year": 2025,
     "duration": 96,
     "genre": "Documental"
+  },
+  "los ojos sin rostro [obscura visión]": {
+    "url": "",
+    "title_en": "LOS OJOS SIN ROSTRO [OBSCURA VISIÓN]",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "censurada + coloquio con el director|2026": {
+    "url": "",
+    "title_en": "CENSURADA + Coloquio con el director",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
