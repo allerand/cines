@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T12:23:38",
+  "updated": "2026-12-11T20:28:35",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 30,
@@ -27,20 +27,20 @@
       "publicadas": 241
     },
     "Cineteca Madrid": {
-      "scrapeadas": 58,
+      "scrapeadas": 56,
       "publicadas": 58
     },
     "Embajadores Ercilla": {
-      "scrapeadas": 80,
-      "publicadas": 80
+      "scrapeadas": 81,
+      "publicadas": 81
     },
     "Embajadores Glorieta": {
       "scrapeadas": 81,
       "publicadas": 81
     },
     "Golem Madrid": {
-      "scrapeadas": 119,
-      "publicadas": 119
+      "scrapeadas": 106,
+      "publicadas": 112
     },
     "Museo Reina Sofía": {
       "scrapeadas": 3,
@@ -433,22 +433,6 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-11",
       "hora": "16:10",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101225&eventCode=116565",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-11",
-      "hora": "16:10",
       "title_es": "Rose",
       "title_en": "Rose",
       "original_title": "Rose",
@@ -494,22 +478,6 @@
       "ciclo": "Competición Internacional de Cortometrajes - Animario 2026"
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-11",
-      "hora": "16:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101240&eventCode=117039",
-      "ciclo": ""
-    },
-    {
       "cine": "Cineteca Madrid",
       "fecha": "2026-12-11",
       "hora": "17:00",
@@ -526,22 +494,6 @@
       "ciclo": "La Animación de Estonia"
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-11",
-      "hora": "17:00",
-      "title_es": "Wild Horse Nine",
-      "title_en": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "country": "Reino Unido, Estados Unidos",
-      "year": 2026,
-      "duration": 116,
-      "genre": "Comedia, Crimen",
-      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101238&eventCode=112974",
-      "ciclo": ""
-    },
-    {
       "cine": "Cine Estudio",
       "fecha": "2026-12-11",
       "hora": "17:00",
@@ -555,6 +507,22 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/los-cangrejos/",
       "ticket_url": "https://www.circulobellasartes.com/ciclos-cine/peliculas/los-cangrejos/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-11",
+      "hora": "17:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101238&eventCode=112974",
       "ciclo": ""
     },
     {
@@ -897,22 +865,6 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-11",
       "hora": "18:10",
-      "title_es": "El día que ella volvió",
-      "title_en": "El día que ella volvió",
-      "original_title": "",
-      "director": "Hong Sangsoo",
-      "country": "Corea del Sur",
-      "year": null,
-      "duration": 84,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101226&eventCode=116569",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-11",
-      "hora": "18:10",
       "title_es": "Rose",
       "title_en": "Rose",
       "original_title": "Rose",
@@ -1098,7 +1050,7 @@
       "duration": 120,
       "genre": "Drama, Romance",
       "letterboxd": "https://letterboxd.com/film/las-mil-y-una/",
-      "ticket_url": "https://entradas.museoreinasofia.es/es/143-web-individual/14655-the-present-on-stage-argentine-cinema-of-the-21st-century/18371042-clarisa-navas-las-mil-y-una",
+      "ticket_url": "https://www.museoreinasofia.es/actividad/clarisa-navas-presente-escena-cine/",
       "ciclo": "El presente en escena. Cine argentino del siglo XXI"
     },
     {
@@ -1116,22 +1068,6 @@
       "letterboxd": "https://letterboxd.com/film/angelina-o-el-honor-de-un-brigadier/",
       "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/angelina-o-el-honor-de-un-brigadier-11-dic/2026-12-11",
       "ciclo": "¡Al Hollywood Parisino! Multiversiones en la II República"
-    },
-    {
-      "cine": "Cineteca Madrid",
-      "fecha": "2026-12-11",
-      "hora": "19:30",
-      "title_es": "Sesión 1 / ANIMARIO 26",
-      "title_en": "Sesión 1 / ANIMARIO 26",
-      "original_title": "",
-      "director": "Varios/as autores/as",
-      "country": "",
-      "year": null,
-      "duration": 75,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.cinetecamadrid.com/programacion/sesion-1-animario-26",
-      "ciclo": "Competición Internacional de Cortometrajes - Animario 2026"
     },
     {
       "cine": "Embajadores Glorieta",
@@ -1166,6 +1102,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cineteca Madrid",
+      "fecha": "2026-12-11",
+      "hora": "19:30",
+      "title_es": "Sesión 1 / ANIMARIO 26",
+      "title_en": "Sesión 1 / ANIMARIO 26",
+      "original_title": "",
+      "director": "Varios/as autores/as",
+      "country": "",
+      "year": null,
+      "duration": 75,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinetecamadrid.com/programacion/sesion-1-animario-26",
+      "ciclo": "Competición Internacional de Cortometrajes - Animario 2026"
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-11",
       "hora": "19:30",
@@ -1179,22 +1131,6 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/yellow-letters/",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101232&eventCode=116196",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-11",
-      "hora": "19:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101229&eventCode=117039",
       "ciclo": ""
     },
     {
@@ -1326,22 +1262,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-11",
-      "hora": "20:00",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101236&eventCode=116565",
-      "ciclo": ""
-    },
-    {
       "cine": "Sala Equis",
       "fecha": "2026-12-11",
       "hora": "20:00",
@@ -1467,22 +1387,6 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1101303/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-11",
-      "hora": "20:10",
-      "title_es": "El día que ella volvió",
-      "title_en": "El día que ella volvió",
-      "original_title": "",
-      "director": "Hong Sangsoo",
-      "country": "Corea del Sur",
-      "year": null,
-      "duration": 84,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101227&eventCode=116569",
       "ciclo": ""
     },
     {
@@ -3088,17 +2992,17 @@
     {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-12",
-      "hora": "17:50",
-      "title_es": "El director",
-      "title_en": "El director",
-      "original_title": "El director",
-      "director": "Dani De La Orden",
-      "country": "España",
+      "hora": "17:55",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
       "year": 2026,
-      "duration": 115,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/el-director-2026/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/el-director/21247/",
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/club-kid-vose/21313/",
       "ciclo": ""
     },
     {
@@ -3233,16 +3137,16 @@
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-12",
       "hora": "18:00",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
+      "title_es": "El director",
+      "title_en": "El director",
+      "original_title": "El director",
+      "director": "Dani De La Orden",
+      "country": "España",
       "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/club-kid-vose/21253/",
+      "duration": 115,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/el-director-2026/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/el-director/21314/",
       "ciclo": ""
     },
     {
@@ -3710,22 +3614,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-12",
-      "hora": "20:00",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101253&eventCode=116565",
-      "ciclo": ""
-    },
-    {
       "cine": "Artistic Metropol",
       "fecha": "2026-12-12",
       "hora": "20:00",
@@ -3902,22 +3790,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-12",
-      "hora": "20:10",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/club-kid-vose/21248/",
-      "ciclo": ""
-    },
-    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-12",
       "hora": "20:10",
@@ -3931,6 +3803,38 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101244&eventCode=116569",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-12",
+      "hora": "20:10",
+      "title_es": "Salen las lobas",
+      "title_en": "The Bitch Pack",
+      "original_title": "Salen las lobas",
+      "director": "Claudia Estrada Tarascó",
+      "country": "España",
+      "year": 2026,
+      "duration": 94,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101253&eventCode=116565",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-12",
+      "hora": "20:15",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/club-kid-vose/21248/",
       "ciclo": ""
     },
     {
@@ -4478,22 +4382,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-12",
-      "hora": "22:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/club-kid-vose/21249/",
-      "ciclo": ""
-    },
-    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-12",
       "hora": "22:30",
@@ -4539,6 +4427,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/fatherland/1100990/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-12",
+      "hora": "22:35",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/club-kid-vose/21249/",
       "ciclo": ""
     },
     {
@@ -4849,16 +4753,16 @@
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-13",
       "hora": "15:45",
-      "title_es": "El mal padre",
-      "title_en": "El mal padre",
-      "original_title": "El mal padre",
-      "director": "Roberto Bueso",
+      "title_es": "El director",
+      "title_en": "El director",
+      "original_title": "El director",
+      "director": "Dani De La Orden",
       "country": "España",
       "year": 2026,
-      "duration": 120,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/el-mal-padre/21257/",
+      "duration": 115,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/el-director-2026/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/el-director/21306/",
       "ciclo": ""
     },
     {
@@ -6046,22 +5950,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-13",
-      "hora": "20:00",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101270&eventCode=116565",
-      "ciclo": ""
-    },
-    {
       "cine": "Artistic Metropol",
       "fecha": "2026-12-13",
       "hora": "20:00",
@@ -6187,6 +6075,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101261&eventCode=116569",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-13",
+      "hora": "20:10",
+      "title_es": "Salen las lobas",
+      "title_en": "The Bitch Pack",
+      "original_title": "Salen las lobas",
+      "director": "Claudia Estrada Tarascó",
+      "country": "España",
+      "year": 2026,
+      "duration": 94,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101270&eventCode=116565",
       "ciclo": ""
     },
     {
@@ -6747,22 +6651,6 @@
       "genre": "Terror, Comedia",
       "letterboxd": "https://letterboxd.com/film/teenage-sex-and-death-at-camp-miasma/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/adolescencia-sexo-y-muerte-en-campamento-miasma/1100656/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-13",
-      "hora": "22:30",
-      "title_es": "The Holiday (Vacaciones)",
-      "title_en": "The Holiday (Vacaciones)",
-      "original_title": "The Holiday",
-      "director": "Nancy Meyers",
-      "country": "Estados Unidos",
-      "year": 2006,
-      "duration": 138,
-      "genre": "Comedia, Romance",
-      "letterboxd": "",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/the-holiday-vacaciones-vose/21286/",
       "ciclo": ""
     },
     {
@@ -7979,22 +7867,6 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/club-kid/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/club-kid-vose/21270/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "20:00",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101287&eventCode=116565",
       "ciclo": ""
     },
     {
@@ -10062,22 +9934,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-15",
-      "hora": "20:00",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101303&eventCode=116565",
-      "ciclo": ""
-    },
-    {
       "cine": "Artistic Metropol",
       "fecha": "2026-12-15",
       "hora": "20:00",
@@ -10219,6 +10075,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101300&eventCode=116569",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-15",
+      "hora": "20:10",
+      "title_es": "Salen las lobas",
+      "title_en": "The Bitch Pack",
+      "original_title": "Salen las lobas",
+      "director": "Claudia Estrada Tarascó",
+      "country": "España",
+      "year": 2026,
+      "duration": 94,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101303&eventCode=116565",
       "ciclo": ""
     },
     {
@@ -12078,22 +11950,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-16",
-      "hora": "20:00",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101318&eventCode=116565",
-      "ciclo": ""
-    },
-    {
       "cine": "Artistic Metropol",
       "fecha": "2026-12-16",
       "hora": "20:00",
@@ -12251,6 +12107,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101324&eventCode=116569",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-16",
+      "hora": "20:10",
+      "title_es": "Salen las lobas",
+      "title_en": "The Bitch Pack",
+      "original_title": "Salen las lobas",
+      "director": "Claudia Estrada Tarascó",
+      "country": "España",
+      "year": 2026,
+      "duration": 94,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101318&eventCode=116565",
       "ciclo": ""
     },
     {
@@ -13857,22 +13729,6 @@
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-17",
       "hora": "20:00",
-      "title_es": "Cometiendo aciertos",
-      "title_en": "Cometiendo aciertos",
-      "original_title": "",
-      "director": "Aitor Gata",
-      "country": "",
-      "year": null,
-      "duration": null,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/cometiendo-aciertos/21287/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-17",
-      "hora": "20:00",
       "title_es": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
       "title_en": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
       "original_title": "",
@@ -13886,19 +13742,19 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
+      "cine": "Embajadores Ercilla",
       "fecha": "2026-12-17",
       "hora": "20:00",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101340&eventCode=116565",
+      "title_es": "Cometiendo aciertos",
+      "title_en": "Cometiendo aciertos",
+      "original_title": "",
+      "director": "Aitor Gata",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/cometiendo-aciertos/21287/",
       "ciclo": ""
     },
     {
@@ -13979,6 +13835,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101331&eventCode=116569",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-17",
+      "hora": "20:10",
+      "title_es": "Salen las lobas",
+      "title_en": "The Bitch Pack",
+      "original_title": "Salen las lobas",
+      "director": "Claudia Estrada Tarascó",
+      "country": "España",
+      "year": 2026,
+      "duration": 94,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101340&eventCode=116565",
       "ciclo": ""
     },
     {
@@ -15438,22 +15310,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-20",
-      "hora": "12:00",
-      "title_es": "La oveja Shaun: Misión calabaza",
-      "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "director": "Matthew Walker, Steve Cox",
-      "country": "Reino Unido, Francia",
-      "year": 2026,
-      "duration": 80,
-      "genre": "Comedia, Animación",
-      "letterboxd": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-oveja-shaun-mision-calabaza-doblada-al-espanol/20928/",
-      "ciclo": ""
-    },
-    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-20",
       "hora": "12:00",
@@ -15468,6 +15324,22 @@
       "letterboxd": "https://letterboxd.com/film/dancer-in-the-dark/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/domingo-de-clasicos-bailar-en-la-oscuridad-vose/39244/",
       "ciclo": "Domingo de clásicos"
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "title_es": "La oveja Shaun: Misión calabaza",
+      "title_en": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "original_title": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "director": "Matthew Walker, Steve Cox",
+      "country": "Reino Unido, Francia",
+      "year": 2026,
+      "duration": 80,
+      "genre": "Comedia, Animación",
+      "letterboxd": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-oveja-shaun-mision-calabaza-doblada-al-espanol/20928/",
+      "ciclo": ""
     },
     {
       "cine": "Cines Ideal",
@@ -17214,6 +17086,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-29",
+      "hora": "20:15",
+      "title_es": "La bruja",
+      "title_en": "La bruja",
+      "original_title": "",
+      "director": "Robert Eggers",
+      "country": "",
+      "year": null,
+      "duration": 92,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bruja-vose/21307/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Doré",
       "fecha": "2026-12-29",
       "hora": "20:30",
@@ -17595,6 +17483,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://compra.yelmocines.es/?cinemaVistaId=780&showtimeVistaId=38687",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2027-01-04",
+      "hora": "20:15",
+      "title_es": "El faro",
+      "title_en": "El faro",
+      "original_title": "",
+      "director": "Robert Eggers",
+      "country": "",
+      "year": null,
+      "duration": 110,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/el-faro-vose/21308/",
       "ciclo": ""
     },
     {

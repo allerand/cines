@@ -42445,7 +42445,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "la única que se llama así es Summer with Monika (1953), y puede ser otra",
-    "fecha": "2026-12-07",
+    "fecha": "2026-12-11",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43521,5 +43521,34 @@
     "country": "",
     "year": null,
     "duration": null
+  },
+  "la bruja": {
+    "url": "",
+    "title_en": "La bruja",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el faro": {
+    "url": "",
+    "title_en": "El faro",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "duna: parte 2": {
+    "url": "https://letterboxd.com/film/dune-part-two/",
+    "title_en": "Dune: Part Two",
+    "director": "Denis Villeneuve",
+    "country": "USA",
+    "year": 2024,
+    "duration": 167,
+    "genre": "Aventura, Ciencia ficción",
+    "clase_titulo": "exacto",
+    "title_es": "Dune: Parte dos",
+    "original_title": "Dune: Part Two",
+    "sin_hints": "título"
   }
 }
