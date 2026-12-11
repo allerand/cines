@@ -1804,6 +1804,12 @@
     "titulo": "Festival Caligari (1 funciones en Cine Gaumont) aparece en la pestaña Festivales con el nombre del ciclo,…",
     "efimero": false
    },
+   "fichas/ba/director-que-no-es-un-nombre/-": {
+    "desde": "2026-12-11",
+    "sev": "AVISO",
+    "titulo": "Director que no es un nombre: Sala Lúcida ×1. Ejemplo (Sala Lúcida): The Palestine Laboratory | el…",
+    "efimero": false
+   },
    "fichas/ba/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1828,12 +1834,6 @@
     "titulo": "10 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas.…",
     "efimero": false
    },
-   "fichas/ba/titulo-con-copete-pegado/Cine York": {
-    "desde": "2026-11-26",
-    "sev": "ERROR",
-    "titulo": "Cine York: el título en realidad es el copete del ciclo o una actividad, no una película. Ejemplo: 'La Hora de los…",
-    "efimero": false
-   },
    "fichas/ba/titulo-que-son-varias-peliculas/Centro Cultural Recoleta": {
     "desde": "2026-11-28",
     "sev": "ERROR",
@@ -1844,18 +1844,6 @@
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "Dos títulos en el mismo horario: Golem Madrid ×20, Artistic Metropol ×10, Embajadores Ercilla ×9,…",
-    "efimero": false
-   },
-   "fichas/madrid/sin-director/-": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "13 funciones sin director: Cines Callao (13/25).",
-    "efimero": false
-   },
-   "fichas/madrid/sin-letterboxd/-": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "9 funciones sin link de Letterboxd: Cines Callao (9/12).",
     "efimero": false
    },
    "fichas/madrid/sin-ningun-dato/-": {
@@ -1870,22 +1858,16 @@
     "titulo": "Cineteca Madrid: el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de…",
     "efimero": false
    },
+   "frescura/-/workflow-fallando/Post to Instagram": {
+    "desde": "2026-12-11",
+    "sev": "ERROR",
+    "titulo": "Post to Instagram: su última corrida falló (el 11/12); en la semana fallaron 3 de 34. Mirala en Actions.",
+    "efimero": false
+   },
    "frescura/-/workflow-fallas/Post pieza to Instagram": {
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Post pieza to Instagram (workflow): fallaron 1 de 35 corridas de la semana, la última el 9/12.",
-    "efimero": false
-   },
-   "frescura/-/workflow-fallas/Post to Instagram": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Post to Instagram (workflow): fallaron 1 de 40 corridas de la semana, la última el 18/11.",
-    "efimero": false
-   },
-   "frescura/-/workflow-fallas/Scrape cartelera (sin postear a IG)": {
-    "desde": "2026-12-04",
-    "sev": "AVISO",
-    "titulo": "Scrape cartelera (sin postear a IG) (workflow): fallaron 1 de 8 corridas de la semana, la última el 3/12.",
     "efimero": false
    },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
@@ -1930,12 +1912,6 @@
     "titulo": "Se quedan sin programación entre hoy y mañana: Museo del Cine (hasta el 6/12; suele tener ~5 días por…",
     "efimero": false
    },
-   "fuentes/ba/rancio/Cines Pixel": {
-    "desde": "2026-12-10",
-    "sev": "ERROR",
-    "titulo": "Cines Pixel: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
-    "efimero": false
-   },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
     "desde": "2026-11-26",
     "sev": "AVISO",
@@ -1960,16 +1936,16 @@
     "titulo": "Bellas Artes: lleva 3 días sin ninguna función (traía ~2 por día), y su scraper avisa: la agenda del museo no contestó…",
     "efimero": false
    },
+   "fuentes/ba/sin-funciones/Biblioteca del Congreso": {
+    "desde": "2026-12-11",
+    "sev": "ERROR",
+    "titulo": "Biblioteca del Congreso: no tiene ninguna función (traía ~2 por día), pero la fuente publica 1 ítems en la listing. El scraper se…",
+    "efimero": false
+   },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Centro Cultural de la Cooperación: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
-    "efimero": false
-   },
-   "fuentes/ba/sin-funciones/Cine Cosmos": {
-    "desde": "2026-12-10",
-    "sev": "ERROR",
-    "titulo": "Cine Cosmos: no tiene ninguna función (traía ~28 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Cineclub Turdera": {
@@ -1996,34 +1972,16 @@
     "titulo": "Cines Ideal: publica 318 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
     "efimero": false
    },
-   "fuentes/madrid/floja/Cines Callao": {
-    "desde": "2026-12-09",
-    "sev": "AVISO",
-    "titulo": "Cines Callao está por debajo de lo habitual: 8 funciones de 1 película, contra ~30 de siempre.",
-    "efimero": false
-   },
    "fuentes/madrid/floja/Cines Ideal": {
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Cines Ideal está por debajo de lo habitual: 112 funciones de 18 películas, contra ~296 de siempre.",
     "efimero": false
    },
-   "fuentes/madrid/floja/Golem Madrid": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Golem Madrid está por debajo de lo habitual: 34 funciones de 10 películas, contra ~102 de siempre.",
-    "efimero": false
-   },
    "fuentes/madrid/horizonte/-": {
     "desde": "2026-12-02",
     "sev": "AVISO",
     "titulo": "Se quedan sin programación entre hoy y mañana: Renoir Plaza de España (hasta el 10/12; suele tener ~5 días…",
-    "efimero": false
-   },
-   "fuentes/madrid/sin-hoy/Cines Callao": {
-    "desde": "2026-12-09",
-    "sev": "ERROR",
-    "titulo": "Cines Callao: tiene 8 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
     "efimero": false
    }
   },
@@ -2371,19 +2329,19 @@
     "efimero": true,
     "cerrado": "2026-12-05"
    },
-   "fichas/ba/director-que-no-es-un-nombre/-": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "Director que no es un nombre: Sala Lúcida ×2. Ejemplo (Sala Lúcida): Artacho Jurado, Sinfonia de un…",
-    "efimero": false,
-    "cerrado": "2026-12-01"
-   },
    "fichas/ba/sin-link-de-entradas/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "Sin link de entradas: Sala Lugones ×25. Ejemplo (Sala Lugones): Je’vida",
     "efimero": false,
     "cerrado": "2026-12-08"
+   },
+   "fichas/ba/titulo-con-copete-pegado/Cine York": {
+    "desde": "2026-11-26",
+    "sev": "ERROR",
+    "titulo": "Cine York: el título en realidad es el copete del ciclo o una actividad, no una película. Ejemplo: 'La Hora de los…",
+    "efimero": false,
+    "cerrado": "2026-12-11"
    },
    "fichas/ba/titulo-que-son-varias-peliculas/Biblioteca del Congreso": {
     "desde": "2026-11-27",
@@ -2412,6 +2370,34 @@
     "titulo": "Director que no es un nombre: Cine Estudio ×1. Ejemplo (Cine Estudio): Fuga/El corazón del lobo/Islandia:…",
     "efimero": false,
     "cerrado": "2026-12-05"
+   },
+   "fichas/madrid/sin-director/-": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "13 funciones sin director: Cines Callao (13/25).",
+    "efimero": false,
+    "cerrado": "2026-12-11"
+   },
+   "fichas/madrid/sin-letterboxd/-": {
+    "desde": "2026-11-24",
+    "sev": "AVISO",
+    "titulo": "9 funciones sin link de Letterboxd: Cines Callao (9/12).",
+    "efimero": false,
+    "cerrado": "2026-12-11"
+   },
+   "frescura/-/workflow-fallas/Post to Instagram": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Post to Instagram (workflow): fallaron 1 de 40 corridas de la semana, la última el 18/11.",
+    "efimero": false,
+    "cerrado": "2026-12-11"
+   },
+   "frescura/-/workflow-fallas/Scrape cartelera (sin postear a IG)": {
+    "desde": "2026-12-04",
+    "sev": "AVISO",
+    "titulo": "Scrape cartelera (sin postear a IG) (workflow): fallaron 1 de 8 corridas de la semana, la última el 3/12.",
+    "efimero": false,
+    "cerrado": "2026-12-11"
    },
    "fuentes/ba/de-cache/Bellas Artes": {
     "desde": "2026-11-26",
@@ -2588,6 +2574,13 @@
     "efimero": false,
     "cerrado": "2026-12-08"
    },
+   "fuentes/ba/rancio/Cines Pixel": {
+    "desde": "2026-12-10",
+    "sev": "ERROR",
+    "titulo": "Cines Pixel: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
+    "efimero": false,
+    "cerrado": "2026-12-11"
+   },
    "fuentes/ba/scraper-avisa/Casa del Bicentenario": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2637,6 +2630,13 @@
     "efimero": false,
     "cerrado": "2026-12-03"
    },
+   "fuentes/ba/sin-funciones/Cine Cosmos": {
+    "desde": "2026-12-10",
+    "sev": "ERROR",
+    "titulo": "Cine Cosmos: no tiene ninguna función (traía ~28 por día). Revisá su scraper.",
+    "efimero": false,
+    "cerrado": "2026-12-11"
+   },
    "fuentes/ba/sin-funciones/Cine Helios": {
     "desde": "2026-12-02",
     "sev": "AVISO",
@@ -2665,12 +2665,26 @@
     "efimero": false,
     "cerrado": "2026-12-08"
    },
+   "fuentes/madrid/floja/Cines Callao": {
+    "desde": "2026-12-09",
+    "sev": "AVISO",
+    "titulo": "Cines Callao está por debajo de lo habitual: 8 funciones de 1 película, contra ~30 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-11"
+   },
    "fuentes/madrid/floja/Embajadores Glorieta": {
     "desde": "2026-12-09",
     "sev": "AVISO",
     "titulo": "Embajadores Glorieta está por debajo de lo habitual: 30 funciones de 21 películas, contra ~82 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-10"
+   },
+   "fuentes/madrid/floja/Golem Madrid": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Golem Madrid está por debajo de lo habitual: 34 funciones de 10 películas, contra ~102 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-11"
    },
    "fuentes/madrid/floja/Renoir Plaza de España": {
     "desde": "2026-12-09",
@@ -2713,6 +2727,13 @@
     "titulo": "Renoir Retiro: lleva 4 días sin ninguna función (traía ~58 por día). Revisá su scraper.",
     "efimero": false,
     "cerrado": "2026-11-18"
+   },
+   "fuentes/madrid/sin-hoy/Cines Callao": {
+    "desde": "2026-12-09",
+    "sev": "ERROR",
+    "titulo": "Cines Callao: tiene 8 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
+    "efimero": false,
+    "cerrado": "2026-12-11"
    }
   }
  }
