@@ -1732,12 +1732,6 @@
  },
  "estado": {
   "abiertos": {
-   "categorias/ba/ciclo-es-genero/Filo Cine": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "Filo Cine: la columna Ciclo trae el género de la película (2 casos, 10 funciones). El género no es un ciclo: va vacío…",
-    "efimero": false
-   },
    "categorias/ba/ciclo-igual-al-titulo/-": {
     "desde": "2026-12-10",
     "sev": "AVISO",
@@ -1754,6 +1748,12 @@
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Centro Cultural 25 de Mayo: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
+    "efimero": false
+   },
+   "categorias/ba/titulo-con-etiqueta/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Cinema Club Lomas de Zamora.…",
     "efimero": false
    },
    "categorias/madrid/ciclo-escrito-distinto/-": {
@@ -1858,16 +1858,22 @@
     "titulo": "Cineteca Madrid: el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de…",
     "efimero": false
    },
-   "frescura/-/workflow-fallando/Post to Instagram": {
-    "desde": "2026-12-11",
+   "fichas/madrid/titulo-que-son-varias-peliculas/Artistic Metropol": {
+    "desde": "2026-12-12",
     "sev": "ERROR",
-    "titulo": "Post to Instagram: su última corrida falló (el 11/12); en la semana fallaron 3 de 34. Mirala en Actions.",
+    "titulo": "Artistic Metropol: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
     "efimero": false
    },
    "frescura/-/workflow-fallas/Post pieza to Instagram": {
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Post pieza to Instagram (workflow): fallaron 1 de 35 corridas de la semana, la última el 9/12.",
+    "efimero": false
+   },
+   "frescura/-/workflow-fallas/Post to Instagram": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Post to Instagram (workflow): fallaron 3 de 35 corridas de la semana, la última el 11/12.",
     "efimero": false
    },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
@@ -1894,10 +1900,10 @@
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false
    },
-   "fuentes/ba/floja/Cinema Club Lomas de Zamora": {
-    "desde": "2026-12-10",
-    "sev": "AVISO",
-    "titulo": "Cinema Club Lomas de Zamora está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
+   "fuentes/ba/faltantes/Sala Lúcida": {
+    "desde": "2026-12-09",
+    "sev": "ERROR",
+    "titulo": "Sala Lúcida: la fuente publica 23 ítems en la listing y nosotros tenemos 6 película(s). Puede estar faltando programación.",
     "efimero": false
    },
    "fuentes/ba/floja/Sala Lugones": {
@@ -1948,22 +1954,22 @@
     "titulo": "Centro Cultural de la Cooperación: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
     "efimero": false
    },
-   "fuentes/ba/sin-funciones/Cineclub Turdera": {
-    "desde": "2026-11-28",
+   "fuentes/ba/sin-funciones/Cine Helios": {
+    "desde": "2026-12-02",
     "sev": "ERROR",
-    "titulo": "Cineclub Turdera: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+    "titulo": "Cine Helios: lleva 14 días sin ninguna función, pero la fuente publica 1 ítems en la listing. El scraper se rompió.",
     "efimero": false
    },
-   "fuentes/ba/sin-funciones/Club Lucero": {
-    "desde": "2026-11-28",
+   "fuentes/ba/sin-funciones/Filo Cine": {
+    "desde": "2026-12-12",
     "sev": "AVISO",
-    "titulo": "Club Lucero lleva 9 días sin ninguna función (traía ~6 por día) y su sonda tampoco ve nada publicado. Si…",
+    "titulo": "Filo Cine no tiene ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Hasta Trilce": {
     "desde": "2026-12-09",
-    "sev": "AVISO",
-    "titulo": "Hasta Trilce no tiene ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya…",
+    "sev": "ERROR",
+    "titulo": "Hasta Trilce: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/madrid/de-cache/Cines Ideal": {
@@ -1986,6 +1992,13 @@
    }
   },
   "cerrados": {
+   "categorias/ba/ciclo-es-genero/Filo Cine": {
+    "desde": "2026-11-16",
+    "sev": "ERROR",
+    "titulo": "Filo Cine: la columna Ciclo trae el género de la película (2 casos, 10 funciones). El género no es un ciclo: va vacío…",
+    "efimero": false,
+    "cerrado": "2026-12-12"
+   },
    "categorias/ba/ciclo-es-tipo/Amorina": {
     "desde": "2026-11-16",
     "sev": "ERROR",
@@ -2055,13 +2068,6 @@
     "titulo": "MALBA: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
     "efimero": false,
     "cerrado": "2026-11-20"
-   },
-   "categorias/ba/titulo-con-etiqueta/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (3 casos) en Cinema Club Lomas de Zamora,…",
-    "efimero": false,
-    "cerrado": "2026-12-10"
    },
    "categorias/ba/titulo-gritado/-": {
     "desde": "2026-11-16",
@@ -2385,12 +2391,12 @@
     "efimero": false,
     "cerrado": "2026-12-11"
    },
-   "frescura/-/workflow-fallas/Post to Instagram": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Post to Instagram (workflow): fallaron 1 de 40 corridas de la semana, la última el 18/11.",
+   "frescura/-/workflow-fallando/Post to Instagram": {
+    "desde": "2026-12-11",
+    "sev": "ERROR",
+    "titulo": "Post to Instagram: su última corrida falló (el 11/12); en la semana fallaron 3 de 34. Mirala en Actions.",
     "efimero": false,
-    "cerrado": "2026-12-11"
+    "cerrado": "2026-12-12"
    },
    "frescura/-/workflow-fallas/Scrape cartelera (sin postear a IG)": {
     "desde": "2026-12-04",
@@ -2455,13 +2461,6 @@
     "efimero": false,
     "cerrado": "2026-12-04"
    },
-   "fuentes/ba/faltantes/Sala Lúcida": {
-    "desde": "2026-12-09",
-    "sev": "ERROR",
-    "titulo": "Sala Lúcida: la fuente publica 24 ítems en la listing y nosotros tenemos 8 película(s). Puede estar faltando programación.",
-    "efimero": false,
-    "cerrado": "2026-12-10"
-   },
    "fuentes/ba/floja/Arthaus": {
     "desde": "2026-11-24",
     "sev": "AVISO",
@@ -2517,6 +2516,13 @@
     "titulo": "Cine Lorca está por debajo de lo habitual: 11 funciones de 6 películas, contra ~42 de siempre.",
     "efimero": false,
     "cerrado": "2026-11-21"
+   },
+   "fuentes/ba/floja/Cinema Club Lomas de Zamora": {
+    "desde": "2026-12-10",
+    "sev": "AVISO",
+    "titulo": "Cinema Club Lomas de Zamora está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-12"
    },
    "fuentes/ba/floja/Club Lucero": {
     "desde": "2026-11-27",
@@ -2637,19 +2643,26 @@
     "efimero": false,
     "cerrado": "2026-12-11"
    },
-   "fuentes/ba/sin-funciones/Cine Helios": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Cine Helios lleva 7 días sin ninguna función (traía ~1 por día) y su sonda tampoco ve nada publicado. Si…",
-    "efimero": false,
-    "cerrado": "2026-12-09"
-   },
    "fuentes/ba/sin-funciones/Cineclub Farus": {
     "desde": "2026-12-02",
     "sev": "ERROR",
     "titulo": "Cineclub Farus: lleva 4 días sin ninguna función (traía ~4 por día), pero la fuente publica 4 eventos por venir en Central…",
     "efimero": false,
     "cerrado": "2026-12-03"
+   },
+   "fuentes/ba/sin-funciones/Cineclub Turdera": {
+    "desde": "2026-11-28",
+    "sev": "ERROR",
+    "titulo": "Cineclub Turdera: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+    "efimero": false,
+    "cerrado": "2026-12-12"
+   },
+   "fuentes/ba/sin-funciones/Club Lucero": {
+    "desde": "2026-11-28",
+    "sev": "AVISO",
+    "titulo": "Club Lucero lleva 9 días sin ninguna función (traía ~6 por día) y su sonda tampoco ve nada publicado. Si…",
+    "efimero": false,
+    "cerrado": "2026-12-12"
    },
    "fuentes/madrid/floja/Artistic Metropol": {
     "desde": "2026-12-09",
