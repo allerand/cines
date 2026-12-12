@@ -34077,7 +34077,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "con_duracion": true,
     "desempate": ""
   },
@@ -37699,7 +37699,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-12",
     "con_duracion": true,
     "desempate": ""
   },
@@ -42682,7 +42682,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-08",
+    "fecha": "2026-12-12",
     "con_duracion": true,
     "desempate": ""
   },
@@ -43267,7 +43267,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-11",
+    "fecha": "2026-12-12",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43550,5 +43550,23 @@
     "title_es": "Dune: Parte dos",
     "original_title": "Dune: Part Two",
     "sin_hints": "título"
+  },
+  "función privada -the tingler- william castle 1959": {
+    "url": "",
+    "title_en": "FUNCIÓN PRIVADA -THE TINGLER- WILLIAM CASTLE 1959",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "nocturna|2021": {
+    "url": "https://letterboxd.com/film/nocturna-the-great-old-mans-night/",
+    "title_en": "Nocturna - The Great Old Man's Night",
+    "director": "Gonzalo Calzada",
+    "country": "Argentina",
+    "year": 2020,
+    "duration": 104,
+    "genre": "Terror, Drama",
+    "original_title": "Nocturna - La noche del hombre grande"
   }
 }
