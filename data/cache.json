@@ -34077,7 +34077,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "con_duracion": true,
     "desempate": ""
   },
@@ -38538,7 +38538,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "hay películas que se llaman así: Salta Conmigo (None); Stand by Me (1986) sólo se le parece",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-13",
     "con_duracion": false,
     "desempate": ""
   },
@@ -41464,7 +41464,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "la única que se llama así es Los chicos y la calle (2002), y puede ser otra",
-    "fecha": "2026-12-09",
+    "fecha": "2026-12-13",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43267,7 +43267,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-12",
+    "fecha": "2026-12-13",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43568,5 +43568,31 @@
     "duration": 104,
     "genre": "Terror, Drama",
     "original_title": "Nocturna - La noche del hombre grande"
+  },
+  "la bestia humana- mado enero 2027": {
+    "url": "",
+    "title_en": "LA BESTIA HUMANA- MADO ENERO 2027",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la buena vida- mado enero 2027": {
+    "url": "",
+    "title_en": "LA BUENA VIDA- MADO ENERO 2027",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "salgán & salgán": {
+    "url": "https://letterboxd.com/film/salgan-salgan/",
+    "title_en": "Salgán & Salgán",
+    "director": "Caroline Neal",
+    "country": "Argentina",
+    "year": 2015,
+    "duration": 86,
+    "genre": "Documental",
+    "original_title": "Salgán & Salgán"
   }
 }
