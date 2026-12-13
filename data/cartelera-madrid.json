@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T10:16:04",
+  "updated": "2026-12-13T18:45:54",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 27,
@@ -39,8 +39,8 @@
       "publicadas": 57
     },
     "Golem Madrid": {
-      "scrapeadas": 85,
-      "publicadas": 85
+      "scrapeadas": 75,
+      "publicadas": 81
     },
     "Renoir Plaza de España": {
       "scrapeadas": 99,
@@ -637,22 +637,6 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-13",
       "hora": "16:10",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101259&eventCode=116565",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-13",
-      "hora": "16:10",
       "title_es": "Rose",
       "title_en": "Rose",
       "original_title": "Rose",
@@ -698,22 +682,6 @@
       "ciclo": "Competición Internacional de Cortometrajes - Animario 2026"
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-13",
-      "hora": "16:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101274&eventCode=117039",
-      "ciclo": ""
-    },
-    {
       "cine": "Cines Callao",
       "fecha": "2026-12-13",
       "hora": "16:30",
@@ -727,22 +695,6 @@
       "genre": "Drama, Bélica",
       "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
       "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/la-bola-negra/565?proximamente=true&",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-13",
-      "hora": "17:00",
-      "title_es": "Wild Horse Nine",
-      "title_en": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "country": "Reino Unido, Estados Unidos",
-      "year": 2026,
-      "duration": 116,
-      "genre": "Comedia, Crimen",
-      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101272&eventCode=112974",
       "ciclo": ""
     },
     {
@@ -760,6 +712,22 @@
       "letterboxd": "https://letterboxd.com/film/fugue-2024/",
       "ticket_url": "https://www.circulobellasartes.com/ciclos-cine/peliculas/fuga-el-corazon-del-lobo-islandia/",
       "ciclo": "1ª Bienal de Cine Peruano"
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-13",
+      "hora": "17:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101272&eventCode=112974",
+      "ciclo": ""
     },
     {
       "cine": "Sala Equis",
@@ -1101,22 +1069,6 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-13",
       "hora": "18:10",
-      "title_es": "El día que ella volvió",
-      "title_en": "El día que ella volvió",
-      "original_title": "",
-      "director": "Hong Sangsoo",
-      "country": "Corea del Sur",
-      "year": null,
-      "duration": 84,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101260&eventCode=116569",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-13",
-      "hora": "18:10",
       "title_es": "Rose",
       "title_en": "Rose",
       "original_title": "Rose",
@@ -1322,6 +1274,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cines Callao",
+      "fecha": "2026-12-13",
+      "hora": "19:30",
+      "title_es": "Ruega por nosotras",
+      "title_en": "Pray for Us",
+      "original_title": "Ruega por nosotras",
+      "director": "Daniel Monzón",
+      "country": "España, Francia",
+      "year": 2026,
+      "duration": 136,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
+      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568?proximamente=true&",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-13",
       "hora": "19:30",
@@ -1341,22 +1309,6 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-13",
       "hora": "19:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101263&eventCode=117039",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-13",
-      "hora": "19:30",
       "title_es": "Wild Horse Nine",
       "title_en": "Wild Horse Nine",
       "original_title": "Wild Horse Nine",
@@ -1367,22 +1319,6 @@
       "genre": "Comedia, Crimen",
       "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101275&eventCode=112974",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cines Callao",
-      "fecha": "2026-12-13",
-      "hora": "19:30",
-      "title_es": "Ruega por nosotras",
-      "title_en": "Pray for Us",
-      "original_title": "Ruega por nosotras",
-      "director": "Daniel Monzón",
-      "country": "España, Francia",
-      "year": 2026,
-      "duration": 136,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
-      "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568?proximamente=true&",
       "ciclo": ""
     },
     {
@@ -1751,7 +1687,7 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/mientras-dure-la-guerra/",
       "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/mientras-dure-la-guerra-12-nov/2026-12-13",
-      "ciclo": ""
+      "ciclo": "Guerra Civil. 90 Años"
     },
     {
       "cine": "Embajadores Glorieta",
@@ -6806,7 +6742,7 @@
       "duration": 73,
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/la-libertad/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/la-libertad-16-dic",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/la-libertad-16-dic/2026-12-16",
       "ciclo": "El presente en escena. Cine argentino del siglo XXI"
     },
     {
@@ -7238,7 +7174,7 @@
       "duration": 95,
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/la-lengua-de-las-mariposas/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/la-lengua-de-las-mariposas-16-dic",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/la-lengua-de-las-mariposas-16-dic/2026-12-16",
       "ciclo": "Guerra Civil. 90 Años"
     },
     {
@@ -7734,7 +7670,7 @@
       "duration": 97,
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/memorias-del-subdesarrollo/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/memorias-del-subdesarrollo-16-dic",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/memorias-del-subdesarrollo-16-dic/2026-12-16",
       "ciclo": "Otras Sesiones"
     },
     {
