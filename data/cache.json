@@ -34070,16 +34070,17 @@
     "genre": "Drama"
   },
   "hechizo: bienvenidos a hexe": {
-    "url": "",
-    "title_en": "HECHIZO: BIENVENIDOS A HEXE",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null,
-    "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-13",
-    "con_duracion": true,
-    "desempate": ""
+    "url": "https://letterboxd.com/film/hexed-2026/",
+    "title_en": "Hexed",
+    "director": "Jason Hand, Fawn Veerasunthorn",
+    "country": "USA, Canada",
+    "year": 2026,
+    "duration": 103,
+    "genre": "Familiar, Animación",
+    "clase_titulo": "exacto",
+    "title_es": "Hechizo: Bienvenidos a Hexe",
+    "original_title": "Hexed",
+    "sin_hints": "título"
   },
   "queercinemad: camp": {
     "url": "https://letterboxd.com/film/camp-2025/",
@@ -42145,9 +42146,11 @@
     "country": "USA",
     "year": 2026,
     "duration": 132,
-    "genre": "Animación, Fantasía",
+    "genre": "Animación, Acción",
+    "clase_titulo": "exacto",
     "title_es": "Wildwood: El Bosque Salvaje",
-    "original_title": "Wildwood"
+    "original_title": "Wildwood",
+    "sin_hints": "título y duración"
   },
   "el blasco": {
     "url": "https://letterboxd.com/film/el-blasco/",
@@ -43266,8 +43269,8 @@
     "country": "",
     "year": null,
     "duration": null,
-    "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-13",
+    "sin_ficha": "hay películas que se llaman así: Yendo (None); Going My Home (2012) sólo se le parece",
+    "fecha": "2026-12-14",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43594,5 +43597,46 @@
     "duration": 86,
     "genre": "Documental",
     "original_title": "Salgán & Salgán"
+  },
+  "ink el escándalo es noticia": {
+    "url": "https://letterboxd.com/film/ink-2026/",
+    "title_en": "Ink",
+    "director": "Danny Boyle",
+    "country": "UK, USA",
+    "year": 2026,
+    "duration": 116,
+    "genre": "Drama, Historia",
+    "title_es": "Ink. El escándalo es noticia",
+    "original_title": "INK"
+  },
+  "el circo con piano en directo interpretado por federico lechner|1928": {
+    "url": "",
+    "title_en": "EL CIRCO con piano en directo interpretado por Federico Lechner",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "bestia|2026": {
+    "url": "https://letterboxd.com/film/the-beast-2026/",
+    "title_en": "The Beast",
+    "director": "Renny Harlin",
+    "country": "UK, USA",
+    "year": 2026,
+    "duration": 99,
+    "genre": "Acción, Thriller",
+    "clase_titulo": "exacto"
+  },
+  "fiesta de navidad": {
+    "url": "",
+    "title_en": "Fiesta de Navidad",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "ninguna se llama así y lo que aparece no es estreno: Christmas Party (2023), Christmas Wonderland (2018), A Walt Disney Christmas (1982)",
+    "fecha": "2026-12-14",
+    "con_duracion": false,
+    "desempate": ""
   }
 }
