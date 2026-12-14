@@ -31935,7 +31935,8 @@
     "year": 2026,
     "duration": 90,
     "genre": "",
-    "original_title": "Cecilia,  una luz de mañana"
+    "original_title": "Cecilia,  una luz de mañana",
+    "clase_titulo": "exacto"
   },
   "bahía de sangre": {
     "url": "https://letterboxd.com/film/a-bay-of-blood/",
@@ -34070,17 +34071,16 @@
     "genre": "Drama"
   },
   "hechizo: bienvenidos a hexe": {
-    "url": "https://letterboxd.com/film/hexed-2026/",
-    "title_en": "Hexed",
-    "director": "Jason Hand, Fawn Veerasunthorn",
-    "country": "USA, Canada",
-    "year": 2026,
-    "duration": 103,
-    "genre": "Familiar, Animación",
-    "clase_titulo": "exacto",
-    "title_es": "Hechizo: Bienvenidos a Hexe",
-    "original_title": "Hexed",
-    "sin_hints": "título"
+    "url": "",
+    "title_en": "HECHIZO: BIENVENIDOS A HEXE",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
+    "fecha": "2026-12-14",
+    "con_duracion": true,
+    "desempate": ""
   },
   "queercinemad: camp": {
     "url": "https://letterboxd.com/film/camp-2025/",
@@ -42335,7 +42335,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna se llama así y lo que aparece no es estreno: Algo de Errado Não Está Certo (2020)",
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-14",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43638,5 +43638,54 @@
     "fecha": "2026-12-14",
     "con_duracion": false,
     "desempate": ""
+  },
+  "todo lo que no vemos|2026": {
+    "url": "https://letterboxd.com/film/all-that-we-never-were/",
+    "title_en": "All That We Never Were",
+    "director": "Jorge Alonso",
+    "country": "Spain, USA",
+    "year": 2026,
+    "duration": 107,
+    "genre": "Drama, Romance",
+    "clase_titulo": "distinto"
+  },
+  "cecilia. una luz de mañana|2026": {
+    "url": "https://letterboxd.com/film/cecilia-una-luz-de-manana/",
+    "title_en": "Cecilia,  una luz de mañana",
+    "director": "Chema de la Peña",
+    "country": "",
+    "year": 2026,
+    "duration": 90,
+    "genre": "",
+    "original_title": "Cecilia,  una luz de mañana",
+    "clase_titulo": "exacto"
+  },
+  "fatherland v.o.s.e. | sesión teta|2026": {
+    "url": "",
+    "title_en": "FATHERLAND V.O.S.E. | Sesión Teta",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "elogio de la rebelión|2025": {
+    "url": "",
+    "title_en": "Elogio de la rebelión",
+    "director": "Fernando Krichmar",
+    "country": "Argentina",
+    "year": 2025,
+    "duration": 102,
+    "genre": "Documental",
+    "original_title": "Elogio de la rebelión"
+  },
+  "la odisea de los giles|2019": {
+    "url": "https://letterboxd.com/film/la-odisea-de-los-giles/",
+    "title_en": "Heroic Losers",
+    "director": "Sebastián Borensztein",
+    "country": "Argentina, Spain",
+    "year": 2019,
+    "duration": 116,
+    "genre": "Comedia, Thriller",
+    "original_title": "La odisea de los giles"
   }
 }

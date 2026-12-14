@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-14T11:00:08",
+  "updated": "2026-12-14T20:18:36",
   "fuentes": {
     "Artistic Metropol": {
-      "scrapeadas": 32,
-      "publicadas": 33
+      "scrapeadas": 45,
+      "publicadas": 46
     },
     "Cine Doré": {
       "scrapeadas": 34,
@@ -27,20 +27,20 @@
       "publicadas": 123
     },
     "Cineteca Madrid": {
-      "scrapeadas": 35,
-      "publicadas": 35
+      "scrapeadas": 34,
+      "publicadas": 34
     },
     "Embajadores Ercilla": {
-      "scrapeadas": 44,
-      "publicadas": 44
-    },
-    "Embajadores Glorieta": {
       "scrapeadas": 45,
       "publicadas": 45
     },
+    "Embajadores Glorieta": {
+      "scrapeadas": 50,
+      "publicadas": 50
+    },
     "Golem Madrid": {
-      "scrapeadas": 68,
-      "publicadas": 68
+      "scrapeadas": 54,
+      "publicadas": 60
     },
     "Renoir Plaza de España": {
       "scrapeadas": 79,
@@ -445,22 +445,6 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-14",
       "hora": "16:10",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101276&eventCode=116565",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "16:10",
       "title_es": "Rose",
       "title_en": "Rose",
       "original_title": "Rose",
@@ -490,20 +474,20 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
+      "cine": "Cine Estudio",
       "fecha": "2026-12-14",
-      "hora": "16:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101291&eventCode=117039",
-      "ciclo": ""
+      "hora": "17:00",
+      "title_es": "Kinra",
+      "title_en": "Motherland",
+      "original_title": "Kinra",
+      "director": "Marco Panatonic",
+      "country": "Perú",
+      "year": 2023,
+      "duration": 157,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/kinra/",
+      "ticket_url": "https://www.circulobellasartes.com/ciclos-cine/peliculas/kinra-un-mundo-para-julius-cuentos-inmorales/",
+      "ciclo": "1ª Bienal de Cine Peruano"
     },
     {
       "cine": "Golem Madrid",
@@ -520,22 +504,6 @@
       "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101289&eventCode=112974",
       "ciclo": ""
-    },
-    {
-      "cine": "Cine Estudio",
-      "fecha": "2026-12-14",
-      "hora": "17:00",
-      "title_es": "Kinra",
-      "title_en": "Motherland",
-      "original_title": "Kinra",
-      "director": "Marco Panatonic",
-      "country": "Perú",
-      "year": 2023,
-      "duration": 157,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/kinra/",
-      "ticket_url": "https://www.circulobellasartes.com/ciclos-cine/peliculas/kinra-un-mundo-para-julius-cuentos-inmorales/",
-      "ciclo": "1ª Bienal de Cine Peruano"
     },
     {
       "cine": "Embajadores Ercilla",
@@ -797,22 +765,6 @@
       "cine": "Golem Madrid",
       "fecha": "2026-12-14",
       "hora": "18:10",
-      "title_es": "El día que ella volvió",
-      "title_en": "El día que ella volvió",
-      "original_title": "",
-      "director": "Hong Sangsoo",
-      "country": "Corea del Sur",
-      "year": null,
-      "duration": 84,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101277&eventCode=116569",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "18:10",
       "title_es": "Rose",
       "title_en": "Rose",
       "original_title": "Rose",
@@ -1018,54 +970,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "19:30",
-      "title_es": "Cartas de estado",
-      "title_en": "Yellow Letters",
-      "original_title": "Sarı Zarflar",
-      "director": "Ilker Çatak",
-      "country": "Francia, Alemania",
-      "year": 2026,
-      "duration": 128,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/yellow-letters/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101283&eventCode=116196",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "19:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101280&eventCode=117039",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "19:30",
-      "title_es": "Wild Horse Nine",
-      "title_en": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "country": "Reino Unido, Estados Unidos",
-      "year": 2026,
-      "duration": 116,
-      "genre": "Comedia, Crimen",
-      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101292&eventCode=112974",
-      "ciclo": ""
-    },
-    {
       "cine": "Cines Callao",
       "fecha": "2026-12-14",
       "hora": "19:30",
@@ -1095,6 +999,38 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
       "ticket_url": "https://www.reservaentradas.com/sesiones/madrid/callao/ruega-por-nosotras/568?proximamente=true&",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-14",
+      "hora": "19:30",
+      "title_es": "Cartas de estado",
+      "title_en": "Yellow Letters",
+      "original_title": "Sarı Zarflar",
+      "director": "Ilker Çatak",
+      "country": "Francia, Alemania",
+      "year": 2026,
+      "duration": 128,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/yellow-letters/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101283&eventCode=116196",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-14",
+      "hora": "19:30",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101292&eventCode=112974",
       "ciclo": ""
     },
     {
@@ -1335,38 +1271,6 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1101321/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "20:10",
-      "title_es": "El día que ella volvió",
-      "title_en": "El día que ella volvió",
-      "original_title": "",
-      "director": "Hong Sangsoo",
-      "country": "Corea del Sur",
-      "year": null,
-      "duration": 84,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101278&eventCode=116569",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-14",
-      "hora": "20:10",
-      "title_es": "Salen las lobas",
-      "title_en": "The Bitch Pack",
-      "original_title": "Salen las lobas",
-      "director": "Claudia Estrada Tarascó",
-      "country": "España",
-      "year": 2026,
-      "duration": 94,
-      "genre": "Drama",
-      "letterboxd": "https://letterboxd.com/film/salen-las-lobas/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101345&eventCode=116565",
       "ciclo": ""
     },
     {
@@ -4550,7 +4454,23 @@
       "duration": 155,
       "genre": "Drama, Bélica",
       "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bola-negra/21278/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bola-negra/21337/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-16",
+      "hora": "17:00",
+      "title_es": "Hechizo: Bienvenidos a Hexe",
+      "title_en": "Hechizo: Bienvenidos a Hexe",
+      "original_title": "Hexed",
+      "director": "Fawn Veerasunthorn, Jason Hand",
+      "country": "Estados Unidos, Canadá",
+      "year": 2026,
+      "duration": 90,
+      "genre": "Animación, Aventura",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/hechizo-bienvenidos-a-hexe-doblada-al-espanol/21339/",
       "ciclo": ""
     },
     {
@@ -5046,7 +4966,7 @@
       "duration": 95,
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/la-lengua-de-las-mariposas/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/la-lengua-de-las-mariposas-16-dic/2026-12-16",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/la-lengua-de-las-mariposas-16-dic",
       "ciclo": "Guerra Civil. 90 Años"
     },
     {
@@ -5062,7 +4982,7 @@
       "duration": 155,
       "genre": "Drama, Bélica",
       "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bola-negra/21277/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bola-negra/21279/",
       "ciclo": ""
     },
     {
@@ -5286,7 +5206,7 @@
       "duration": 115,
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/el-director-2026/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/el-director/21279/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/el-director/21338/",
       "ciclo": ""
     },
     {
@@ -6362,22 +6282,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-17",
-      "hora": "16:30",
-      "title_es": "Club Kid",
-      "title_en": "Club Kid",
-      "original_title": "Club Kid",
-      "director": "Jordan Firstman",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 126,
-      "genre": "Comedia, Drama",
-      "letterboxd": "https://letterboxd.com/film/club-kid/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101334&eventCode=117039",
-      "ciclo": ""
-    },
-    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-17",
       "hora": "17:00",
@@ -6391,22 +6295,6 @@
       "genre": "Drama, Bélica",
       "letterboxd": "https://letterboxd.com/film/la-bola-negra/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-bola-negra/21282/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Golem Madrid",
-      "fecha": "2026-12-17",
-      "hora": "17:00",
-      "title_es": "Wild Horse Nine",
-      "title_en": "Wild Horse Nine",
-      "original_title": "Wild Horse Nine",
-      "director": "Martin McDonagh",
-      "country": "Reino Unido, Estados Unidos",
-      "year": 2026,
-      "duration": 116,
-      "genre": "Comedia, Crimen",
-      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
-      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101343&eventCode=112974",
       "ciclo": ""
     },
     {
@@ -6486,7 +6374,7 @@
       "duration": 100,
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/las-bicicletas-son-para-el-verano/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/las-bicicletas-son-para-el-verano-17-dic",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/las-bicicletas-son-para-el-verano-17-dic/2026-12-17",
       "ciclo": "Guerra Civil. 90 Años"
     },
     {
@@ -6806,7 +6694,7 @@
       "duration": 68,
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/bajo-sospecha-zokunentu/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/bajo-sospecha-zokunentu-17-dic",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/bajo-sospecha-zokunentu-17-dic/2026-12-17",
       "ciclo": "Cine Mapuche. Re-presentaciones de un Pueblo del Sur"
     },
     {
@@ -7126,7 +7014,7 @@
       "duration": 162,
       "genre": "Western",
       "letterboxd": "https://letterboxd.com/film/the-good-the-bad-and-the-ugly/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/el-bueno-el-feo-y-el-malo-17-dic",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/el-bueno-el-feo-y-el-malo-17-dic/2026-12-17",
       "ciclo": "Trilogía del Dólar"
     },
     {
@@ -7834,6 +7722,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-18",
+      "hora": "16:00",
+      "title_es": "Todo lo que No Vemos",
+      "title_en": "All That We Never Were",
+      "original_title": "",
+      "director": "Jorge Alonso",
+      "country": "España, Estados Unidos",
+      "year": 2026,
+      "duration": 107,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/all-that-we-never-were/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-todo-lo-que-no-vemos-2026/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Ideal",
       "fecha": "2026-12-18",
       "hora": "16:15",
@@ -7975,22 +7879,6 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/el-milagro-2026/",
       "ticket_url": "https://www.cinetecamadrid.com/programacion/el-milagro-0",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cineteca Madrid",
-      "fecha": "2026-12-18",
-      "hora": "19:30",
-      "title_es": "Más que una casa",
-      "title_en": "More Than A House",
-      "original_title": "Más que una casa",
-      "director": "Amaia Aldamiz-Echevarría",
-      "country": "México",
-      "year": 2026,
-      "duration": 80,
-      "genre": "",
-      "letterboxd": "https://letterboxd.com/film/mas-que-una-casa/",
-      "ticket_url": "https://www.cinetecamadrid.com/programacion/mas-que-una-casa",
       "ciclo": ""
     },
     {
@@ -8263,6 +8151,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://compra.yelmocines.es/?cinemaVistaId=780&showtimeVistaId=37311",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-19",
+      "hora": "14:00",
+      "title_es": "Todo lo que No Vemos",
+      "title_en": "All That We Never Were",
+      "original_title": "",
+      "director": "Jorge Alonso",
+      "country": "España, Estados Unidos",
+      "year": 2026,
+      "duration": 107,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/all-that-we-never-were/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-todo-lo-que-no-vemos-2026-2/",
       "ciclo": ""
     },
     {
@@ -8666,6 +8570,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-19",
+      "hora": "22:00",
+      "title_es": "Cecilia. Una Luz de Mañana",
+      "title_en": "Cecilia,  una luz de mañana",
+      "original_title": "Cecilia,  una luz de mañana",
+      "director": "Chema de la Peña",
+      "country": "",
+      "year": 2026,
+      "duration": 90,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/cecilia-una-luz-de-manana/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-cecilia-una-luz-de-manana-2026/",
+      "ciclo": ""
+    },
+    {
       "cine": "Sala Equis",
       "fecha": "2026-12-19",
       "hora": "22:00",
@@ -8730,22 +8650,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Glorieta",
-      "fecha": "2026-12-20",
-      "hora": "12:00",
-      "title_es": "Bailar en la oscuridad",
-      "title_en": "Dancer in the Dark",
-      "original_title": "Dancer in the Dark",
-      "director": "Lars Von Trier",
-      "country": "Dinamarca, Finlandia",
-      "year": 2000,
-      "duration": 140,
-      "genre": "Drama, Crimen",
-      "letterboxd": "https://letterboxd.com/film/dancer-in-the-dark/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/domingo-de-clasicos-bailar-en-la-oscuridad-vose/39244/",
-      "ciclo": "Domingo de clásicos"
-    },
-    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-20",
       "hora": "12:00",
@@ -8760,6 +8664,22 @@
       "letterboxd": "https://letterboxd.com/film/shaun-the-sheep-the-beast-of-mossy-bottom/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/la-oveja-shaun-mision-calabaza-doblada-al-espanol/20928/",
       "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "title_es": "Bailar en la oscuridad",
+      "title_en": "Dancer in the Dark",
+      "original_title": "Dancer in the Dark",
+      "director": "Lars Von Trier",
+      "country": "Dinamarca, Finlandia",
+      "year": 2000,
+      "duration": 140,
+      "genre": "Drama, Crimen",
+      "letterboxd": "https://letterboxd.com/film/dancer-in-the-dark/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/domingo-de-clasicos-bailar-en-la-oscuridad-vose/39244/",
+      "ciclo": "Domingo de clásicos"
     },
     {
       "cine": "Cines Ideal",
@@ -9082,6 +9002,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-20",
+      "hora": "20:00",
+      "title_es": "Cecilia. Una Luz de Mañana",
+      "title_en": "Cecilia,  una luz de mañana",
+      "original_title": "Cecilia,  una luz de mañana",
+      "director": "Chema de la Peña",
+      "country": "",
+      "year": 2026,
+      "duration": 90,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/cecilia-una-luz-de-manana/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-cecilia-una-luz-de-manana-2026-2/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Doré",
       "fecha": "2026-12-20",
       "hora": "20:30",
@@ -9146,6 +9082,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-20",
+      "hora": "22:00",
+      "title_es": "Todo lo que No Vemos",
+      "title_en": "All That We Never Were",
+      "original_title": "",
+      "director": "Jorge Alonso",
+      "country": "España, Estados Unidos",
+      "year": 2026,
+      "duration": 107,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/all-that-we-never-were/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-todo-lo-que-no-vemos-2026-3/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Callao",
       "fecha": "2026-12-20",
       "hora": "22:15",
@@ -9175,6 +9127,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://compra.yelmocines.es/?cinemaVistaId=780&showtimeVistaId=37315",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-21",
+      "hora": "12:00",
+      "title_es": "Cortos TAI 1",
+      "title_en": "Cortos TAI 1",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/cortos-tai-1/40242/",
       "ciclo": ""
     },
     {
@@ -9226,6 +9194,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-21",
+      "hora": "16:00",
+      "title_es": "Cortos TAI 2",
+      "title_en": "Cortos TAI 2",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/cortos-tai-2/40243/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-21",
+      "hora": "16:00",
+      "title_es": "Todo lo que No Vemos",
+      "title_en": "All That We Never Were",
+      "original_title": "",
+      "director": "Jorge Alonso",
+      "country": "España, Estados Unidos",
+      "year": 2026,
+      "duration": 107,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/all-that-we-never-were/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-todo-lo-que-no-vemos-2026-4/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Ideal",
       "fecha": "2026-12-21",
       "hora": "16:15",
@@ -9239,6 +9239,38 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://compra.yelmocines.es/?cinemaVistaId=780&showtimeVistaId=37567",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-21",
+      "hora": "18:00",
+      "title_es": "Cortos TAI 3",
+      "title_en": "Cortos TAI 3",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/cortos-tai-3/40244/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-21",
+      "hora": "18:00",
+      "title_es": "Cecilia. Una Luz de Mañana",
+      "title_en": "Cecilia,  una luz de mañana",
+      "original_title": "Cecilia,  una luz de mañana",
+      "director": "Chema de la Peña",
+      "country": "",
+      "year": 2026,
+      "duration": 90,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/cecilia-una-luz-de-manana/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-cecilia-una-luz-de-manana-2026-3/",
       "ciclo": ""
     },
     {
@@ -9290,22 +9322,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-21",
-      "hora": "20:00",
-      "title_es": "Los que se quedan",
-      "title_en": "The Holdovers",
-      "original_title": "The Holdovers",
-      "director": "Alexander Payne",
-      "country": "Estados Unidos",
-      "year": 2023,
-      "duration": 133,
-      "genre": "Drama, Comedia",
-      "letterboxd": "https://letterboxd.com/film/the-holdovers/",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/los-que-se-quedan-vose/21052/",
-      "ciclo": ""
-    },
-    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-21",
       "hora": "20:00",
@@ -9319,6 +9335,22 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/no-other-land/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/palestina-en-pantalla-no-other-land-vose/39560/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-21",
+      "hora": "20:00",
+      "title_es": "Los que se quedan",
+      "title_en": "The Holdovers",
+      "original_title": "The Holdovers",
+      "director": "Alexander Payne",
+      "country": "Estados Unidos",
+      "year": 2023,
+      "duration": 133,
+      "genre": "Drama, Comedia",
+      "letterboxd": "https://letterboxd.com/film/the-holdovers/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/los-que-se-quedan-vose/21052/",
       "ciclo": ""
     },
     {
@@ -9354,6 +9386,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-22",
+      "hora": "12:00",
+      "title_es": "Cortos TAI 4",
+      "title_en": "Cortos TAI 4",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/cortos-tai-4/40245/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-22",
+      "hora": "12:00",
+      "title_es": "FATHERLAND V.O.S.E. | Sesión Teta",
+      "title_en": "FATHERLAND V.O.S.E. | Sesión Teta",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": 2026,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-fatherland-2026-v-o-s-e-sesion-teta/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Callao",
       "fecha": "2026-12-22",
       "hora": "15:45",
@@ -9383,6 +9447,38 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://compra.yelmocines.es/?cinemaVistaId=780&showtimeVistaId=38868",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Glorieta",
+      "fecha": "2026-12-22",
+      "hora": "16:00",
+      "title_es": "Cortos TAI 5",
+      "title_en": "Cortos TAI 5",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/cortos-tai-5/40246/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-22",
+      "hora": "16:00",
+      "title_es": "Todo lo que No Vemos",
+      "title_en": "All That We Never Were",
+      "original_title": "",
+      "director": "Jorge Alonso",
+      "country": "España, Estados Unidos",
+      "year": 2026,
+      "duration": 107,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/all-that-we-never-were/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-todo-lo-que-no-vemos-2026-5/",
       "ciclo": ""
     },
     {
@@ -9528,6 +9624,38 @@
       "letterboxd": "https://letterboxd.com/film/orlando/",
       "ticket_url": "https://www.cinetecamadrid.com/programacion/orlando-0",
       "ciclo": "Invierno en las Ciudades"
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-22",
+      "hora": "20:00",
+      "title_es": "ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes",
+      "title_en": "ESTUDIOS DE CINE Diciembre 2026 con Alejandro Mucientes",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-2-estudios-de-cine-diciembre-2026-con-alejandro-mucientes-7/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-22",
+      "hora": "20:00",
+      "title_es": "Cecilia. Una Luz de Mañana",
+      "title_en": "Cecilia,  una luz de mañana",
+      "original_title": "Cecilia,  una luz de mañana",
+      "director": "Chema de la Peña",
+      "country": "",
+      "year": 2026,
+      "duration": 90,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/cecilia-una-luz-de-manana/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-cecilia-una-luz-de-manana-2026-4/",
+      "ciclo": ""
     },
     {
       "cine": "Embajadores Ercilla",
@@ -9802,6 +9930,22 @@
       "ciclo": "Otras Sesiones"
     },
     {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-23",
+      "hora": "22:00",
+      "title_es": "Todo lo que No Vemos",
+      "title_en": "All That We Never Were",
+      "original_title": "",
+      "director": "Jorge Alonso",
+      "country": "España, Estados Unidos",
+      "year": 2026,
+      "duration": 107,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/all-that-we-never-were/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-todo-lo-que-no-vemos-2026-6/",
+      "ciclo": ""
+    },
+    {
       "cine": "Sala Equis",
       "fecha": "2026-12-23",
       "hora": "22:00",
@@ -9879,6 +10023,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://compra.yelmocines.es/?cinemaVistaId=780&showtimeVistaId=38862",
+      "ciclo": ""
+    },
+    {
+      "cine": "Artistic Metropol",
+      "fecha": "2026-12-24",
+      "hora": "16:00",
+      "title_es": "Todo lo que No Vemos",
+      "title_en": "All That We Never Were",
+      "original_title": "",
+      "director": "Jorge Alonso",
+      "country": "España, Estados Unidos",
+      "year": 2026,
+      "duration": 107,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/all-that-we-never-were/",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-1-todo-lo-que-no-vemos-2026-7/",
       "ciclo": ""
     },
     {
@@ -10556,7 +10716,7 @@
     {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-29",
-      "hora": "20:15",
+      "hora": "20:30",
       "title_es": "La bruja",
       "title_en": "La bruja",
       "original_title": "",
@@ -10956,7 +11116,7 @@
     {
       "cine": "Embajadores Ercilla",
       "fecha": "2027-01-04",
-      "hora": "20:15",
+      "hora": "20:30",
       "title_es": "El faro",
       "title_en": "El faro",
       "original_title": "",
