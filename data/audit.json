@@ -1762,22 +1762,10 @@
     "titulo": "Centro Cultural 25 de Mayo: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
     "efimero": false
    },
-   "categorias/ba/titulo-con-etiqueta/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Cinema Club Lomas de Zamora.…",
-    "efimero": false
-   },
    "categorias/madrid/ciclo-escrito-distinto/-": {
     "desde": "2026-11-28",
     "sev": "AVISO",
     "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la…",
-    "efimero": false
-   },
-   "categorias/madrid/director-relleno/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Directores de relleno («Desconocido», «Varios») (2 casos) en Cineteca Madrid (2). Mejor vacío. Por…",
     "efimero": false
    },
    "categorias/madrid/titulo-con-ciclo/Embajadores Glorieta": {
@@ -1796,12 +1784,6 @@
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Títulos que quizás traen al director pegado (terminan en «de Nombre Apellido») (1 caso) en Cineteca…",
-    "efimero": false
-   },
-   "festivales/-/registro-incompleto/Semana de Cine de Cannes": {
-    "desde": "2026-12-03",
-    "sev": "AVISO",
-    "titulo": "Semana de Cine de Cannes: en el registro le falta el logo",
     "efimero": false
    },
    "festivales/-/suelto/Festival Caligari": {
@@ -1858,22 +1840,16 @@
     "titulo": "Cineteca Madrid: el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de…",
     "efimero": false
    },
-   "fichas/madrid/titulo-que-son-varias-peliculas/Artistic Metropol": {
-    "desde": "2026-12-12",
+   "frescura/-/workflow-fallando/Post to Instagram": {
+    "desde": "2026-12-11",
     "sev": "ERROR",
-    "titulo": "Artistic Metropol: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
+    "titulo": "Post to Instagram: su última corrida falló (el 14/12); en la semana fallaron 2 de 35. Mirala en Actions.",
     "efimero": false
    },
    "frescura/-/workflow-fallas/Post pieza to Instagram": {
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Post pieza to Instagram (workflow): fallaron 1 de 35 corridas de la semana, la última el 9/12.",
-    "efimero": false
-   },
-   "frescura/-/workflow-fallas/Post to Instagram": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Post to Instagram (workflow): fallaron 3 de 35 corridas de la semana, la última el 11/12.",
     "efimero": false
    },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
@@ -1898,12 +1874,6 @@
     "desde": "2026-12-03",
     "sev": "ERROR",
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
-    "efimero": false
-   },
-   "fuentes/ba/floja/Sala Lugones": {
-    "desde": "2026-12-10",
-    "sev": "AVISO",
-    "titulo": "Sala Lugones está por debajo de lo habitual: 12 funciones de 6 películas, contra ~32 de siempre.",
     "efimero": false
    },
    "fuentes/ba/horizonte/-": {
@@ -1942,6 +1912,18 @@
     "titulo": "Biblioteca del Congreso: no tiene ninguna función (traía ~2 por día), pero la fuente publica 1 ítems en la listing. El scraper se…",
     "efimero": false
    },
+   "fuentes/ba/sin-funciones/CCK": {
+    "desde": "2026-12-14",
+    "sev": "ERROR",
+    "titulo": "CCK: no tiene ninguna función (traía ~2 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No es el…",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/CEA": {
+    "desde": "2026-12-14",
+    "sev": "AVISO",
+    "titulo": "CEA no tiene ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya programado.",
+    "efimero": false
+   },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
     "desde": "2026-11-16",
     "sev": "ERROR",
@@ -1954,16 +1936,16 @@
     "titulo": "Filo Cine no tiene ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya…",
     "efimero": false
    },
+   "fuentes/ba/sin-funciones/Sala Lugones": {
+    "desde": "2026-12-14",
+    "sev": "ERROR",
+    "titulo": "Sala Lugones: no tiene ninguna función (traía ~17 por día). Revisá su scraper.",
+    "efimero": false
+   },
    "fuentes/madrid/de-cache/Cines Ideal": {
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Cines Ideal: publica 318 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
-    "efimero": false
-   },
-   "fuentes/madrid/floja/Cines Ideal": {
-    "desde": "2026-12-10",
-    "sev": "AVISO",
-    "titulo": "Cines Ideal está por debajo de lo habitual: 112 funciones de 18 películas, contra ~296 de siempre.",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
@@ -2037,6 +2019,13 @@
     "efimero": false,
     "cerrado": "2026-11-20"
    },
+   "categorias/ba/titulo-con-etiqueta/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Cinema Club Lomas de Zamora.…",
+    "efimero": false,
+    "cerrado": "2026-12-14"
+   },
    "categorias/ba/titulo-gritado/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2099,6 +2088,13 @@
     "titulo": "Directores con años o duraciones adentro (1 caso) en Cine Doré. El scraper leyó la ficha entera. Por…",
     "efimero": false,
     "cerrado": "2026-11-28"
+   },
+   "categorias/madrid/director-relleno/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Directores de relleno («Desconocido», «Varios») (2 casos) en Cineteca Madrid (2). Mejor vacío. Por…",
+    "efimero": false,
+    "cerrado": "2026-12-14"
    },
    "categorias/madrid/titulo-con-ciclo/Cine Estudio": {
     "desde": "2026-11-16",
@@ -2232,6 +2228,13 @@
     "titulo": "Semana de Cine Latinoamericano: en el registro le falta el logo",
     "efimero": false,
     "cerrado": "2026-12-08"
+   },
+   "festivales/-/registro-incompleto/Semana de Cine de Cannes": {
+    "desde": "2026-12-03",
+    "sev": "AVISO",
+    "titulo": "Semana de Cine de Cannes: en el registro le falta el logo",
+    "efimero": false,
+    "cerrado": "2026-12-14"
    },
    "festivales/-/sin-lista/Buenos Aires Rojo Sangre": {
     "desde": "2026-11-16",
@@ -2373,12 +2376,19 @@
     "efimero": false,
     "cerrado": "2026-12-11"
    },
-   "frescura/-/workflow-fallando/Post to Instagram": {
-    "desde": "2026-12-11",
+   "fichas/madrid/titulo-que-son-varias-peliculas/Artistic Metropol": {
+    "desde": "2026-12-12",
     "sev": "ERROR",
-    "titulo": "Post to Instagram: su última corrida falló (el 11/12); en la semana fallaron 3 de 34. Mirala en Actions.",
+    "titulo": "Artistic Metropol: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
     "efimero": false,
-    "cerrado": "2026-12-12"
+    "cerrado": "2026-12-14"
+   },
+   "frescura/-/workflow-fallas/Post to Instagram": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Post to Instagram (workflow): fallaron 3 de 35 corridas de la semana, la última el 11/12.",
+    "efimero": false,
+    "cerrado": "2026-12-14"
    },
    "frescura/-/workflow-fallas/Scrape cartelera (sin postear a IG)": {
     "desde": "2026-12-04",
@@ -2541,6 +2551,13 @@
     "efimero": false,
     "cerrado": "2026-12-04"
    },
+   "fuentes/ba/floja/Sala Lugones": {
+    "desde": "2026-12-10",
+    "sev": "AVISO",
+    "titulo": "Sala Lugones está por debajo de lo habitual: 12 funciones de 6 películas, contra ~32 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-14"
+   },
    "fuentes/ba/floja/Universidad del Cine": {
     "desde": "2026-11-26",
     "sev": "AVISO",
@@ -2611,20 +2628,6 @@
     "efimero": false,
     "cerrado": "2026-12-02"
    },
-   "fuentes/ba/sin-funciones/CCK": {
-    "desde": "2026-12-01",
-    "sev": "ERROR",
-    "titulo": "CCK: lleva 1 día sin ninguna función (traía ~5 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No…",
-    "efimero": false,
-    "cerrado": "2026-12-02"
-   },
-   "fuentes/ba/sin-funciones/CEA": {
-    "desde": "2026-12-01",
-    "sev": "AVISO",
-    "titulo": "CEA lleva 1 día sin ninguna función (traía ~3 por día); entra y sale del cero seguido, puede que no haya…",
-    "efimero": false,
-    "cerrado": "2026-12-03"
-   },
    "fuentes/ba/sin-funciones/Cine Cosmos": {
     "desde": "2026-12-10",
     "sev": "ERROR",
@@ -2687,6 +2690,13 @@
     "titulo": "Cines Callao está por debajo de lo habitual: 8 funciones de 1 película, contra ~30 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-11"
+   },
+   "fuentes/madrid/floja/Cines Ideal": {
+    "desde": "2026-12-10",
+    "sev": "AVISO",
+    "titulo": "Cines Ideal está por debajo de lo habitual: 112 funciones de 18 películas, contra ~296 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-14"
    },
    "fuentes/madrid/floja/Embajadores Glorieta": {
     "desde": "2026-12-09",
