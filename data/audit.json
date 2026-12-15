@@ -2034,12 +2034,6 @@
     "titulo": "CCK: no tiene ninguna función (traía ~2 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No es el…",
     "efimero": false
    },
-   "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
-    "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: lleva 4 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
-    "efimero": false
-   },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
     "desde": "2026-11-16",
     "sev": "ERROR",
@@ -2712,6 +2706,13 @@
     "desde": "2026-12-14",
     "sev": "AVISO",
     "titulo": "CEA no tiene ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya programado.",
+    "efimero": false,
+    "cerrado": "2026-12-15"
+   },
+   "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
+    "desde": "2026-12-15",
+    "sev": "ERROR",
+    "titulo": "Casa de la Lectura y la Escritura: lleva 4 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
     "efimero": false,
     "cerrado": "2026-12-15"
    },
