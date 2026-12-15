@@ -29835,8 +29835,8 @@
     "country": "",
     "year": null,
     "duration": null,
-    "sin_ficha": "varias se llaman así: Perfume (2001), Perfume: The Story of a Murderer (2006), Perfume (2018)",
-    "fecha": "2026-12-11",
+    "sin_ficha": "varias se llaman así: Perfume (2001), Perfume (2018), Perfume (1991)",
+    "fecha": "2026-12-15",
     "con_duracion": false,
     "desempate": ""
   },
@@ -32276,16 +32276,16 @@
     "duration": null
   },
   "el apartamento": {
-    "url": "",
-    "title_en": "El Apartamento",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null,
-    "sin_ficha": "varias se llaman así: The Apartment (2023), The Apartment (1960), Wicker Park (2004)",
-    "fecha": "2026-12-11",
-    "con_duracion": false,
-    "desempate": ""
+    "url": "https://letterboxd.com/film/el-apartamento/",
+    "title_en": "The Apartment",
+    "director": "Michael Kovich Jr.",
+    "country": "Paraguay",
+    "year": 2023,
+    "duration": 87,
+    "genre": "Terror",
+    "clase_titulo": "exacto",
+    "original_title": "El Apartamento",
+    "sin_hints": "título"
   },
   "ephemera": {
     "url": "https://letterboxd.com/film/ephemera-2026/",
@@ -32926,7 +32926,7 @@
     "country": "Argentina",
     "year": 2025,
     "duration": 94,
-    "genre": "",
+    "genre": "Drama",
     "clase_titulo": "exacto",
     "original_title": "Escritor",
     "sin_hints": "título y duración"
@@ -33265,14 +33265,13 @@
     "sin_hints": "el único estreno entre varias que se llaman así"
   },
   "caballo salvaje nueve": {
-    "url": "https://letterboxd.com/film/wild-horse-nine/",
-    "title_en": "Wild Horse Nine",
+    "url": "",
+    "title_en": "Caballo Salvaje Nueve",
     "director": "Martin McDonagh",
-    "country": "UK, USA",
+    "country": "United Kingdom, United States",
     "year": 2026,
     "duration": 117,
     "genre": "Comedia, Crimen",
-    "clase_titulo": "exacto",
     "title_es": "Caballo salvaje nueve",
     "original_title": "Wild Horse Nine",
     "sin_hints": "título"
@@ -34076,11 +34075,7 @@
     "director": "",
     "country": "",
     "year": null,
-    "duration": null,
-    "sin_ficha": "se llama así pero no dura 109 min: Hexed (2026, 103 min)",
-    "fecha": "2026-12-14",
-    "con_duracion": true,
-    "desempate": ""
+    "duration": null
   },
   "queercinemad: camp": {
     "url": "https://letterboxd.com/film/camp-2025/",
@@ -39556,14 +39551,13 @@
     "sin_hints": "título y duración"
   },
   "spider-man: un (nuevo) nuevo día": {
-    "url": "https://letterboxd.com/film/spider-man-brand-new-day/",
-    "title_en": "Spider-Man: Brand New Day",
+    "url": "",
+    "title_en": "Spider-man: Un (nuevo) nuevo día",
     "director": "Destin Daniel Cretton",
-    "country": "USA",
+    "country": "United States",
     "year": 2026,
     "duration": 145,
     "genre": "Ciencia ficción, Acción",
-    "clase_titulo": "exacto",
     "title_es": "Spider-Man: Un nuevo día",
     "original_title": "Spider-Man: Brand New Day",
     "sin_hints": "título"
@@ -43269,8 +43263,8 @@
     "country": "",
     "year": null,
     "duration": null,
-    "sin_ficha": "hay películas que se llaman así: Yendo (None); Going My Home (2012) sólo se le parece",
-    "fecha": "2026-12-14",
+    "sin_ficha": "ninguna película se llama así",
+    "fecha": "2026-12-15",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43299,15 +43293,12 @@
     "duration": null
   },
   "stalker": {
-    "url": "https://letterboxd.com/film/stalker/",
-    "title_en": "Stalker",
-    "director": "Andrei Tarkovsky",
-    "country": "USSR",
-    "year": 1979,
-    "duration": 162,
-    "genre": "Drama, Ciencia ficción",
-    "title_es": "Stalker",
-    "original_title": "Сталкер"
+    "url": "",
+    "title_en": "STALKER",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   },
   "el despertar del diablo 2": {
     "url": "https://letterboxd.com/film/the-hills-have-eyes-2/",
@@ -43687,5 +43678,289 @@
     "duration": 116,
     "genre": "Comedia, Thriller",
     "original_title": "La odisea de los giles"
+  },
+  "el último tiburón|1981": {
+    "url": "",
+    "title_en": "El último tiburón",
+    "director": "Enzo G. Castellari",
+    "country": "Italy, United States",
+    "year": 1981,
+    "duration": 88,
+    "genre": "Terror",
+    "title_es": "El último tiburón",
+    "original_title": "L'ultimo squalo"
+  },
+  "cuba y la noche|2026": {
+    "url": "",
+    "title_en": "Cuba y la noche",
+    "director": "Sergio Fernández Borrás",
+    "country": "Cuba, Spain",
+    "year": 2026,
+    "duration": 100,
+    "genre": "Documental",
+    "original_title": "Cuba y la Noche"
+  },
+  "tiburón|1975": {
+    "url": "https://letterboxd.com/film/jaws/",
+    "title_en": "Jaws",
+    "director": "Steven Spielberg",
+    "country": "USA",
+    "year": 1975,
+    "duration": 124,
+    "genre": "Aventura, Thriller",
+    "title_es": "Tiburón",
+    "original_title": "Jaws"
+  },
+  "mako, el tiburón de la muerte|1976": {
+    "url": "",
+    "title_en": "Mako, el tiburón de la muerte",
+    "director": "William Grefé",
+    "country": "United States",
+    "year": 1976,
+    "duration": 86,
+    "genre": "Terror, Thriller",
+    "title_es": "Mako, el tiburón de la muerte",
+    "original_title": "Mako: The Jaws of Death"
+  },
+  "los niños lobo|2012": {
+    "url": "",
+    "title_en": "Los niños lobo",
+    "director": "Mamoru Hosoda",
+    "country": "Japan",
+    "year": 2012,
+    "duration": 117,
+    "genre": "Animación, Familiar",
+    "title_es": "Los niños lobo",
+    "original_title": "おおかみこどもの雨と雪"
+  },
+  "¡tintorera!|1977": {
+    "url": "",
+    "title_en": "¡Tintorera!",
+    "director": "René Cardona Jr.",
+    "country": "Mexico, United Kingdom",
+    "year": 1977,
+    "duration": 85,
+    "genre": "Drama, Thriller",
+    "title_es": "¡Tintorera!",
+    "original_title": "Tintorera"
+  },
+  "infierno azul|2016": {
+    "url": "https://letterboxd.com/film/the-shallows/",
+    "title_en": "The Shallows",
+    "director": "Jaume Collet-Serra",
+    "country": "Australia, Spain",
+    "year": 2016,
+    "duration": 87,
+    "genre": "Terror, Thriller",
+    "title_es": "Infierno azul",
+    "original_title": "The Shallows"
+  },
+  "adiós al lenguaje": {
+    "url": "",
+    "title_en": "Adiós al lenguaje",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "ebullición|2025": {
+    "url": "",
+    "title_en": "Ebullición",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "plaza nueva a las diez|2025": {
+    "url": "https://letterboxd.com/film/plaza-nueva-a-las-diez/",
+    "title_en": "Plaza Nueva a las diez",
+    "director": "Carmen Tortosa",
+    "country": "Spain",
+    "year": 2025,
+    "duration": 60,
+    "genre": "Documental",
+    "original_title": "Plaza Nueva a las diez"
+  },
+  "diarios de ozu|2025": {
+    "url": "https://letterboxd.com/film/the-ozu-diaries/",
+    "title_en": "The Ozu Diaries",
+    "director": "Daniel Raim",
+    "country": "USA",
+    "year": 2025,
+    "duration": 140,
+    "genre": "Documental",
+    "original_title": "The Ozu Diaries"
+  },
+  "principios de verano|1951": {
+    "url": "",
+    "title_en": "Principios de verano",
+    "director": "Yasujirō Ozu",
+    "country": "Japan",
+    "year": 1951,
+    "duration": 125,
+    "genre": "Drama",
+    "title_es": "El comienzo del verano",
+    "original_title": "麦秋"
+  },
+  "la chica que saltaba a través del tiempo|2006": {
+    "url": "",
+    "title_en": "La chica que saltaba a través del tiempo",
+    "director": "Mamoru Hosoda",
+    "country": "Japan",
+    "year": 2006,
+    "duration": 98,
+    "genre": "Fantasía, Animación",
+    "title_es": "La chica que saltaba a través del tiempo",
+    "original_title": "時をかける少女"
+  },
+  "he nacido, pero…|1932": {
+    "url": "",
+    "title_en": "He nacido, pero…",
+    "director": "Yasujirō Ozu",
+    "country": "Japan",
+    "year": 1932,
+    "duration": 91,
+    "genre": "Comedia, Drama",
+    "title_es": "He nacido, pero...",
+    "original_title": "大人の見る繪本 生れてはみたけれど"
+  },
+  "historia de un vecindario|1947": {
+    "url": "",
+    "title_en": "Historia de un vecindario",
+    "director": "Yasujirō Ozu",
+    "country": "Japan",
+    "year": 1947,
+    "duration": 72,
+    "genre": "Drama, Comedia",
+    "title_es": "Historia de un vecindario (Memorias de un inquilino)",
+    "original_title": "長屋紳士録"
+  },
+  "shin chan: ¡los adultos contraatacan!|2001": {
+    "url": "",
+    "title_en": "Shin Chan: ¡Los adultos contraatacan!",
+    "director": "Keiichi Hara",
+    "country": "Japan",
+    "year": 2001,
+    "duration": 90,
+    "genre": "Animación, Comedia",
+    "title_es": "Shin Chan: Los adultos contraatacan",
+    "original_title": "クレヨンしんちゃん 嵐を呼ぶ モーレツ！オトナ帝国の逆襲"
+  },
+  "crepúsculo en tokio|1957": {
+    "url": "",
+    "title_en": "Crepúsculo en Tokio",
+    "director": "Yasujirō Ozu",
+    "country": "Japan",
+    "year": 1957,
+    "duration": 141,
+    "genre": "Drama",
+    "title_es": "Crepúsculo en Tokio",
+    "original_title": "東京暮色"
+  },
+  "tokio-ga|1985": {
+    "url": "https://letterboxd.com/film/tokyo-ga/",
+    "title_en": "Tokyo-Ga",
+    "director": "Wim Wenders",
+    "country": "Germany, USA",
+    "year": 1985,
+    "duration": 92,
+    "genre": "Documental",
+    "title_es": "Tokio-Ga",
+    "original_title": "Tokyo-Ga"
+  },
+  "cima proyecta: maría y los demás + el palacio de la luna": {
+    "url": "",
+    "title_en": "CIMA Proyecta: María y los demás + El palacio de la luna",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "a.k. (akira kurosawa)|1985": {
+    "url": "",
+    "title_en": "A.K. (Akira Kurosawa)",
+    "director": "Chris Marker",
+    "country": "France, Japan",
+    "year": 1985,
+    "duration": 75,
+    "genre": "Documental",
+    "title_es": "A. K. (Akira Kurosawa)",
+    "original_title": "A. K."
+  },
+  "doraemon y el misterio de las nubes|1992": {
+    "url": "",
+    "title_en": "Doraemon y el misterio de las nubes",
+    "director": "Tsutomu Shibayama",
+    "country": "Japan",
+    "year": 1992,
+    "duration": 98,
+    "genre": "Animación, Fantasía",
+    "title_es": "Doraemon y el misterio de las nubes",
+    "original_title": "映画ドラえもん のび太と雲の王国"
+  },
+  "desmadre en la granja": {
+    "url": "",
+    "title_en": "Desmadre en la granja",
+    "director": "Andy Serkis",
+    "country": "United Kingdom, Canada",
+    "year": 2026,
+    "duration": 95,
+    "genre": "Animación, Comedia",
+    "title_es": "Rebelión en la Granja",
+    "original_title": "Animal Farm"
+  },
+  "the doom generation": {
+    "url": "https://letterboxd.com/film/the-doom-generation/",
+    "title_en": "The Doom Generation",
+    "director": "Gregg Araki",
+    "country": "USA, France",
+    "year": 1995,
+    "duration": 84,
+    "genre": "Drama, Comedia",
+    "title_es": "Maldita generación",
+    "original_title": "The Doom Generation"
+  },
+  "noche de paz, noche de muerte 2|1987": {
+    "url": "",
+    "title_en": "NOCHE DE PAZ, NOCHE DE MUERTE 2",
+    "director": "Lee Harry",
+    "country": "United States",
+    "year": 1987,
+    "duration": 88,
+    "genre": "Comedia, Terror",
+    "title_es": "Noche de paz, noche de muerte II",
+    "original_title": "Silent Night, Deadly Night Part 2"
+  },
+  "no abrir hasta navidad|1984": {
+    "url": "",
+    "title_en": "NO ABRIR HASTA NAVIDAD",
+    "director": "Edmund Purdom",
+    "country": "United Kingdom",
+    "year": 1984,
+    "duration": 87,
+    "genre": "Thriller, Terror",
+    "title_es": "No abrir hasta Navidad",
+    "original_title": "Don't Open Till Christmas"
+  },
+  "la navidad de la familia garcia": {
+    "url": "https://letterboxd.com/film/la-navidad-de-la-familia-garcia/",
+    "title_en": "The García Family Christmas",
+    "director": "Samir Bitar, Pablo Bustos",
+    "country": "",
+    "year": 2026,
+    "duration": 70,
+    "genre": "Comedia, Familiar",
+    "original_title": "La Navidad de la familia García"
+  },
+  "¡que bello es vivir!": {
+    "url": "",
+    "title_en": "¡QUE BELLO ES VIVIR!",
+    "director": "Frank Capra",
+    "country": "United States",
+    "year": 1946,
+    "duration": 131,
+    "genre": "Drama, Familiar",
+    "title_es": "¡Qué bello es vivir!",
+    "original_title": "It's a Wonderful Life"
   }
 }
