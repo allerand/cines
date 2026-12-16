@@ -38476,7 +38476,7 @@
   },
   "hermanas": {
     "url": "",
-    "title_en": "HERMANAS",
+    "title_en": "Hermanas",
     "director": "Ione Hernández",
     "country": "Spain",
     "year": 2026,
@@ -43245,16 +43245,16 @@
     "original_title": "El agua nunca dolió"
   },
   "yendo": {
-    "url": "",
+    "url": "https://letterboxd.com/film/yendo/",
     "title_en": "Yendo",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null,
-    "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-16",
-    "con_duracion": false,
-    "desempate": ""
+    "director": "Ezequiel Tronconi",
+    "country": "Argentina, Spain",
+    "year": 2026,
+    "duration": 80,
+    "genre": "Drama, Comedia",
+    "clase_titulo": "exacto",
+    "original_title": "Yendo",
+    "sin_hints": "título"
   },
   "el abrazo verdadero/volver al abrazo": {
     "url": "",
@@ -43635,7 +43635,7 @@
     "country": "",
     "year": 2026,
     "duration": 90,
-    "genre": "",
+    "genre": "Música, Documental",
     "original_title": "Cecilia,  una luz de mañana",
     "clase_titulo": "exacto"
   },
@@ -43984,5 +43984,55 @@
     "title_es": "Dune: Parte tres",
     "original_title": "Dune: Part Three",
     "sin_hints": "título y duración"
+  },
+  "querido diario (caro diario)": {
+    "url": "",
+    "title_en": "Querido diario (Caro diario)",
+    "director": "Nanni Moretti",
+    "country": "Italy, France",
+    "year": 1993,
+    "duration": 101,
+    "genre": "Comedia, Drama",
+    "title_es": "Caro Diario (Querido diario)",
+    "original_title": "Caro diario"
+  },
+  "sucederá esta noche": {
+    "url": "",
+    "title_en": "Sucederá esta noche",
+    "director": "Nanni Moretti",
+    "country": "Italy, Spain",
+    "year": 2026,
+    "duration": 103,
+    "genre": "Drama, Romance",
+    "title_es": "Sucederá esta noche",
+    "original_title": "Succederà questa notte"
+  },
+  "the holiday|2006": {
+    "url": "https://letterboxd.com/film/the-holiday/",
+    "title_en": "The Holiday",
+    "director": "Nancy Meyers",
+    "country": "USA",
+    "year": 2006,
+    "duration": 136,
+    "genre": "Comedia, Romance",
+    "clase_titulo": "exacto",
+    "title_es": "The Holiday (Vacaciones)",
+    "original_title": "The Holiday"
+  },
+  "el expreso polar (2004, doblada)": {
+    "url": "",
+    "title_en": "El Expreso Polar (2004, Doblada)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el grinch (2000, doblada)": {
+    "url": "",
+    "title_en": "El Grinch (2000, Doblada)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
