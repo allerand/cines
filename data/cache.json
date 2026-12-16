@@ -37693,11 +37693,7 @@
     "director": "",
     "country": "",
     "year": null,
-    "duration": null,
-    "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-12",
-    "con_duracion": true,
-    "desempate": ""
+    "duration": null
   },
   "happy together|1997": {
     "url": "https://letterboxd.com/film/happy-together-1997/",
@@ -38480,7 +38476,7 @@
   },
   "hermanas": {
     "url": "",
-    "title_en": "Hermanas",
+    "title_en": "HERMANAS",
     "director": "Ione Hernández",
     "country": "Spain",
     "year": 2026,
@@ -39552,15 +39548,11 @@
   },
   "spider-man: un (nuevo) nuevo día": {
     "url": "",
-    "title_en": "Spider-man: Un (nuevo) nuevo día",
-    "director": "Destin Daniel Cretton",
-    "country": "United States",
-    "year": 2026,
-    "duration": 145,
-    "genre": "Ciencia ficción, Acción",
-    "title_es": "Spider-Man: Un nuevo día",
-    "original_title": "Spider-Man: Brand New Day",
-    "sin_hints": "título"
+    "title_en": "SPIDER-MAN: UN (NUEVO) NUEVO DÍA",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   },
   "reestreno - duna (2021)|2021": {
     "url": "",
@@ -42677,11 +42669,7 @@
     "director": "",
     "country": "",
     "year": null,
-    "duration": null,
-    "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-12",
-    "con_duracion": true,
-    "desempate": ""
+    "duration": null
   },
   "volver a soñar: big fish": {
     "url": "",
@@ -43264,7 +43252,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-15",
+    "fecha": "2026-12-16",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43962,5 +43950,39 @@
     "genre": "Drama, Familiar",
     "title_es": "¡Qué bello es vivir!",
     "original_title": "It's a Wonderful Life"
+  },
+  "talento para matar": {
+    "url": "",
+    "title_en": "TALENTO PARA MATAR",
+    "director": "Anton Corbijn",
+    "country": "Australia, Ireland",
+    "year": 2026,
+    "duration": 106,
+    "genre": "Thriller, Drama",
+    "title_es": "Talento para matar",
+    "original_title": "A Talent for Murder"
+  },
+  "bad santa|2003": {
+    "url": "https://letterboxd.com/film/bad-santa/",
+    "title_en": "Bad Santa",
+    "director": "Terry Zwigoff",
+    "country": "USA, Germany",
+    "year": 2003,
+    "duration": 92,
+    "genre": "Drama, Crimen",
+    "title_es": "Un santa no tan santo",
+    "original_title": "Bad Santa"
+  },
+  "duna - parte tres": {
+    "url": "",
+    "title_en": "DUNA - PARTE TRES",
+    "director": "Denis Villeneuve",
+    "country": "United States, United Arab Emirates",
+    "year": 2026,
+    "duration": 151,
+    "genre": "Ciencia ficción, Aventura",
+    "title_es": "Dune: Parte tres",
+    "original_title": "Dune: Part Three",
+    "sin_hints": "título y duración"
   }
 }
