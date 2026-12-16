@@ -1842,10 +1842,10 @@
     "titulo": "Amorina: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por…",
     "efimero": false
    },
-   "categorias/madrid/ciclo-escrito-distinto/-": {
-    "desde": "2026-11-28",
+   "categorias/madrid/director-relleno/-": {
+    "desde": "2026-11-16",
     "sev": "AVISO",
-    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la…",
+    "titulo": "Directores de relleno («Desconocido», «Varios») (2 casos) en Cineteca Madrid (2). Mejor vacío. Por…",
     "efimero": false
    },
    "categorias/madrid/titulo-con-ciclo/Embajadores Glorieta": {
@@ -1926,16 +1926,16 @@
     "titulo": "Cineteca Madrid: el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de…",
     "efimero": false
    },
+   "frescura/-/workflow-fallando/Post to Instagram": {
+    "desde": "2026-12-11",
+    "sev": "ERROR",
+    "titulo": "Post to Instagram: su última corrida falló (el 16/12); en la semana fallaron 3 de 35. Mirala en Actions.",
+    "efimero": false
+   },
    "frescura/-/workflow-fallas/Post pieza to Instagram": {
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Post pieza to Instagram (workflow): fallaron 1 de 35 corridas de la semana, la última el 9/12.",
-    "efimero": false
-   },
-   "frescura/-/workflow-fallas/Post to Instagram": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Post to Instagram (workflow): fallaron 2 de 34 corridas de la semana, la última el 14/12.",
     "efimero": false
    },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
@@ -1962,16 +1962,22 @@
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false
    },
-   "fuentes/ba/floja/Cine Gaumont": {
-    "desde": "2026-12-09",
+   "fuentes/ba/floja/Cine Cosmos": {
+    "desde": "2026-11-18",
     "sev": "AVISO",
-    "titulo": "Cine Gaumont está por debajo de lo habitual: 23 funciones de 13 películas, contra ~64 de siempre.",
+    "titulo": "Cine Cosmos está por debajo de lo habitual: 8 funciones de 7 películas, contra ~30 de siempre.",
     "efimero": false
    },
    "fuentes/ba/horizonte/-": {
     "desde": "2026-11-17",
     "sev": "AVISO",
     "titulo": "Se quedan sin programación entre hoy y mañana: Museo del Cine (hasta el 6/12; suele tener ~5 días por…",
+    "efimero": false
+   },
+   "fuentes/ba/rancio/Cines Pixel": {
+    "desde": "2026-12-10",
+    "sev": "ERROR",
+    "titulo": "Cines Pixel: sólo 2 película(s) distinta(s) en 70 funciones. Una sala de cadena nunca tiene tan poco: se está…",
     "efimero": false
    },
    "fuentes/ba/rancio/Multiplex Belgrano": {
@@ -2058,16 +2064,28 @@
     "titulo": "Cines Ideal: publica 318 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
     "efimero": false
    },
-   "fuentes/madrid/floja/Cines Princesa": {
-    "desde": "2026-12-15",
+   "fuentes/madrid/floja/Golem Madrid": {
+    "desde": "2026-12-02",
     "sev": "AVISO",
-    "titulo": "Cines Princesa está por debajo de lo habitual: 83 funciones de 26 películas, contra ~238 de siempre.",
+    "titulo": "Golem Madrid está por debajo de lo habitual: 33 funciones de 8 películas, contra ~83 de siempre.",
+    "efimero": false
+   },
+   "fuentes/madrid/floja/Renoir Retiro": {
+    "desde": "2026-12-09",
+    "sev": "AVISO",
+    "titulo": "Renoir Retiro está por debajo de lo habitual: 32 funciones de 6 películas, contra ~88 de siempre.",
+    "efimero": false
+   },
+   "fuentes/madrid/horizonte/-": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Renoir Retiro (hasta el 17/12; suele tener ~5 días por…",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
     "desde": "2026-12-13",
-    "sev": "AVISO",
-    "titulo": "Museo Reina Sofía no tiene ninguna función (traía ~4 por día); entra y sale del cero seguido, puede que no…",
+    "sev": "ERROR",
+    "titulo": "Museo Reina Sofía: lleva 4 días sin ninguna función (traía ~4 por día). Revisá su scraper.",
     "efimero": false
    }
   },
@@ -2177,6 +2195,13 @@
     "efimero": false,
     "cerrado": "2026-12-02"
    },
+   "categorias/madrid/ciclo-escrito-distinto/-": {
+    "desde": "2026-11-28",
+    "sev": "AVISO",
+    "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la…",
+    "efimero": false,
+    "cerrado": "2026-12-16"
+   },
    "categorias/madrid/director-con-de/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2190,13 +2215,6 @@
     "titulo": "Directores con años o duraciones adentro (1 caso) en Cine Doré. El scraper leyó la ficha entera. Por…",
     "efimero": false,
     "cerrado": "2026-11-28"
-   },
-   "categorias/madrid/director-relleno/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Directores de relleno («Desconocido», «Varios») (2 casos) en Cineteca Madrid (2). Mejor vacío. Por…",
-    "efimero": false,
-    "cerrado": "2026-12-14"
    },
    "categorias/madrid/titulo-con-ciclo/Cine Estudio": {
     "desde": "2026-11-16",
@@ -2429,13 +2447,6 @@
     "efimero": false,
     "cerrado": "2026-11-19"
    },
-   "fichas/ba/titulo-todo-en-mayusculas/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Título todo en mayúsculas: Atlas Caballito ×2. Ejemplo (Atlas Caballito): 'C.Y.N.D.'",
-    "efimero": false,
-    "cerrado": "2026-11-17"
-   },
    "fichas/madrid/director-que-no-es-un-nombre/-": {
     "desde": "2026-12-04",
     "sev": "AVISO",
@@ -2464,12 +2475,12 @@
     "efimero": false,
     "cerrado": "2026-12-14"
    },
-   "frescura/-/workflow-fallando/Post to Instagram": {
-    "desde": "2026-12-11",
-    "sev": "ERROR",
-    "titulo": "Post to Instagram: su última corrida falló (el 14/12); en la semana fallaron 2 de 35. Mirala en Actions.",
+   "frescura/-/workflow-fallas/Post to Instagram": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Post to Instagram (workflow): fallaron 2 de 34 corridas de la semana, la última el 14/12.",
     "efimero": false,
-    "cerrado": "2026-12-15"
+    "cerrado": "2026-12-16"
    },
    "frescura/-/workflow-fallas/Scrape cartelera (sin postear a IG)": {
     "desde": "2026-12-04",
@@ -2576,12 +2587,12 @@
     "efimero": false,
     "cerrado": "2026-11-27"
    },
-   "fuentes/ba/floja/Cine Cosmos": {
-    "desde": "2026-11-18",
+   "fuentes/ba/floja/Cine Gaumont": {
+    "desde": "2026-12-09",
     "sev": "AVISO",
-    "titulo": "Cine Cosmos está por debajo de lo habitual: 7 funciones de 7 películas, contra ~28 de siempre.",
+    "titulo": "Cine Gaumont está por debajo de lo habitual: 23 funciones de 13 películas, contra ~64 de siempre.",
     "efimero": false,
-    "cerrado": "2026-12-10"
+    "cerrado": "2026-12-16"
    },
    "fuentes/ba/floja/Cine Lorca": {
     "desde": "2026-11-18",
@@ -2659,13 +2670,6 @@
     "titulo": "Centro Cultural Borges: su fuente contestó 4 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
     "efimero": false,
     "cerrado": "2026-12-08"
-   },
-   "fuentes/ba/rancio/Cines Pixel": {
-    "desde": "2026-12-10",
-    "sev": "ERROR",
-    "titulo": "Cines Pixel: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
-    "efimero": false,
-    "cerrado": "2026-12-11"
    },
    "fuentes/ba/scraper-avisa/Casa del Bicentenario": {
     "desde": "2026-11-16",
@@ -2786,6 +2790,13 @@
     "efimero": false,
     "cerrado": "2026-12-14"
    },
+   "fuentes/madrid/floja/Cines Princesa": {
+    "desde": "2026-12-15",
+    "sev": "AVISO",
+    "titulo": "Cines Princesa está por debajo de lo habitual: 83 funciones de 26 películas, contra ~238 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-16"
+   },
    "fuentes/madrid/floja/Embajadores Glorieta": {
     "desde": "2026-12-09",
     "sev": "AVISO",
@@ -2793,24 +2804,10 @@
     "efimero": false,
     "cerrado": "2026-12-10"
    },
-   "fuentes/madrid/floja/Golem Madrid": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Golem Madrid está por debajo de lo habitual: 34 funciones de 10 películas, contra ~102 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-12-11"
-   },
    "fuentes/madrid/floja/Renoir Plaza de España": {
     "desde": "2026-12-09",
     "sev": "AVISO",
     "titulo": "Renoir Plaza de España está por debajo de lo habitual: 40 funciones de 6 películas, contra ~130 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-12-10"
-   },
-   "fuentes/madrid/floja/Renoir Retiro": {
-    "desde": "2026-12-09",
-    "sev": "AVISO",
-    "titulo": "Renoir Retiro está por debajo de lo habitual: 32 funciones de 5 películas, contra ~95 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-10"
    },
@@ -2820,13 +2817,6 @@
     "titulo": "Cines Ideal: su fuente contestó 2 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
     "efimero": false,
     "cerrado": "2026-11-27"
-   },
-   "fuentes/madrid/horizonte/-": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Renoir Plaza de España (hasta el 10/12; suele tener ~5 días…",
-    "efimero": false,
-    "cerrado": "2026-12-13"
    },
    "fuentes/madrid/sin-funciones/Cines Princesa": {
     "desde": "2026-11-16",
