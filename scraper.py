@@ -10181,7 +10181,9 @@ def aplicar_festivales(screenings: list, data: Optional[dict] = None) -> tuple[l
     las 15, cuando la guía la da el 1/10 (el 30 a esa hora la sala está con
     Imperium, de 176'). Y Cacodelphia suele pegarle el festival al título.
     Lo que la sala programa por fuera del festival, en otro horario y con
-    otra película, queda.
+    otra película, queda. Y el link de compra de lo que se va pasa a la
+    función de la grilla que no tenía (mismo horario, o misma película ese
+    día).
     """
     data = _load_manual() if data is None else data
     festivales = data.get("festivales", [])
@@ -10204,22 +10206,61 @@ def aplicar_festivales(screenings: list, data: Optional[dict] = None) -> tuple[l
                        {(m["cine"], m["fecha"], m["hora"]) for m in grilla},
                        {(m["cine"], m["title"], m["fecha"], m["hora"], m["ciclo"]) for m in grilla}))
 
-    def afuera(s) -> bool:
-        cine, fecha = campo(s, "cine", "cine"), campo(s, "fecha", "fecha")
-        hora, title = campo(s, "hora", "hora"), campo(s, "title", "title_es")
+    def clave(s) -> tuple:
+        return (campo(s, "cine", "cine"), campo(s, "title", "title_es"),
+                campo(s, "fecha", "fecha"), campo(s, "hora", "hora"), campo(s, "ciclo", "ciclo"))
+
+    def afuera(s) -> str:
+        """"" si queda; "horario" o "pelicula" según por qué se va."""
+        cine, title, fecha, hora, ciclo = clave(s)
         for fest, titulos, slots, propias in reglas:
             if cine not in fest["cines"] or not (fest["desde"] <= fecha <= fest["hasta"]):
                 continue
-            if (cine, title, fecha, hora, campo(s, "ciclo", "ciclo")) in propias:
-                return False
+            if (cine, title, fecha, hora, ciclo) in propias:
+                return ""
             if (cine, fecha, hora) in slots:
-                return True
+                return "horario"
             t = titulo_norm(title)
             if any(misma_pelicula(t, p) for p in titulos.get(cine, [])):
-                return True
-        return False
+                return "pelicula"
+        return ""
 
-    quedan = [s for s in screenings if not afuera(s)]
+    # Las funciones de la grilla que vinieron en la lista, por sala y día.
+    de_la_grilla: dict[tuple, list] = {}
+    for s in screenings:
+        k = clave(s)
+        if any(k in propias for _, _, _, propias in reglas):
+            de_la_grilla.setdefault((k[0], k[2]), []).append(s)
+
+    def poner_link(s, link: str) -> None:
+        if hasattr(s, "ticket_url"):
+            s.ticket_url = link
+        else:
+            s["ticket_url"] = link
+
+    quedan = []
+    for s in screenings:
+        motivo = afuera(s)
+        if not motivo:
+            quedan.append(s)
+            continue
+        # La grilla se carga antes de que las salas abran la venta (MADO, en
+        # diciembre para enero): si la sala publica la misma función con su
+        # link y la de la grilla no lo tiene, se lo pasa. A todas las de ese
+        # horario, que en una función doble es la misma entrada.
+        link = campo(s, "ticket_url", "ticket_url")
+        if not link:
+            continue
+        cine, title, fecha, hora, _ = clave(s)
+        t = titulo_norm(title)
+        for m in de_la_grilla.get((cine, fecha), []):
+            if campo(m, "ticket_url", "ticket_url"):
+                continue
+            if motivo == "horario":
+                if campo(m, "hora", "hora") == hora:
+                    poner_link(m, link)
+            elif misma_pelicula(t, titulo_norm(campo(m, "title", "title_es"))):
+                poner_link(m, link)
     return quedan, len(screenings) - len(quedan)
 
 

@@ -5171,6 +5171,339 @@
       "cine": "Museo del Cine", "title": "Güemes, la tierra en armas", "fecha": "2026-12-06", "hora": "18:00",
       "director": "Leopoldo Torre Nilsson", "country": "Argentina", "duration": 140,
       "ciclo": "Semana de Cine Latinoamericano - Copia en 35 mm", "ticket_url": ""
+    },
+    {
+      "_ciclo": "MADO 2027, Más allá del olvido: 3.ª Semana del Cine Recuperado (14 al 24/1/2027). Del PDF de la programación que la Fundación MADO le pasó a Mateo por Drive el 16/12/2026. Afuera las dos charlas del Museo del Cine: Conversación con Eddie Muller (16/1, 15 h) y Mesa: En busca de Arauco Radal (23/1, 14 h). Los programas sin lista de películas van como una fila con el nombre del programa y sin director.",
+      "cine": "MALBA", "title": "Ciudad de María", "fecha": "2027-01-14", "hora": "18:00",
+      "director": "Enrique Bellande", "country": "Argentina", "year": 2001, "duration": 86,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Los demonios", "fecha": "2027-01-14", "hora": "20:00",
+      "director": "Ken Russell", "country": "Reino Unido", "year": 1971, "duration": 114, "original_title": "The Devils",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "La fuerza del mal", "fecha": "2027-01-14", "hora": "22:30",
+      "director": "Abraham Polonsky", "country": "Estados Unidos", "year": 1949, "duration": 76, "original_title": "Force of Evil",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Bajo dos banderas", "fecha": "2027-01-15", "hora": "15:00",
+      "country": "Argentina, Uruguay", "duration": 64,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Función doble con Los mensú",
+      "_director": "El programa de MADO dice Sebastián Ayerra; el catálogo del BAFICI 2010 y Letterboxd, Sebastián Lingiardi.",
+      "cine": "Museo del Cine", "title": "Las pistas—Lanhoyij—Nmitaxanaxac", "fecha": "2027-01-15", "hora": "17:00",
+      "director": "Sebastián Lingiardi", "country": "Argentina", "year": 2010, "duration": 50,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Los mensú", "fecha": "2027-01-15", "hora": "17:00",
+      "director": "Augusto Daniel Pasquet", "country": "Argentina", "year": 1986, "duration": 19,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Sofía y la educación sexual", "fecha": "2027-01-15", "hora": "18:00",
+      "director": "Eduardo Geada", "country": "Portugal", "year": 1974, "duration": 101, "original_title": "Sofia e a Educação Sexual",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Ciudadano peligroso – Vida y época de Abraham Polonsky", "fecha": "2027-01-15", "hora": "20:00",
+      "director": "Steven C. Smith", "country": "Estados Unidos", "year": 2026, "duration": 111, "original_title": "Dangerous Citizen – The Life and Times of Abraham Polonsky",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "The Argyle Secrets", "fecha": "2027-01-15", "hora": "22:15",
+      "director": "Cy Endfield", "country": "Estados Unidos", "year": 1948, "duration": 64,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "La mujer de todos", "fecha": "2027-01-15", "hora": "24:00",
+      "director": "Rogério Sganzerla", "country": "Brasil", "year": 1969, "duration": 93, "original_title": "A Mulher de Todos",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Taller de Cine Minero. Un cine a ras de tierra. Programa 1", "fecha": "2027-01-16", "hora": "16:00",
+      "country": "Bolivia", "duration": 78,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo Moderno", "title": "Programa Horacio Vallereggio", "fecha": "2027-01-16", "hora": "18:00",
+      "director": "Horacio Vallereggio", "country": "Argentina", "duration": 45,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Iracema, una transa amazónica", "fecha": "2027-01-16", "hora": "18:00",
+      "director": "Jorge Bodanzky y Orlando Senna", "country": "Brasil, Alemania Occidental", "year": 1975, "duration": 96, "original_title": "Iracema, uma transa amazônica",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Óxido de hierro – Rescates del IDAC", "fecha": "2027-01-16", "hora": "18:00",
+      "country": "Argentina", "duration": 79,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "La bestia humana", "fecha": "2027-01-16", "hora": "20:00",
+      "director": "Daniel Tinayre", "country": "Argentina", "year": 1957, "duration": 110,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Cine Helios", "title": "La bestia humana", "fecha": "2027-01-16", "hora": "20:00",
+      "director": "Daniel Tinayre", "country": "Argentina", "year": 1957, "duration": 110,
+      "ciclo": "Festival MADO", "ticket_url": "https://cinehelios.adro.studio/pelicula/45/a254651b0ee23ed868b41b0e1b445c40"
+    },
+    {
+      "cine": "MALBA", "title": "Muchacha con jacintos", "fecha": "2027-01-16", "hora": "22:15",
+      "director": "Hasse Ekman", "country": "Suecia", "year": 1950, "duration": 90, "original_title": "Flicka och hyacinter",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Asesinatos anunciados", "fecha": "2027-01-16", "hora": "24:00",
+      "director": "Rufus Butler Seder", "country": "Estados Unidos", "year": 1984, "duration": 93, "original_title": "Screamplay",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Taller de Cine Minero. Un cine a ras de tierra. Programa 2", "fecha": "2027-01-17", "hora": "17:00",
+      "country": "Bolivia", "duration": 80,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo Moderno", "title": "Programa Sinde Filipe", "fecha": "2027-01-17", "hora": "17:00",
+      "director": "Sinde Filipe", "country": "Portugal", "duration": 81,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Función doble con Animaciones del Grupo Sur",
+      "cine": "Museo del Cine", "title": "Programa Len Lye", "fecha": "2027-01-17", "hora": "19:00",
+      "director": "Len Lye", "country": "Nueva Zelanda", "duration": 25,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Animaciones del Grupo Sur", "fecha": "2027-01-17", "hora": "19:00",
+      "country": "Nicaragua, México", "duration": 35,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Copacabana mon amour", "fecha": "2027-01-18", "hora": "15:00",
+      "director": "Rogério Sganzerla", "country": "Brasil", "year": 1970, "duration": 78,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Senda sin culpa (A media luz)", "fecha": "2027-01-18", "hora": "17:00",
+      "director": "Antonio Momplet", "country": "México", "year": 1947, "duration": 97,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Los demonios", "fecha": "2027-01-18", "hora": "21:00",
+      "director": "Ken Russell", "country": "Reino Unido", "year": 1971, "duration": 114, "original_title": "The Devils",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "En alas de papel", "fecha": "2027-01-18", "hora": "23:30",
+      "director": "Matjaž Klopčič", "country": "Yugoslavia", "year": 1967, "duration": 81, "original_title": "Na papirnatih avionih",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Universidad del Cine", "title": "TeVerdad Orfila", "fecha": "2027-01-19", "hora": "17:00",
+      "director": "Manuel Antin", "country": "Argentina", "year": 1967, "duration": 75,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Hasta Trilce", "title": "Filomena Marturano", "fecha": "2027-01-19", "hora": "19:00",
+      "director": "Luis Mottura", "country": "Argentina", "year": 1950, "duration": 85,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Hasta Trilce", "title": "Casamiento en Buenos Aires", "fecha": "2027-01-19", "hora": "21:00",
+      "director": "Manuel Romero", "country": "Argentina", "year": 1940, "duration": 87,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Turbión", "fecha": "2027-01-20", "hora": "15:00",
+      "director": "Antonio Momplet", "country": "Argentina", "year": 1938, "duration": 90,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Hollywood Studios", "fecha": "2027-01-20", "hora": "17:00",
+      "director": "Arthur Rogge", "country": "Brasil", "year": 1930, "duration": 47,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Los desesperados", "fecha": "2027-01-20", "hora": "21:00",
+      "director": "Miklós Jancsó", "country": "Hungría", "year": 1965, "duration": 87, "original_title": "Szegénylegények",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Del sábado al domingo", "fecha": "2027-01-20", "hora": "23:00",
+      "director": "Gustav Machatý", "country": "República Checa", "year": 1931, "duration": 69, "original_title": "Ze soboty na neděli",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Los ojos azules de Yonta", "fecha": "2027-01-21", "hora": "15:00",
+      "director": "Flora Gomes", "country": "Guinea-Bissau", "year": 1992, "duration": 98, "original_title": "Udju Azul di Yonta",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "La mesa llena: films de la Filmoteca Narcisa Hirsch", "fecha": "2027-01-21", "hora": "17:00",
+      "country": "Argentina", "duration": 61,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "El cine de las escuelas de cine", "fecha": "2027-01-21", "hora": "19:00",
+      "country": "Argentina", "duration": 110,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Athens, Ga. – Inside/Out", "fecha": "2027-01-21", "hora": "21:00",
+      "director": "Tony Gayton", "country": "Estados Unidos", "year": 1987, "duration": 82,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "El trueno entre las hojas", "fecha": "2027-01-21", "hora": "23:00",
+      "director": "Armando Bó", "country": "Argentina", "year": 1958, "duration": 95,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Una tarde en UNCIPAR", "fecha": "2027-01-22", "hora": "14:00",
+      "country": "Argentina", "duration": 60,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Hay unos tipos abajo", "fecha": "2027-01-22", "hora": "16:30",
+      "director": "Rafael Filippelli y Emilio Alfaro", "country": "Argentina", "year": 1985, "duration": 92,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Pasión lejana", "fecha": "2027-01-22", "hora": "18:00",
+      "director": "Jesús Garay", "country": "España", "year": 1986, "duration": 98,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Cine York", "title": "La bestia humana", "fecha": "2027-01-22", "hora": "18:30",
+      "director": "Daniel Tinayre", "country": "Argentina", "year": 1957, "duration": 110,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Un casco allá, un casco acá", "fecha": "2027-01-22", "hora": "20:00",
+      "director": "Věra Chytilová", "country": "Checoslovaquia", "year": 1988, "duration": 134, "original_title": "Kopytem sem, kopytem tam",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Arthaus", "title": "Buster and Billie", "fecha": "2027-01-22", "hora": "20:00",
+      "director": "Daniel Petrie", "country": "Estados Unidos", "year": 1974, "duration": 100,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Cine York", "title": "Documentales musicales de la Universidad de Yale", "fecha": "2027-01-22", "hora": "20:30",
+      "duration": 83,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "La buena vida", "fecha": "2027-01-22", "hora": "22:30",
+      "director": "René Mugica", "country": "Argentina", "year": 1966, "duration": 85,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Espantapájaros en un huerto de pepinos", "fecha": "2027-01-22", "hora": "24:00",
+      "director": "Robert J. Kaplan", "country": "Estados Unidos", "year": 1972, "duration": 82, "original_title": "Scarecrow in a Garden of Cucumbers",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Función doble con El barrilete",
+      "cine": "Museo del Cine", "title": "Un instante cualquiera: animación peruana", "fecha": "2027-01-23", "hora": "16:00",
+      "country": "Perú", "duration": 73,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "El barrilete", "fecha": "2027-01-23", "hora": "16:00",
+      "director": "Dino Minitti", "country": "Argentina", "year": 1958, "duration": 11,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Cien años de Sergio Bravo", "fecha": "2027-01-23", "hora": "18:00",
+      "director": "Sergio Bravo", "country": "Chile", "duration": 60,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Con música en vivo",
+      "cine": "MALBA", "title": "El cine en casa: Edison Home Kinetoscope", "fecha": "2027-01-23", "hora": "18:00",
+      "duration": 60,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Con música en vivo",
+      "cine": "MALBA", "title": "Pasiones trágicas", "fecha": "2027-01-23", "hora": "19:30",
+      "director": "Michel Carré y René Le Somptier", "country": "Francia", "year": 1923, "duration": 85, "original_title": "La bête traquée",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_director": "El programa de MADO dice \"Germán Celestino y Monti y Claudio Santisteban\"; Letterboxd, Germán Monti y Claudio Santisteban.",
+      "cine": "Arthaus", "title": "Nuevediario", "fecha": "2027-01-23", "hora": "19:30",
+      "director": "Germán Monti y Claudio Santisteban", "country": "Argentina", "year": 2027, "duration": 77,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_hora": "La boletería del Helios la tiene a las 21, pero su propia descripción dice \"SÁBADO 23/01 - 20.00 HS\", igual que el programa.",
+      "cine": "Cine Helios", "title": "La buena vida", "fecha": "2027-01-23", "hora": "20:00",
+      "director": "René Mugica", "country": "Argentina", "year": 1966, "duration": 85,
+      "ciclo": "Festival MADO", "ticket_url": "https://cinehelios.adro.studio/pelicula/45/997ea8ba2c4eba96792951b6bdaf6cb0"
+    },
+    {
+      "cine": "Cine York", "title": "Ciudadano peligroso – Vida y época de Abraham Polonsky", "fecha": "2027-01-23", "hora": "20:30",
+      "director": "Steven C. Smith", "country": "Estados Unidos", "year": 2026, "duration": 111, "original_title": "Dangerous Citizen – The Life and Times of Abraham Polonsky",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Con música en vivo",
+      "cine": "MALBA", "title": "Esposas imprudentes", "fecha": "2027-01-23", "hora": "21:30",
+      "director": "Erich von Stroheim", "country": "Estados Unidos", "year": 1922, "duration": 147, "original_title": "Foolish Wives",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Función doble con La Facultad de Química Industrial e Ingeniería de Santa Fe",
+      "cine": "Museo del Cine", "title": "El corazón de los andes", "fecha": "2027-01-24", "hora": "16:00",
+      "director": "Renée Oro", "country": "Chile", "year": 1925, "duration": 13,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_director": "El programa dice \"producción de Federico Valle\", sin director.",
+      "cine": "Museo del Cine", "title": "La Facultad de Química Industrial e Ingeniería de Santa Fe", "fecha": "2027-01-24", "hora": "16:00",
+      "country": "Argentina", "year": 1928, "duration": 30,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Museo del Cine", "title": "Paseos sin rumbo entre géneros: fotografía y cine de vanguardia checos", "fecha": "2027-01-24", "hora": "18:00",
+      "country": "República Checa", "duration": 59,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Wildwood, NJ", "fecha": "2027-01-24", "hora": "18:00",
+      "director": "Ruth Leitman y Carol Weaks Cassidy", "country": "Estados Unidos", "year": 1994, "duration": 59,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "El topo", "fecha": "2027-01-24", "hora": "20:00",
+      "director": "Ildikó Enyedi", "country": "Hungría", "year": 1985, "duration": 74, "original_title": "Vakond",
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "Arthaus", "title": "El amor (primera parte)", "fecha": "2027-01-24", "hora": "20:00",
+      "director": "Alejandro Fadel, Martín Mauregui, Santiago Mitre y Juan Schnitman", "country": "Argentina", "year": 2004, "duration": 102,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "_programa": "Función doble con Amanecer, con música en vivo",
+      "cine": "MALBA", "title": "¡Un Chaplin criollo!", "fecha": "2027-01-24", "hora": "22:00",
+      "director": "Oscar Sagarra y Estanislao Leski", "country": "Argentina", "duration": 6,
+      "ciclo": "Festival MADO", "ticket_url": ""
+    },
+    {
+      "cine": "MALBA", "title": "Amanecer", "fecha": "2027-01-24", "hora": "22:00",
+      "director": "F. W. Murnau", "country": "Estados Unidos", "year": 1927, "duration": 95, "original_title": "Sunrise: A Song of Two Humans",
+      "ciclo": "Festival MADO", "ticket_url": ""
     }
   ],
 
@@ -5319,6 +5652,12 @@
       "ciclo": "Semana de Cine Latinoamericano",
       "desde": "2026-12-02", "hasta": "2026-12-06",
       "cines": ["Cacodelphia", "Cineclub Florida", "Arthaus", "Museo del Cine"]
+    },
+    {
+      "_por_que": "MADO: en sus ocho sedes y durante la semana manda la grilla de arriba. El Cine Helios ya publica sus dos funciones con \"- Mado Enero 2027\" pegado al título, dentro del Cine INCAA, y La buena vida del 23 a las 21, cuando su propia descripción y el programa dicen 20. El MALBA, el York, Arthaus y Hasta Trilce todavía no publican nada (16/12/2026): cuando lo hagan, su función se va y su link de compra pasa a la de la grilla (aplicar_festivales).",
+      "ciclo": "Festival MADO",
+      "desde": "2027-01-14", "hasta": "2027-01-24",
+      "cines": ["MALBA", "Museo del Cine", "Arthaus", "Cine York", "Museo Moderno", "Universidad del Cine", "Hasta Trilce", "Cine Helios"]
     }
   ]
 }

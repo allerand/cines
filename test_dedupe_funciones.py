@@ -210,6 +210,54 @@ quedan, n = aplicar_festivales(
       "hora": "21:00", "ciclo": ""}], GRILLA)
 ok("también sobre la cartelera publicada", (len(quedan), n), (0, 1))
 
+# La grilla se carga antes de que la sala abra la venta (MADO, enero de 2027):
+# lo que la sala publica se va, pero su link pasa a la función de la grilla.
+print("\nEl link de compra de la sala pasa a la grilla")
+
+
+def con_link(s, link):
+    s.ticket_url = link
+    return s
+
+
+grilla = [manual(m) for m in GRILLA["screenings"] if m["ciclo"].startswith("FICUBA - ")]
+quedan, _ = aplicar_festivales(
+    grilla + [con_link(sala("Cine Cosmos", "Cortos UBA", "2026-10-04", "16:00"), "https://cosmos/cortos")],
+    GRILLA)
+ok("mismo horario, otro título: el link va a todas las filas del programa",
+   sorted((s.title, s.ticket_url) for s in quedan if s.fecha == "2026-10-04"),
+   [("El último Turf", "https://cosmos/cortos"), ("La hora de la siesta", "https://cosmos/cortos")])
+
+grilla = [manual(m) for m in GRILLA["screenings"] if m["ciclo"].startswith("FICUBA - ")]
+quedan, _ = aplicar_festivales(
+    grilla + [con_link(sala("Sala Lugones", "La hija cóndor", "2026-10-01", "18:00", CTBA), "https://ctba/condor")],
+    GRILLA)
+ok("misma película el mismo día, en otro horario: también",
+   [s.ticket_url for s in quedan if s.title == "La hija cóndor"], ["https://ctba/condor"])
+
+grilla = [manual(m) for m in GRILLA["screenings"] if m["ciclo"].startswith("FICUBA - ")]
+quedan, _ = aplicar_festivales(
+    grilla + [con_link(sala("Sala Lugones", "La hija cóndor", "2026-09-30", "15:00", CTBA), "https://ctba/condor")],
+    GRILLA)
+ok("misma película otro día: no (puede ser otra función)",
+   [s.ticket_url for s in quedan if s.title == "La hija cóndor"], [""])
+
+grilla = [manual(m) for m in GRILLA["screenings"] if m["ciclo"].startswith("FICUBA - ")]
+grilla[0].ticket_url = "https://ficuba/libertad"
+quedan, _ = aplicar_festivales(
+    grilla + [con_link(sala("Cine Cosmos", "LA LIBERTAD DOBLE", "2026-10-02", "21:00"), "https://cosmos/otra")],
+    GRILLA)
+ok("el link que ya tenía la grilla no se pisa",
+   [s.ticket_url for s in quedan if s.title == "La libertad doble"], ["https://ficuba/libertad"])
+
+quedan, _ = aplicar_festivales(
+    [{"cine": "Cine Cosmos", "title_es": "El último Turf", "fecha": "2026-10-04", "hora": "16:00",
+      "ciclo": UBAC, "ticket_url": ""},
+     {"cine": "Cine Cosmos", "title_es": "Cortos UBA", "fecha": "2026-10-04", "hora": "16:00",
+      "ciclo": "", "ticket_url": "https://cosmos/cortos"}], GRILLA)
+ok("también sobre la cartelera publicada",
+   [(s["title_es"], s["ticket_url"]) for s in quedan], [("El último Turf", "https://cosmos/cortos")])
+
 if fallas:
     print(f"\n{fallas} FALLA(S)")
     sys.exit(1)
