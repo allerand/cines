@@ -1836,6 +1836,12 @@
     "titulo": "Centro Cultural 25 de Mayo: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
     "efimero": false
    },
+   "categorias/ba/titulo-con-etiqueta/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (2 casos) en Cinema Club Lomas de Zamora…",
+    "efimero": false
+   },
    "categorias/ba/titulo-no-es-pelicula/Amorina": {
     "desde": "2026-12-15",
     "sev": "ERROR",
@@ -1872,6 +1878,18 @@
     "titulo": "Títulos que quizás traen al director pegado (terminan en «de Nombre Apellido») (1 caso) en Cineteca…",
     "efimero": false
    },
+   "festivales/-/registro-incompleto/MADO": {
+    "desde": "2026-12-16",
+    "sev": "AVISO",
+    "titulo": "MADO: en el registro le falta la web",
+    "efimero": false
+   },
+   "festivales/-/sin-lista/MADO": {
+    "desde": "2026-12-16",
+    "sev": "AVISO",
+    "titulo": "MADO: 13 programas sin lista de películas («Bajo dos banderas», «Taller de Cine Minero. Un cine a ras de…",
+    "efimero": false
+   },
    "festivales/-/suelto/Festival Caligari": {
     "desde": "2026-12-10",
     "sev": "AVISO",
@@ -1894,6 +1912,12 @@
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "40 funciones sin link de Letterboxd: Arthaus (7/9), Casa del Bicentenario (7/9), Centro Cultural 25 de…",
+    "efimero": false
+   },
+   "fichas/ba/sin-link-de-entradas/-": {
+    "desde": "2026-12-16",
+    "sev": "AVISO",
+    "titulo": "Sin link de entradas: MALBA ×29, Museo del Cine ×22, Arthaus ×3, Cine York ×3, Hasta Trilce ×2, Museo…",
     "efimero": false
    },
    "fichas/ba/sin-ningun-dato/-": {
@@ -1926,16 +1950,10 @@
     "titulo": "Cineteca Madrid: el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de…",
     "efimero": false
    },
-   "frescura/-/workflow-fallando/Post to Instagram": {
-    "desde": "2026-12-11",
-    "sev": "ERROR",
-    "titulo": "Post to Instagram: su última corrida falló (el 16/12); en la semana fallaron 3 de 35. Mirala en Actions.",
-    "efimero": false
-   },
-   "frescura/-/workflow-fallas/Post pieza to Instagram": {
-    "desde": "2026-12-10",
+   "frescura/-/workflow-fallas/Post to Instagram": {
+    "desde": "2026-11-18",
     "sev": "AVISO",
-    "titulo": "Post pieza to Instagram (workflow): fallaron 1 de 35 corridas de la semana, la última el 9/12.",
+    "titulo": "Post to Instagram (workflow): fallaron 3 de 36 corridas de la semana, la última el 16/12.",
     "efimero": false
    },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
@@ -2040,6 +2058,12 @@
     "titulo": "CCK: no tiene ninguna función (traía ~2 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No es el…",
     "efimero": false
    },
+   "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
+    "desde": "2026-12-15",
+    "sev": "ERROR",
+    "titulo": "Casa de la Lectura y la Escritura: lleva 6 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+    "efimero": false
+   },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
     "desde": "2026-11-16",
     "sev": "ERROR",
@@ -2062,24 +2086,6 @@
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Cines Ideal: publica 318 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
-    "efimero": false
-   },
-   "fuentes/madrid/floja/Golem Madrid": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Golem Madrid está por debajo de lo habitual: 33 funciones de 8 películas, contra ~83 de siempre.",
-    "efimero": false
-   },
-   "fuentes/madrid/floja/Renoir Retiro": {
-    "desde": "2026-12-09",
-    "sev": "AVISO",
-    "titulo": "Renoir Retiro está por debajo de lo habitual: 32 funciones de 6 películas, contra ~88 de siempre.",
-    "efimero": false
-   },
-   "fuentes/madrid/horizonte/-": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Renoir Retiro (hasta el 17/12; suele tener ~5 días por…",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
@@ -2145,13 +2151,6 @@
     "titulo": "MALBA: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
     "efimero": false,
     "cerrado": "2026-11-20"
-   },
-   "categorias/ba/titulo-con-etiqueta/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (1 caso) en Cinema Club Lomas de Zamora.…",
-    "efimero": false,
-    "cerrado": "2026-12-14"
    },
    "categorias/ba/titulo-gritado/-": {
     "desde": "2026-11-16",
@@ -2419,13 +2418,6 @@
     "efimero": false,
     "cerrado": "2026-12-13"
    },
-   "fichas/ba/sin-link-de-entradas/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Sin link de entradas: Sala Lugones ×25. Ejemplo (Sala Lugones): Je’vida",
-    "efimero": false,
-    "cerrado": "2026-12-08"
-   },
    "fichas/ba/titulo-con-copete-pegado/Cine York": {
     "desde": "2026-11-26",
     "sev": "ERROR",
@@ -2475,10 +2467,17 @@
     "efimero": false,
     "cerrado": "2026-12-14"
    },
-   "frescura/-/workflow-fallas/Post to Instagram": {
-    "desde": "2026-11-18",
+   "frescura/-/workflow-fallando/Post to Instagram": {
+    "desde": "2026-12-11",
+    "sev": "ERROR",
+    "titulo": "Post to Instagram: su última corrida falló (el 16/12); en la semana fallaron 3 de 35. Mirala en Actions.",
+    "efimero": false,
+    "cerrado": "2026-12-16"
+   },
+   "frescura/-/workflow-fallas/Post pieza to Instagram": {
+    "desde": "2026-12-10",
     "sev": "AVISO",
-    "titulo": "Post to Instagram (workflow): fallaron 2 de 34 corridas de la semana, la última el 14/12.",
+    "titulo": "Post pieza to Instagram (workflow): fallaron 1 de 35 corridas de la semana, la última el 9/12.",
     "efimero": false,
     "cerrado": "2026-12-16"
    },
@@ -2713,13 +2712,6 @@
     "efimero": false,
     "cerrado": "2026-12-15"
    },
-   "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
-    "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: lleva 4 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
-    "efimero": false,
-    "cerrado": "2026-12-15"
-   },
    "fuentes/ba/sin-funciones/Cine Cosmos": {
     "desde": "2026-12-10",
     "sev": "ERROR",
@@ -2804,6 +2796,13 @@
     "efimero": false,
     "cerrado": "2026-12-10"
    },
+   "fuentes/madrid/floja/Golem Madrid": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Golem Madrid está por debajo de lo habitual: 33 funciones de 8 películas, contra ~83 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-16"
+   },
    "fuentes/madrid/floja/Renoir Plaza de España": {
     "desde": "2026-12-09",
     "sev": "AVISO",
@@ -2811,12 +2810,26 @@
     "efimero": false,
     "cerrado": "2026-12-10"
    },
+   "fuentes/madrid/floja/Renoir Retiro": {
+    "desde": "2026-12-09",
+    "sev": "AVISO",
+    "titulo": "Renoir Retiro está por debajo de lo habitual: 32 funciones de 6 películas, contra ~88 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-16"
+   },
    "fuentes/madrid/fuente-inestable/Cines Ideal": {
     "desde": "2026-11-25",
     "sev": "AVISO",
     "titulo": "Cines Ideal: su fuente contestó 2 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
     "efimero": false,
     "cerrado": "2026-11-27"
+   },
+   "fuentes/madrid/horizonte/-": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Renoir Retiro (hasta el 17/12; suele tener ~5 días por…",
+    "efimero": false,
+    "cerrado": "2026-12-16"
    },
    "fuentes/madrid/sin-funciones/Cines Princesa": {
     "desde": "2026-11-16",
