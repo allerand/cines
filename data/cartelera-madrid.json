@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T10:26:27",
+  "updated": "2026-12-16T15:09:56",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 50,
@@ -31,8 +31,8 @@
       "publicadas": 57
     },
     "Embajadores Ercilla": {
-      "scrapeadas": 87,
-      "publicadas": 87
+      "scrapeadas": 88,
+      "publicadas": 88
     },
     "Embajadores Glorieta": {
       "scrapeadas": 98,
@@ -47,8 +47,8 @@
       "publicadas": 140
     },
     "Renoir Retiro": {
-      "scrapeadas": 32,
-      "publicadas": 32
+      "scrapeadas": 112,
+      "publicadas": 112
     },
     "Sala Equis": {
       "scrapeadas": 27,
@@ -3437,22 +3437,6 @@
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-17",
       "hora": "20:00",
-      "title_es": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
-      "title_en": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
-      "original_title": "",
-      "director": "",
-      "country": "",
-      "year": null,
-      "duration": 125,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/en-la-trastienda-de-la-musica-jeff-buckley---live-in-chicago/21188/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Embajadores Ercilla",
-      "fecha": "2026-12-17",
-      "hora": "20:00",
       "title_es": "Cometiendo aciertos",
       "title_en": "Cometiendo aciertos",
       "original_title": "",
@@ -3463,6 +3447,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/cometiendo-aciertos/21287/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-17",
+      "hora": "20:00",
+      "title_es": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
+      "title_en": "En la trastienda de la música: Jeff Buckley – Live in Chicago",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": 125,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/en-la-trastienda-de-la-musica-jeff-buckley---live-in-chicago/21188/",
       "ciclo": ""
     },
     {
@@ -3478,7 +3478,7 @@
       "duration": 162,
       "genre": "Western",
       "letterboxd": "https://letterboxd.com/film/the-good-the-bad-and-the-ugly/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/el-bueno-el-feo-y-el-malo-17-dic/2026-12-17",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/productos/descripcion/el-bueno-el-feo-y-el-malo-17-dic",
       "ciclo": "Trilogía del Dólar"
     },
     {
@@ -4378,6 +4378,54 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "15:45",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102430/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "15:45",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102319/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "15:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102398/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Callao",
       "fecha": "2026-12-18",
       "hora": "15:45",
@@ -4599,6 +4647,22 @@
       "genre": "Thriller, Drama",
       "letterboxd": "",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/talento-para-matar/1102175/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "16:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102320/",
       "ciclo": ""
     },
     {
@@ -4842,6 +4906,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "17:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102431/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-18",
       "hora": "17:30",
@@ -4986,6 +5066,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "18:00",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102321/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Princesa",
       "fecha": "2026-12-18",
       "hora": "18:05",
@@ -5098,6 +5194,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "18:15",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102322/",
+      "ciclo": ""
+    },
+    {
       "cine": "Renoir Plaza de España",
       "fecha": "2026-12-18",
       "hora": "18:30",
@@ -5111,6 +5223,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/fatherland/1102179/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "18:30",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102379/",
       "ciclo": ""
     },
     {
@@ -5434,6 +5562,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "20:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102432/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-18",
       "hora": "20:00",
@@ -5610,6 +5754,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "20:15",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102323/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "20:15",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102400/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-18",
       "hora": "20:15",
@@ -5671,6 +5847,22 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/el-mal-padre/1102183/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "20:30",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102324/",
       "ciclo": ""
     },
     {
@@ -5863,6 +6055,22 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/ruega-por-nosotras/1102184/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102433/",
       "ciclo": ""
     },
     {
@@ -6106,6 +6314,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "22:30",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102325/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-18",
       "hora": "22:30",
@@ -6231,6 +6455,38 @@
       "genre": "Romance, Drama",
       "letterboxd": "https://letterboxd.com/film/in-the-mood-for-love/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/deseando-amar-vose/21351/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "22:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102380/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-18",
+      "hora": "22:45",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102326/",
       "ciclo": ""
     },
     {
@@ -6423,6 +6679,54 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/yellow-letters/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/cartas-de-estado-yellow-letters/1102275/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "15:45",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102434/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "15:45",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102327/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "15:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102402/",
       "ciclo": ""
     },
     {
@@ -6682,6 +6986,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "16:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102328/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-19",
       "hora": "16:00",
@@ -6906,6 +7226,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "17:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102435/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Callao",
       "fecha": "2026-12-19",
       "hora": "17:30",
@@ -7066,6 +7402,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "18:00",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102329/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-19",
       "hora": "18:00",
@@ -7194,6 +7546,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "18:15",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102330/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-19",
       "hora": "18:20",
@@ -7223,6 +7591,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/fatherland/1102194/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "18:30",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102381/",
       "ciclo": ""
     },
     {
@@ -7498,6 +7882,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "20:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102436/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-19",
       "hora": "20:00",
@@ -7690,6 +8090,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "20:15",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102331/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "20:15",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102404/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-19",
       "hora": "20:15",
@@ -7783,6 +8215,22 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/el-mal-padre/1102198/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "20:30",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102332/",
       "ciclo": ""
     },
     {
@@ -7994,6 +8442,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102437/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-19",
       "hora": "22:00",
@@ -8202,6 +8666,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "22:30",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102333/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-19",
       "hora": "22:30",
@@ -8346,6 +8826,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "22:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102382/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-19",
+      "hora": "22:45",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102334/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cines Ideal",
       "fecha": "2026-12-19",
       "hora": "22:45",
@@ -8424,6 +8936,22 @@
       "letterboxd": "https://letterboxd.com/film/dancer-in-the-dark/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/domingo-de-clasicos-bailar-en-la-oscuridad-vose/39244/",
       "ciclo": "Domingo de clásicos"
+    },
+    {
+      "cine": "Embajadores Ercilla",
+      "fecha": "2026-12-20",
+      "hora": "12:00",
+      "title_es": "Las maestras de la República",
+      "title_en": "The Teachers of the Republic",
+      "original_title": "Las maestras de la República",
+      "director": "Pilar Pérez Solano",
+      "country": "España",
+      "year": 2013,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/las-maestras-de-la-republica/",
+      "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/las-maestras-de-la-republica/21413/",
+      "ciclo": ""
     },
     {
       "cine": "Embajadores Ercilla",
@@ -8535,6 +9063,54 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/yellow-letters/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/cartas-de-estado-yellow-letters/1102280/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "15:45",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102438/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "15:45",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102335/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "15:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102406/",
       "ciclo": ""
     },
     {
@@ -8759,6 +9335,22 @@
       "genre": "Thriller, Drama",
       "letterboxd": "",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/talento-para-matar/1102205/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "16:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102336/",
       "ciclo": ""
     },
     {
@@ -9018,6 +9610,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "17:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102439/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Doré",
       "fecha": "2026-12-20",
       "hora": "17:30",
@@ -9143,6 +9751,22 @@
       "genre": "Comedia, Crimen",
       "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/wild-horse-nine/1101876/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "18:00",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102337/",
       "ciclo": ""
     },
     {
@@ -9290,6 +9914,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "18:15",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102338/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-20",
       "hora": "18:15",
@@ -9335,6 +9975,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/fatherland/1102209/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "18:30",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102383/",
       "ciclo": ""
     },
     {
@@ -9594,6 +10250,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "20:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102440/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-20",
       "hora": "20:00",
@@ -9818,6 +10490,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "20:15",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102339/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "20:15",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102408/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-20",
       "hora": "20:15",
@@ -9895,6 +10599,22 @@
       "genre": "Crimen, Romance",
       "letterboxd": "https://letterboxd.com/film/fallen-angels/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadoresrio/fallen-angels-vose/21375/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "20:30",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102340/",
       "ciclo": ""
     },
     {
@@ -10122,6 +10842,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102441/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-20",
       "hora": "22:00",
@@ -10282,6 +11018,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "22:30",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102341/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-20",
       "hora": "22:30",
@@ -10378,6 +11130,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "22:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102384/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-20",
+      "hora": "22:45",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102342/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-21",
       "hora": "12:00",
@@ -10439,6 +11223,54 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/yellow-letters/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/cartas-de-estado-yellow-letters/1102285/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "15:45",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102442/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "15:45",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102343/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "15:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102410/",
       "ciclo": ""
     },
     {
@@ -10682,6 +11514,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "16:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102344/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-21",
       "hora": "16:00",
@@ -10890,6 +11738,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "17:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102443/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-21",
       "hora": "17:40",
@@ -10983,6 +11847,22 @@
       "genre": "Comedia, Crimen",
       "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/wild-horse-nine/1101894/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "18:00",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102345/",
       "ciclo": ""
     },
     {
@@ -11146,6 +12026,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "18:15",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102346/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-21",
       "hora": "18:20",
@@ -11175,6 +12071,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/fatherland/1102224/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "18:30",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102385/",
       "ciclo": ""
     },
     {
@@ -11383,6 +12295,22 @@
       "genre": "Comedia, Crimen",
       "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/wild-horse-nine-vose/40293/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "20:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102444/",
       "ciclo": ""
     },
     {
@@ -11610,6 +12538,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "20:15",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102347/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "20:15",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102412/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-21",
       "hora": "20:15",
@@ -11655,6 +12615,22 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/el-mal-padre/1102228/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "20:30",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102348/",
       "ciclo": ""
     },
     {
@@ -11783,6 +12759,22 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/ruega-por-nosotras/1102229/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102445/",
       "ciclo": ""
     },
     {
@@ -11994,6 +12986,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "22:30",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102349/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-21",
       "hora": "22:30",
@@ -12106,6 +13114,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "22:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102386/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-21",
+      "hora": "22:45",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102350/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-22",
       "hora": "12:00",
@@ -12167,6 +13207,54 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/yellow-letters/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/cartas-de-estado-yellow-letters/1102290/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "15:45",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102446/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "15:45",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102421/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "15:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102414/",
       "ciclo": ""
     },
     {
@@ -12426,6 +13514,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "16:00",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102351/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2026-12-22",
       "hora": "16:00",
@@ -12666,6 +13770,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "17:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102447/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Doré",
       "fecha": "2026-12-22",
       "hora": "17:30",
@@ -12810,6 +13930,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "18:00",
+      "title_es": "El mal padre",
+      "title_en": "El mal padre",
+      "original_title": "El mal padre",
+      "director": "Roberto Bueso",
+      "country": "España",
+      "year": 2026,
+      "duration": 120,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/el-mal-padre/1102423/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-22",
       "hora": "18:00",
@@ -12938,6 +14074,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "18:15",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102352/",
+      "ciclo": ""
+    },
+    {
       "cine": "Artistic Metropol",
       "fecha": "2026-12-22",
       "hora": "18:15",
@@ -12967,6 +14119,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/fatherland/1102239/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "18:30",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102387/",
       "ciclo": ""
     },
     {
@@ -13210,6 +14378,22 @@
       "ciclo": "Wilder cinema"
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "20:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102448/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-22",
       "hora": "20:00",
@@ -13418,6 +14602,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "20:15",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102424/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "20:15",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102415/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2026-12-22",
       "hora": "20:15",
@@ -13479,6 +14695,22 @@
       "genre": "Comedia, Drama",
       "letterboxd": "https://letterboxd.com/film/el-mal-padre/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/el-mal-padre/1102243/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "20:30",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102353/",
       "ciclo": ""
     },
     {
@@ -13655,6 +14887,22 @@
       "genre": "Drama",
       "letterboxd": "https://letterboxd.com/film/ruega-por-nosotras/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/ruega-por-nosotras/1102244/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 145,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/dune-parte-tres/1102449/",
       "ciclo": ""
     },
     {
@@ -13850,6 +15098,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "22:30",
+      "title_es": "Club Kid",
+      "title_en": "Club Kid",
+      "original_title": "Club Kid",
+      "director": "Jordan Firstman",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 126,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/club-kid/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/club-kid/1102426/",
+      "ciclo": ""
+    },
+    {
       "cine": "Golem Madrid",
       "fecha": "2026-12-22",
       "hora": "22:30",
@@ -13959,6 +15223,38 @@
       "genre": "Thriller, Drama",
       "letterboxd": "",
       "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-plaza-espana/talento-para-matar/1102245/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "22:45",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/fatherland/1102388/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Renoir Retiro",
+      "fecha": "2026-12-22",
+      "hora": "22:45",
+      "title_es": "Wild Horse Nine",
+      "title_en": "Wild Horse Nine",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 116,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "https://letterboxd.com/film/wild-horse-nine/",
+      "ticket_url": "https://www.pillalas.com/pase/madrid/renoir-retiro/wild-horse-nine/1102354/",
       "ciclo": ""
     },
     {
@@ -16174,14 +17470,14 @@
       "fecha": "2027-01-10",
       "hora": "19:00",
       "title_es": "¡Tintorera!",
-      "title_en": "¡Tintorera!",
+      "title_en": "Tintorera: Killer Shark",
       "original_title": "Tintorera",
       "director": "René Cardona Jr.",
       "country": "México, Reino Unido",
       "year": 1977,
-      "duration": 126,
-      "genre": "Drama, Thriller",
-      "letterboxd": "",
+      "duration": 87,
+      "genre": "Terror, Drama",
+      "letterboxd": "https://letterboxd.com/film/tintorera/",
       "ticket_url": "https://www.cinetecamadrid.com/programacion/tintorera",
       "ciclo": "Aquellos Tiburones"
     },
