@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T03:34:42",
+  "updated": "2026-12-17T10:55:26",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 43,
@@ -27,8 +27,8 @@
       "publicadas": 264
     },
     "Cineteca Madrid": {
-      "scrapeadas": 53,
-      "publicadas": 53
+      "scrapeadas": 56,
+      "publicadas": 56
     },
     "Embajadores Ercilla": {
       "scrapeadas": 83,
@@ -16970,6 +16970,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cineteca Madrid",
+      "fecha": "2027-01-08",
+      "hora": "20:30",
+      "title_es": "Aquel último tiburón",
+      "title_en": "Aquel último tiburón",
+      "original_title": "Aquel último tiburón",
+      "director": "Víctor Matellano, Ángel Sala",
+      "country": "España",
+      "year": 2025,
+      "duration": 73,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/aquel-ultimo-tiburon/",
+      "ticket_url": "https://www.cinetecamadrid.com/programacion/aquel-ultimo-tiburon",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Glorieta",
       "fecha": "2027-01-09",
       "hora": "12:00",
@@ -16983,6 +16999,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.reservaentradas.com/entrada/madrid/cineembajadores/volver-a-sonar-regreso-al-futuro-doblada-al-espanol/40103/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cineteca Madrid",
+      "fecha": "2027-01-09",
+      "hora": "19:00",
+      "title_es": "Aquel último tiburón",
+      "title_en": "Aquel último tiburón",
+      "original_title": "Aquel último tiburón",
+      "director": "Víctor Matellano, Ángel Sala",
+      "country": "España",
+      "year": 2025,
+      "duration": 73,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/aquel-ultimo-tiburon/",
+      "ticket_url": "https://www.cinetecamadrid.com/programacion/aquel-ultimo-tiburon",
       "ciclo": ""
     },
     {
@@ -17032,6 +17064,22 @@
       "letterboxd": "",
       "ticket_url": "https://www.cinetecamadrid.com/programacion/los-ninos-lobo",
       "ciclo": "Otra Animación Japonesa"
+    },
+    {
+      "cine": "Cineteca Madrid",
+      "fecha": "2027-01-10",
+      "hora": "19:00",
+      "title_es": "Aquel último tiburón",
+      "title_en": "Aquel último tiburón",
+      "original_title": "Aquel último tiburón",
+      "director": "Víctor Matellano, Ángel Sala",
+      "country": "España",
+      "year": 2025,
+      "duration": 73,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/aquel-ultimo-tiburon/",
+      "ticket_url": "https://www.cinetecamadrid.com/programacion/aquel-ultimo-tiburon",
+      "ciclo": ""
     },
     {
       "cine": "Cineteca Madrid",

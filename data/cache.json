@@ -16664,17 +16664,12 @@
     "sin_hints": "título local de un estreno"
   },
   "el héroe de berlín": {
-    "url": "https://letterboxd.com/film/race-2016/",
-    "title_en": "Race",
-    "director": "Stephen Hopkins",
-    "country": "Canada, Germany",
-    "year": 2016,
-    "duration": 134,
-    "genre": "Drama, Historia",
-    "clase_titulo": "exacto",
-    "title_es": "El héroe de Berlín",
-    "original_title": "Race",
-    "sin_hints": "la más nueva que se llama así"
+    "url": "",
+    "title_en": "El héroe de Berlín",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   },
   "la invitaci��n": {
     "url": "https://letterboxd.com/film/the-invite-2026/",
@@ -44677,5 +44672,61 @@
     "clase_titulo": "exacto",
     "title_es": "La invitación",
     "original_title": "The Invite"
+  },
+  "jumanji: en el mundo real": {
+    "url": "",
+    "title_en": "JUMANJI: EN EL MUNDO REAL",
+    "director": "Jake Kasdan",
+    "country": "United States",
+    "year": 2026,
+    "duration": 121,
+    "genre": "Aventura, Comedia",
+    "title_es": "Jumanji: Mundo abierto",
+    "original_title": "Jumanji: Open World",
+    "sin_hints": "título y duración"
+  },
+  "diario de una pasion|2004": {
+    "url": "",
+    "title_en": "Diario de una Pasion",
+    "director": "Nick Cassavetes",
+    "country": "United States",
+    "year": 2004,
+    "duration": 123,
+    "genre": "Romance, Drama",
+    "title_es": "El diario de Noa",
+    "original_title": "The Notebook"
+  },
+  "obsesion|2026": {
+    "url": "",
+    "title_en": "Obsesion",
+    "director": "Curry Barker",
+    "country": "United States, United Kingdom",
+    "year": 2026,
+    "duration": 109,
+    "genre": "Terror, Thriller",
+    "title_es": "Obsesión",
+    "original_title": "Obsession"
+  },
+  "interestelar|2014": {
+    "url": "",
+    "title_en": "Interestelar",
+    "director": "Christopher Nolan",
+    "country": "United Kingdom, United States",
+    "year": 2014,
+    "duration": 169,
+    "genre": "Aventura, Drama",
+    "title_es": "Interestelar",
+    "original_title": "Interstellar"
+  },
+  "el despertar del diablo ii": {
+    "url": "",
+    "title_en": "El despertar del diablo II",
+    "director": "Sam Raimi",
+    "country": "United States",
+    "year": 1987,
+    "duration": 84,
+    "genre": "Terror, Comedia",
+    "title_es": "Terroríficamente muertos",
+    "original_title": "Evil Dead II"
   }
 }
