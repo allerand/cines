@@ -1980,12 +1980,6 @@
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false
    },
-   "fuentes/ba/floja/Cine Cosmos": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Cine Cosmos está por debajo de lo habitual: 8 funciones de 7 películas, contra ~30 de siempre.",
-    "efimero": false
-   },
    "fuentes/ba/horizonte/-": {
     "desde": "2026-11-17",
     "sev": "AVISO",
@@ -2060,8 +2054,8 @@
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: lleva 6 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+    "sev": "AVISO",
+    "titulo": "Casa de la Lectura y la Escritura lleva 7 días sin ninguna función (traía ~1 por día) y su sonda tampoco…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
@@ -2074,6 +2068,12 @@
     "desde": "2026-12-12",
     "sev": "ERROR",
     "titulo": "Filo Cine: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Lumiton": {
+    "desde": "2026-12-17",
+    "sev": "AVISO",
+    "titulo": "Lumiton lleva 1 día sin ninguna función (traía ~1 por día); entra y sale del cero seguido, puede que no…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Sala Lugones": {
@@ -2305,20 +2305,6 @@
     "titulo": "Bazofi: 1 función fuera de sus fechas (5 al 26 nov): MALBA, 2026-11-27, «Orar Orbil & viceversa». O el…",
     "efimero": false,
     "cerrado": "2026-11-24"
-   },
-   "festivales/-/registro-incompleto/Buenos Aires Rojo Sangre": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Buenos Aires Rojo Sangre: en el registro le falta el logo",
-    "efimero": false,
-    "cerrado": "2026-11-18"
-   },
-   "festivales/-/registro-incompleto/MASS": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "MASS: en el registro le falta el logo",
-    "efimero": false,
-    "cerrado": "2026-11-18"
    },
    "festivales/-/registro-incompleto/Semana de Cine Latinoamericano": {
     "desde": "2026-12-02",
@@ -2586,6 +2572,13 @@
     "efimero": false,
     "cerrado": "2026-11-27"
    },
+   "fuentes/ba/floja/Cine Cosmos": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Cine Cosmos está por debajo de lo habitual: 8 funciones de 7 películas, contra ~30 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-17"
+   },
    "fuentes/ba/floja/Cine Gaumont": {
     "desde": "2026-12-09",
     "sev": "AVISO",
@@ -2830,27 +2823,6 @@
     "titulo": "Se quedan sin programación entre hoy y mañana: Renoir Retiro (hasta el 17/12; suele tener ~5 días por…",
     "efimero": false,
     "cerrado": "2026-12-16"
-   },
-   "fuentes/madrid/sin-funciones/Cines Princesa": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "Cines Princesa: lleva 4 días sin ninguna función (traía ~164 por día). Revisá su scraper.",
-    "efimero": false,
-    "cerrado": "2026-11-18"
-   },
-   "fuentes/madrid/sin-funciones/Renoir Plaza de España": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "Renoir Plaza de España: lleva 4 días sin ninguna función (traía ~86 por día). Revisá su scraper.",
-    "efimero": false,
-    "cerrado": "2026-11-18"
-   },
-   "fuentes/madrid/sin-funciones/Renoir Retiro": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "Renoir Retiro: lleva 4 días sin ninguna función (traía ~58 por día). Revisá su scraper.",
-    "efimero": false,
-    "cerrado": "2026-11-18"
    },
    "fuentes/madrid/sin-hoy/Cines Callao": {
     "desde": "2026-12-09",
