@@ -18953,7 +18953,8 @@
     "duration": 100,
     "genre": "Terror, Comedia",
     "title_es": "El Show de Terror de Rocky",
-    "original_title": "The Rocky Horror Picture Show"
+    "original_title": "The Rocky Horror Picture Show",
+    "clase_titulo": "exacto"
   },
   "la hora del espanto|1985": {
     "url": "https://letterboxd.com/film/fright-night/",
@@ -27761,7 +27762,8 @@
     "duration": 120,
     "genre": "Familiar, Comedia",
     "title_es": "Solo en casa 2: Perdido en Nueva York",
-    "original_title": "Home Alone 2: Lost in New York"
+    "original_title": "Home Alone 2: Lost in New York",
+    "clase_titulo": "exacto"
   },
   "el junco|2009": {
     "url": "https://letterboxd.com/film/sweet-rush/",
@@ -38529,8 +38531,8 @@
     "country": "",
     "year": null,
     "duration": null,
-    "sin_ficha": "hay películas que se llaman así: Salta Conmigo (None); Stand by Me (1986) sólo se le parece",
-    "fecha": "2026-12-13",
+    "sin_ficha": "ninguna película se llama así",
+    "fecha": "2026-12-17",
     "con_duracion": false,
     "desempate": ""
   },
@@ -41451,7 +41453,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "la única que se llama así es Los chicos y la calle (2002), y puede ser otra",
-    "fecha": "2026-12-13",
+    "fecha": "2026-12-17",
     "con_duracion": false,
     "desempate": ""
   },
@@ -44045,5 +44047,635 @@
     "genre": "Documental",
     "title_es": "Las maestras de la República",
     "original_title": "Las maestras de la República"
+  },
+  "mulholland drive|2001": {
+    "url": "https://letterboxd.com/film/mulholland-drive/",
+    "title_en": "Mulholland Drive",
+    "director": "David Lynch",
+    "country": "France, USA",
+    "year": 2001,
+    "duration": 147,
+    "title_es": "Mulholland Drive: Sueños, misterios y secretos",
+    "original_title": "Mulholland Drive",
+    "genre": "Drama, Misterio"
+  },
+  "ciudad de maría|2001": {
+    "url": "https://letterboxd.com/film/ciudad-de-maria/",
+    "title_en": "Mary's City",
+    "director": "Enrique Bellande",
+    "country": "Argentina",
+    "year": 2001,
+    "duration": 85,
+    "genre": "Documental",
+    "original_title": "Ciudad de María"
+  },
+  "los demonios|1971": {
+    "url": "https://letterboxd.com/film/the-devils/",
+    "title_en": "The Devils",
+    "director": "Ken Russell",
+    "country": "UK",
+    "year": 1971,
+    "duration": 112,
+    "genre": "Drama, Historia"
+  },
+  "la fuerza del mal|1949": {
+    "url": "https://letterboxd.com/film/force-of-evil/",
+    "title_en": "Force of Evil",
+    "director": "Abraham Polonsky",
+    "country": "USA",
+    "year": 1948,
+    "duration": 79,
+    "genre": "Drama, Crimen"
+  },
+  "bajo dos banderas": {
+    "url": "",
+    "title_en": "Bajo dos banderas",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "las pistas—lanhoyij—nmitaxanaxac|2010": {
+    "url": "",
+    "title_en": "Las pistas—Lanhoyij—Nmitaxanaxac",
+    "director": "Sebastián Lingiardi",
+    "country": "Argentina",
+    "year": 2010,
+    "duration": 50,
+    "original_title": "Las pistas - Lanhoyij - Nmitaxanaxac"
+  },
+  "los mensú|1986": {
+    "url": "https://letterboxd.com/film/los-mensu/",
+    "title_en": "Los Mensú",
+    "director": "Augusto Pasquet",
+    "country": "",
+    "year": 1986,
+    "duration": 19,
+    "genre": "",
+    "original_title": "Los Mensú"
+  },
+  "sofía y la educación sexual|1974": {
+    "url": "https://letterboxd.com/film/sofia-e-a-educacao-sexual/",
+    "title_en": "Sofia and Sexual Education",
+    "director": "Eduardo Geada",
+    "country": "Portugal",
+    "year": 1974,
+    "duration": 101,
+    "genre": "Romance, Drama",
+    "original_title": "Sofia e a Educação Sexual"
+  },
+  "ciudadano peligroso – vida y época de abraham polonsky|2026": {
+    "url": "",
+    "title_en": "Ciudadano peligroso – Vida y época de Abraham Polonsky",
+    "director": "Steven C. Smith",
+    "country": "United States",
+    "year": 2026,
+    "duration": 111,
+    "genre": "Documental",
+    "original_title": "Dangerous Citizen: The Life and Times of Abraham Polonsky"
+  },
+  "the argyle secrets|1948": {
+    "url": "https://letterboxd.com/film/the-argyle-secrets/",
+    "title_en": "The Argyle Secrets",
+    "director": "Cy Endfield",
+    "country": "USA",
+    "year": 1948,
+    "duration": 64,
+    "genre": "Thriller, Misterio",
+    "original_title": "The Argyle Secrets"
+  },
+  "la mujer de todos|1969": {
+    "url": "https://letterboxd.com/film/a-mulher-de-todos/",
+    "title_en": "The Woman of Everyone",
+    "director": "Rogério Sganzerla",
+    "country": "Brazil",
+    "year": 1969,
+    "duration": 86,
+    "genre": "Fantasía, Comedia",
+    "original_title": "A Mulher de Todos"
+  },
+  "taller de cine minero. un cine a ras de tierra. programa 1": {
+    "url": "",
+    "title_en": "Taller de Cine Minero. Un cine a ras de tierra. Programa 1",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "programa horacio vallereggio": {
+    "url": "",
+    "title_en": "Programa Horacio Vallereggio",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "iracema, una transa amazónica|1975": {
+    "url": "https://letterboxd.com/film/iracema-uma-transa-amazonica/",
+    "title_en": "Iracema",
+    "director": "Jorge Bodanzky, Orlando Senna",
+    "country": "Brazil, Germany",
+    "year": 1975,
+    "duration": 96,
+    "genre": "Drama",
+    "original_title": "Iracema: Uma Transa Amazônica"
+  },
+  "óxido de hierro – rescates del idac": {
+    "url": "",
+    "title_en": "Óxido de hierro – Rescates del IDAC",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la bestia humana|1957": {
+    "url": "https://letterboxd.com/film/la-bestia-humana/",
+    "title_en": "La bestia humana",
+    "director": "Daniel Tinayre",
+    "country": "Argentina",
+    "year": 1957,
+    "duration": 107,
+    "genre": "Drama, Crimen",
+    "original_title": "La bestia humana"
+  },
+  "muchacha con jacintos|1950": {
+    "url": "",
+    "title_en": "Muchacha con jacintos",
+    "director": "Hasse Ekman",
+    "country": "Sweden",
+    "year": 1950,
+    "duration": 89,
+    "genre": "Drama, Misterio",
+    "title_es": "Muchacha con jacintos",
+    "original_title": "Flicka och Hyacinter"
+  },
+  "asesinatos anunciados|1984": {
+    "url": "https://letterboxd.com/film/screamplay/",
+    "title_en": "Screamplay",
+    "director": "Rufus Butler Seder",
+    "country": "USA",
+    "year": 1984,
+    "duration": 93,
+    "genre": "Comedia, Crimen",
+    "title_es": "Asesinatos anunciados",
+    "original_title": "Screamplay"
+  },
+  "taller de cine minero. un cine a ras de tierra. programa 2": {
+    "url": "",
+    "title_en": "Taller de Cine Minero. Un cine a ras de tierra. Programa 2",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "programa sinde filipe": {
+    "url": "",
+    "title_en": "Programa Sinde Filipe",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "programa len lye": {
+    "url": "",
+    "title_en": "Programa Len Lye",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "animaciones del grupo sur": {
+    "url": "",
+    "title_en": "Animaciones del Grupo Sur",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "copacabana mon amour|1970": {
+    "url": "https://letterboxd.com/film/copacabana-mon-amour/",
+    "title_en": "Copacabana Mon Amour",
+    "director": "Rogério Sganzerla",
+    "country": "Brazil",
+    "year": 1970,
+    "duration": 85,
+    "genre": "Drama, Comedia",
+    "original_title": "Copacabana Mon Amour"
+  },
+  "senda sin culpa (a media luz)|1947": {
+    "url": "",
+    "title_en": "Senda sin culpa (A media luz)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "en alas de papel|1967": {
+    "url": "https://letterboxd.com/film/na-papirnatih-avionih/",
+    "title_en": "On Paper Wings",
+    "director": "Matjaž Klopčič",
+    "country": "Yugoslavia",
+    "year": 1967,
+    "duration": 80,
+    "genre": "Romance, Drama",
+    "original_title": "Na papirnatih avionih"
+  },
+  "teverdad orfila|1967": {
+    "url": "",
+    "title_en": "TeVerdad Orfila",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "filomena marturano|1950": {
+    "url": "https://letterboxd.com/film/filomena-marturano-1950/",
+    "title_en": "Filomena Marturano",
+    "director": "Luis Mottura",
+    "country": "Argentina",
+    "year": 1950,
+    "duration": 85,
+    "genre": "Drama",
+    "original_title": "Filomena Marturano"
+  },
+  "casamiento en buenos aires|1940": {
+    "url": "",
+    "title_en": "Casamiento en Buenos Aires",
+    "director": "Manuel Romero",
+    "country": "Argentina",
+    "year": 1940,
+    "duration": 73,
+    "genre": "Comedia",
+    "original_title": "Casamiento en Buenos Aires"
+  },
+  "turbión|1938": {
+    "url": "https://letterboxd.com/film/turbion/",
+    "title_en": "Turbión",
+    "director": "Antonio Momplet",
+    "country": "Argentina",
+    "year": 1938,
+    "duration": 90,
+    "genre": "Drama",
+    "original_title": "Turbión"
+  },
+  "hollywood studios|1930": {
+    "url": "https://letterboxd.com/film/hollywood-studios/",
+    "title_en": "Hollywood Studios",
+    "director": "Arthur Rogge",
+    "country": "Brazil",
+    "year": 1930,
+    "duration": 46,
+    "genre": "Documental",
+    "original_title": "Hollywood Studios"
+  },
+  "los desesperados|1965": {
+    "url": "",
+    "title_en": "Los desesperados",
+    "director": "Miklós Jancsó",
+    "country": "Hungary",
+    "year": 1966,
+    "duration": 91,
+    "genre": "Drama, Historia",
+    "title_es": "Los desesperados",
+    "original_title": "Szegénylegények"
+  },
+  "del sábado al domingo|1931": {
+    "url": "",
+    "title_en": "Del sábado al domingo",
+    "director": "Gustav Machatý",
+    "country": "Czechoslovakia",
+    "year": 1931,
+    "duration": 69,
+    "genre": "Drama, Romance",
+    "original_title": "Ze soboty na neděli"
+  },
+  "los ojos azules de yonta|1992": {
+    "url": "https://letterboxd.com/film/udju-azul-di-yonta/",
+    "title_en": "The Blue Eyes of Yonta",
+    "director": "Flora Gomes",
+    "country": "France, Guinea-Bissau",
+    "year": 1992,
+    "duration": 90,
+    "genre": "Drama",
+    "original_title": "Udju Azul di Yonta"
+  },
+  "la mesa llena: films de la filmoteca narcisa hirsch": {
+    "url": "",
+    "title_en": "La mesa llena: films de la Filmoteca Narcisa Hirsch",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el cine de las escuelas de cine": {
+    "url": "",
+    "title_en": "El cine de las escuelas de cine",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "athens, ga. – inside/out|1987": {
+    "url": "",
+    "title_en": "Athens, Ga. – Inside/Out",
+    "director": "Tony Gayton",
+    "country": "United States",
+    "year": 1987,
+    "duration": 82,
+    "genre": "Documental, Música",
+    "original_title": "Athens, GA Inside/Out"
+  },
+  "el trueno entre las hojas|1958": {
+    "url": "https://letterboxd.com/film/el-trueno-entre-las-hojas/",
+    "title_en": "Thunder Among the Leaves",
+    "director": "Armando Bó",
+    "country": "Argentina, Paraguay",
+    "year": 1958,
+    "duration": 95,
+    "genre": "Drama",
+    "original_title": "El trueno entre las hojas"
+  },
+  "una tarde en uncipar": {
+    "url": "",
+    "title_en": "Una tarde en UNCIPAR",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "hay unos tipos abajo|1985": {
+    "url": "",
+    "title_en": "Hay unos tipos abajo",
+    "director": "Rafael Filippelli, Emilio Alfaro",
+    "country": "Argentina",
+    "year": 1985,
+    "duration": 89,
+    "genre": "Thriller, Drama",
+    "title_es": "Hay unos tipos abajo",
+    "original_title": "Hay unos tipos abajo"
+  },
+  "pasión lejana|1986": {
+    "url": "https://letterboxd.com/film/pasion-lejana/",
+    "title_en": "Pasión lejana",
+    "director": "Jesús Garay",
+    "country": "Spain",
+    "year": 1987,
+    "duration": 98,
+    "genre": "Thriller",
+    "original_title": "Pasión lejana"
+  },
+  "un casco allá, un casco acá|1988": {
+    "url": "https://letterboxd.com/film/kopytem-sem-kopytem-tam/",
+    "title_en": "A Hoof Here, a Hoof There",
+    "director": "Věra Chytilová",
+    "country": "Czechoslovakia",
+    "year": 1989,
+    "duration": 129,
+    "genre": "Comedia, Drama"
+  },
+  "buster and billie|1974": {
+    "url": "https://letterboxd.com/film/buster-and-billie/",
+    "title_en": "Buster and Billie",
+    "director": "Daniel Petrie",
+    "country": "USA",
+    "year": 1974,
+    "duration": 100,
+    "genre": "Crimen, Romance",
+    "original_title": "Buster and Billie"
+  },
+  "documentales musicales de la universidad de yale": {
+    "url": "",
+    "title_en": "Documentales musicales de la Universidad de Yale",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la buena vida|1966": {
+    "url": "https://letterboxd.com/film/la-buena-vida/",
+    "title_en": "The Good Life",
+    "director": "René Múgica",
+    "country": "Argentina, Spain",
+    "year": 1966,
+    "duration": 85,
+    "genre": "Comedia",
+    "title_es": "La Buena Vida",
+    "original_title": "La buena vida"
+  },
+  "espantapájaros en un huerto de pepinos|1972": {
+    "url": "https://letterboxd.com/film/scarecrow-in-a-garden-of-cucumbers/",
+    "title_en": "Scarecrow in a Garden of Cucumbers",
+    "director": "Robert J. Kaplan",
+    "country": "USA",
+    "year": 1972,
+    "duration": 82,
+    "genre": "Drama, Música",
+    "original_title": "Scarecrow in a Garden of Cucumbers"
+  },
+  "un instante cualquiera: animación peruana": {
+    "url": "",
+    "title_en": "Un instante cualquiera: animación peruana",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el barrilete|1958": {
+    "url": "https://letterboxd.com/film/el-barrilete/",
+    "title_en": "El barrilete",
+    "director": "Dino Minniti",
+    "country": "",
+    "year": null,
+    "duration": null,
+    "genre": "",
+    "original_title": "El barrilete"
+  },
+  "cien años de sergio bravo": {
+    "url": "",
+    "title_en": "Cien años de Sergio Bravo",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el cine en casa: edison home kinetoscope": {
+    "url": "",
+    "title_en": "El cine en casa: Edison Home Kinetoscope",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "pasiones trágicas|1923": {
+    "url": "https://letterboxd.com/film/la-bete-traquee/",
+    "title_en": "The Hunted Beast",
+    "director": "Michel Carré, René Le Somptier",
+    "country": "France",
+    "year": 1923,
+    "duration": 85,
+    "genre": "Drama, Romance",
+    "original_title": "La bête traquée"
+  },
+  "nuevediario|2027": {
+    "url": "https://letterboxd.com/film/nuevediario/",
+    "title_en": "nuevediario",
+    "director": "Germán Monti, Claudio Santisteban",
+    "country": "",
+    "year": null,
+    "duration": 77,
+    "genre": "",
+    "original_title": "nuevediario"
+  },
+  "esposas imprudentes|1922": {
+    "url": "https://letterboxd.com/film/foolish-wives/",
+    "title_en": "Foolish Wives",
+    "director": "Erich von Stroheim",
+    "country": "USA",
+    "year": 1922,
+    "duration": 144,
+    "genre": "Drama, Thriller",
+    "title_es": "Esposas frívolas",
+    "original_title": "Foolish Wives"
+  },
+  "el corazón de los andes|1925": {
+    "url": "",
+    "title_en": "El corazón de los andes",
+    "director": "Renée Oro",
+    "country": "",
+    "year": 1925,
+    "duration": null,
+    "original_title": "El corazón de los Andes"
+  },
+  "la facultad de química industrial e ingeniería de santa fe|1928": {
+    "url": "",
+    "title_en": "La Facultad de Química Industrial e Ingeniería de Santa Fe",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "paseos sin rumbo entre géneros: fotografía y cine de vanguardia checos": {
+    "url": "",
+    "title_en": "Paseos sin rumbo entre géneros: fotografía y cine de vanguardia checos",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "wildwood, nj|1994": {
+    "url": "https://letterboxd.com/film/wildwood-nj/",
+    "title_en": "Wildwood, NJ",
+    "director": "Carol Weaks Cassidy, Ruth Leitman",
+    "country": "USA",
+    "year": 1994,
+    "duration": 59,
+    "genre": "Documental",
+    "original_title": "Wildwood, NJ"
+  },
+  "el topo|1985": {
+    "url": "https://letterboxd.com/film/vakond/",
+    "title_en": "The Mole",
+    "director": "Ildikó Enyedi",
+    "country": "Hungary",
+    "year": 1985,
+    "duration": 74,
+    "genre": "Drama",
+    "original_title": "Vakond"
+  },
+  "el amor (primera parte)|2004": {
+    "url": "https://letterboxd.com/film/el-amor-primera-parte/",
+    "title_en": "Love (Part One)",
+    "director": "Alejandro Fadel, Martín Mauregui, Juan Schnitman",
+    "country": "Argentina",
+    "year": 2005,
+    "duration": 102,
+    "genre": "Romance, Drama",
+    "original_title": "El amor (primera parte)"
+  },
+  "¡un chaplin criollo!": {
+    "url": "",
+    "title_en": "¡Un Chaplin criollo!",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "amanecer|1927": {
+    "url": "https://letterboxd.com/film/sunrise-a-song-of-two-humans/",
+    "title_en": "Sunrise: A Song of Two Humans",
+    "director": "F. W. Murnau",
+    "country": "USA",
+    "year": 1927,
+    "duration": 94,
+    "genre": "Romance, Drama",
+    "title_es": "Amanecer",
+    "original_title": "Sunrise: A Song of Two Humans"
+  },
+  "the holdovers|2023": {
+    "url": "https://letterboxd.com/film/the-holdovers/",
+    "title_en": "The Holdovers",
+    "director": "Alexander Payne",
+    "country": "USA",
+    "year": 2023,
+    "duration": 133,
+    "genre": "Drama, Comedia",
+    "title_es": "Los que se quedan",
+    "original_title": "The Holdovers"
+  },
+  "el grinch (doblada)|2000": {
+    "url": "",
+    "title_en": "El Grinch (Doblada)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el regalo prometido (doblada)|1996": {
+    "url": "",
+    "title_en": "El Regalo Prometido (Doblada)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "elf (doblada)|2003": {
+    "url": "",
+    "title_en": "Elf (Doblada)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "elf|2003": {
+    "url": "https://letterboxd.com/film/elf/",
+    "title_en": "Elf",
+    "director": "Jon Favreau",
+    "country": "USA",
+    "year": 2003,
+    "duration": 97,
+    "genre": "Fantasía, Familiar",
+    "clase_titulo": "exacto",
+    "title_es": "Elf, el duende",
+    "original_title": "Elf"
+  },
+  "mi pobre angelito 2 (doblada)|1992": {
+    "url": "",
+    "title_en": "Mi Pobre Angelito 2 (Doblada)",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "the invite|2026": {
+    "url": "https://letterboxd.com/film/the-invite-2026/",
+    "title_en": "The Invite",
+    "director": "Olivia Wilde",
+    "country": "USA",
+    "year": 2026,
+    "duration": 107,
+    "genre": "Romance, Drama",
+    "clase_titulo": "exacto",
+    "title_es": "La invitación",
+    "original_title": "The Invite"
   }
 }
