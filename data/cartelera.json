@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:34:09",
+  "updated": "2026-12-18T10:20:55",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 6,
@@ -32,16 +32,16 @@
       "publicadas": 1
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 12
+      "scrapeadas": 14,
+      "publicadas": 14
     },
     "Centro Cultural Munro": {
       "scrapeadas": 2,
       "publicadas": 2
     },
     "Centro Cultural Recoleta": {
-      "scrapeadas": 6,
-      "publicadas": 6
+      "scrapeadas": 4,
+      "publicadas": 4
     },
     "Cine Cosmos": {
       "scrapeadas": 48,
@@ -57,7 +57,7 @@
     },
     "Cine Lorca": {
       "scrapeadas": 48,
-      "publicadas": 0
+      "publicadas": 48
     },
     "Cine York": {
       "scrapeadas": 10,
@@ -107,8 +107,8 @@
       "publicadas": 15
     },
     "Cinépolis Recoleta": {
-      "scrapeadas": 41,
-      "publicadas": 41
+      "scrapeadas": 43,
+      "publicadas": 43
     },
     "Hasta Trilce": {
       "scrapeadas": 4,
@@ -155,8 +155,8 @@
       "publicadas": 8
     },
     "Showcase Belgrano": {
-      "scrapeadas": 28,
-      "publicadas": 28
+      "scrapeadas": 31,
+      "publicadas": 31
     },
     "Universidad del Cine": {
       "scrapeadas": 1,
@@ -989,22 +989,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-18",
       "hora": "11:30",
-      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
-      "title_en": "The Hunger Games: Sunrise on the Reaping",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
-      "director": "Francis Lawrence",
-      "country": "Estados Unidos, Alemania",
-      "year": 2026,
-      "duration": 158,
-      "genre": "Acción, Ciencia ficción",
-      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-18",
-      "hora": "11:30",
       "title_es": "La nueva Focker",
       "title_en": "Focker-in-Law",
       "original_title": "Focker-in-Law",
@@ -1014,6 +998,22 @@
       "duration": 105,
       "genre": "Comedia, Romance",
       "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-18",
+      "hora": "11:30",
+      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "director": "Francis Lawrence",
+      "country": "Estados Unidos, Alemania",
+      "year": 2026,
+      "duration": 158,
+      "genre": "Acción, Ciencia ficción",
+      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -1674,6 +1674,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-18",
+      "hora": "12:40",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Pilar",
       "fecha": "2026-12-18",
       "hora": "12:40",
@@ -2108,22 +2124,6 @@
     {
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-18",
-      "hora": "13:45",
-      "title_es": "La nueva Focker",
-      "title_en": "Focker-in-Law",
-      "original_title": "Focker-in-Law",
-      "director": "John Hamburg",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 105,
-      "genre": "Comedia, Romance",
-      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-18",
       "hora": "13:50",
       "title_es": "Hechizo: Bienvenidos a Hexe",
       "title_en": "Hechizo: Bienvenidos a Hexe",
@@ -2231,6 +2231,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=13",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "14:00",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -2343,6 +2359,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "14:10",
+      "title_es": "Love Actually",
+      "title_en": "Love Actually",
+      "original_title": "Love Actually",
+      "director": "Richard Curtis",
+      "country": "Francia, Reino Unido",
+      "year": 2003,
+      "duration": 135,
+      "genre": "Romance, Drama",
+      "letterboxd": "https://letterboxd.com/film/love-actually/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -3034,6 +3066,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-18",
+      "hora": "15:20",
+      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "director": "Francis Lawrence",
+      "country": "Estados Unidos, Alemania",
+      "year": 2026,
+      "duration": 158,
+      "genre": "Acción, Ciencia ficción",
+      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-18",
       "hora": "15:20",
@@ -3079,6 +3127,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-18",
+      "hora": "15:25",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -3690,6 +3754,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "16:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Pilar",
       "fecha": "2026-12-18",
       "hora": "16:10",
@@ -3991,6 +4071,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "16:40",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -5098,6 +5194,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-18",
+      "hora": "18:45",
+      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "director": "Francis Lawrence",
+      "country": "Estados Unidos, Alemania",
+      "year": 2026,
+      "duration": 158,
+      "genre": "Acción, Ciencia ficción",
+      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-18",
       "hora": "18:50",
@@ -5114,6 +5226,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "18:50",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-18",
+      "hora": "18:50",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-18",
       "hora": "18:50",
@@ -5127,6 +5271,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-18",
+      "hora": "18:55",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -5674,22 +5834,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-18",
-      "hora": "19:15",
-      "title_es": "La nueva Focker",
-      "title_en": "Focker-in-Law",
-      "original_title": "Focker-in-Law",
-      "director": "John Hamburg",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 105,
-      "genre": "Comedia, Romance",
-      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
       "cine": "Multiplex Lavalle",
       "fecha": "2026-12-18",
       "hora": "19:15",
@@ -5751,6 +5895,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "19:20",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -5991,6 +6151,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-18",
+      "hora": "19:40",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -6826,6 +7002,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "21:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-18",
       "hora": "21:30",
@@ -7146,6 +7338,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-18",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinépolis Houssay",
       "fecha": "2026-12-18",
       "hora": "22:00",
@@ -7174,22 +7382,6 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-18",
-      "hora": "22:00",
-      "title_es": "La nueva Focker",
-      "title_en": "Focker-in-Law",
-      "original_title": "Focker-in-Law",
-      "director": "John Hamburg",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 105,
-      "genre": "Comedia, Romance",
-      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
       "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
@@ -7383,6 +7575,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-18",
+      "hora": "22:10",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -9805,22 +10013,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-19",
       "hora": "12:30",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-19",
-      "hora": "12:30",
       "title_es": "Vengadores: Doomsday",
       "title_en": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
@@ -9830,6 +10022,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-19",
+      "hora": "12:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -10378,6 +10586,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "14:00",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-19",
       "hora": "14:00",
@@ -10455,6 +10679,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "14:10",
+      "title_es": "Love Actually",
+      "title_en": "Love Actually",
+      "original_title": "Love Actually",
+      "director": "Richard Curtis",
+      "country": "Francia, Reino Unido",
+      "year": 2003,
+      "duration": 135,
+      "genre": "Romance, Drama",
+      "letterboxd": "https://letterboxd.com/film/love-actually/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -11562,6 +11802,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "16:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2026-12-19",
       "hora": "16:10",
@@ -11815,6 +12071,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6441",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "16:40",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -12874,6 +13146,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "18:50",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-19",
       "hora": "18:50",
@@ -13117,22 +13405,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-19",
       "hora": "19:10",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-19",
-      "hora": "19:10",
       "title_es": "Vengadores: Doomsday",
       "title_en": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
@@ -13142,6 +13414,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-19",
+      "hora": "19:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -13319,6 +13607,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "19:20",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -13683,7 +13987,7 @@
       "director": "Nathan Fielder, Lance Oppenheim",
       "country": "Estados Unidos",
       "year": 2026,
-      "duration": 175,
+      "duration": 174,
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/7e8b3b80f144a9d3e6aaa840a337c491",
@@ -14218,6 +14522,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "21:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Canning",
       "fecha": "2026-12-19",
       "hora": "21:30",
@@ -14487,6 +14807,22 @@
       "genre": "",
       "letterboxd": "https://letterboxd.com/film/la-casa-2025/",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6347",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-19",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -16125,22 +16461,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-20",
       "hora": "12:30",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-20",
-      "hora": "12:30",
       "title_es": "Vengadores: Doomsday",
       "title_en": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
@@ -16150,6 +16470,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-20",
+      "hora": "12:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -16698,6 +17034,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "14:00",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-20",
       "hora": "14:00",
@@ -16775,6 +17127,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "14:10",
+      "title_es": "Love Actually",
+      "title_en": "Love Actually",
+      "original_title": "Love Actually",
+      "director": "Richard Curtis",
+      "country": "Francia, Reino Unido",
+      "year": 2003,
+      "duration": 135,
+      "genre": "Romance, Drama",
+      "letterboxd": "https://letterboxd.com/film/love-actually/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -17898,6 +18266,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "16:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2026-12-20",
       "hora": "16:10",
@@ -18167,6 +18551,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6441",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "16:40",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -19258,6 +19658,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "18:50",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-20",
       "hora": "18:50",
@@ -19485,22 +19901,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-20",
       "hora": "19:10",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-20",
-      "hora": "19:10",
       "title_es": "Vengadores: Doomsday",
       "title_en": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
@@ -19510,6 +19910,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-20",
+      "hora": "19:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -19687,6 +20103,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "19:20",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -20067,7 +20499,7 @@
       "director": "Nathan Fielder, Lance Oppenheim",
       "country": "Estados Unidos",
       "year": 2026,
-      "duration": 175,
+      "duration": 174,
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/7e8b3b80f144a9d3e6aaa840a337c491",
@@ -20586,6 +21018,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "21:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Canning",
       "fecha": "2026-12-20",
       "hora": "21:30",
@@ -20839,6 +21287,22 @@
       "genre": "",
       "letterboxd": "https://letterboxd.com/film/la-casa-2025/",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6347",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-20",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -22493,22 +22957,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-21",
       "hora": "12:30",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-21",
-      "hora": "12:30",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -22518,6 +22966,22 @@
       "duration": 150,
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-21",
+      "hora": "12:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -23066,6 +23530,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "14:00",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-21",
       "hora": "14:00",
@@ -23143,6 +23623,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "14:10",
+      "title_es": "Love Actually",
+      "title_en": "Love Actually",
+      "original_title": "Love Actually",
+      "director": "Richard Curtis",
+      "country": "Francia, Reino Unido",
+      "year": 2003,
+      "duration": 135,
+      "genre": "Romance, Drama",
+      "letterboxd": "https://letterboxd.com/film/love-actually/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -24250,6 +24746,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "16:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Pilar",
       "fecha": "2026-12-21",
       "hora": "16:10",
@@ -24471,6 +24983,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6441",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "16:40",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -25418,6 +25946,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "18:50",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-21",
       "hora": "18:50",
@@ -25815,6 +26359,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "19:20",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -26602,6 +27162,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "21:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Canning",
       "fecha": "2026-12-21",
       "hora": "21:30",
@@ -26855,6 +27431,22 @@
       "genre": "",
       "letterboxd": "https://letterboxd.com/film/la-casa-2025/",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6347",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-21",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -28429,22 +29021,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-22",
       "hora": "12:30",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-22",
-      "hora": "12:30",
       "title_es": "Vengadores: Doomsday",
       "title_en": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
@@ -28454,6 +29030,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-22",
+      "hora": "12:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -29002,6 +29594,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "14:00",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-22",
       "hora": "14:00",
@@ -29079,6 +29687,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "14:10",
+      "title_es": "Love Actually",
+      "title_en": "Love Actually",
+      "original_title": "Love Actually",
+      "director": "Richard Curtis",
+      "country": "Francia, Reino Unido",
+      "year": 2003,
+      "duration": 135,
+      "genre": "Romance, Drama",
+      "letterboxd": "https://letterboxd.com/film/love-actually/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -30186,6 +30810,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "16:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2026-12-22",
       "hora": "16:10",
@@ -30439,6 +31079,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6441",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "16:40",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -31418,6 +32074,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "18:50",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-22",
       "hora": "18:50",
@@ -31613,22 +32285,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-22",
       "hora": "19:10",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-22",
-      "hora": "19:10",
       "title_es": "Vengadores: Doomsday",
       "title_en": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
@@ -31638,6 +32294,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-22",
+      "hora": "19:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -31815,6 +32487,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "19:20",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -32131,7 +32819,7 @@
       "director": "Nathan Fielder, Lance Oppenheim",
       "country": "Estados Unidos",
       "year": 2026,
-      "duration": 175,
+      "duration": 174,
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/7e8b3b80f144a9d3e6aaa840a337c491",
@@ -32650,6 +33338,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "21:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Canning",
       "fecha": "2026-12-22",
       "hora": "21:30",
@@ -32903,6 +33607,22 @@
       "genre": "Comedia, Crimen",
       "letterboxd": "",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6467",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-22",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -34637,22 +35357,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-23",
       "hora": "12:30",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-23",
-      "hora": "12:30",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -34662,6 +35366,22 @@
       "duration": 150,
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-23",
+      "hora": "12:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -35210,6 +35930,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "14:00",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-23",
       "hora": "14:00",
@@ -35287,6 +36023,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "14:10",
+      "title_es": "Love Actually",
+      "title_en": "Love Actually",
+      "original_title": "Love Actually",
+      "director": "Richard Curtis",
+      "country": "Francia, Reino Unido",
+      "year": 2003,
+      "duration": 135,
+      "genre": "Romance, Drama",
+      "letterboxd": "https://letterboxd.com/film/love-actually/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -36330,6 +37082,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "16:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2026-12-23",
       "hora": "16:10",
@@ -36567,6 +37335,22 @@
       "genre": "Romance, Comedia",
       "letterboxd": "https://letterboxd.com/film/fallen-leaves-2023/",
       "ticket_url": "https://cosmos.uba.ar/pelicula?idPelicula=460",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "16:40",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -37562,6 +38346,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "18:50",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-23",
       "hora": "18:50",
@@ -37994,6 +38794,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "19:20",
+      "title_es": "Caballo Salvaje Nueve",
+      "title_en": "Caballo Salvaje Nueve",
+      "original_title": "Wild Horse Nine",
+      "director": "Martin McDonagh",
+      "country": "Reino Unido, Estados Unidos",
+      "year": 2026,
+      "duration": 117,
+      "genre": "Comedia, Crimen",
+      "letterboxd": "",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Pilar",
       "fecha": "2026-12-23",
       "hora": "19:20",
@@ -38387,7 +39203,7 @@
       "director": "Nathan Fielder, Lance Oppenheim",
       "country": "Estados Unidos",
       "year": 2026,
-      "duration": 175,
+      "duration": 174,
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/7e8b3b80f144a9d3e6aaa840a337c491",
@@ -38890,6 +39706,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "21:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
+      "ciclo": ""
+    },
+    {
       "cine": "Multiplex Canning",
       "fecha": "2026-12-23",
       "hora": "21:30",
@@ -39159,6 +39991,22 @@
       "genre": "",
       "letterboxd": "https://letterboxd.com/film/la-casa-2025/",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6347",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cine Lorca",
+      "fecha": "2026-12-23",
+      "hora": "22:00",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://cinelorca.wixsite.com/cine-lorca",
       "ciclo": ""
     },
     {
@@ -40426,22 +41274,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Centro Cultural Recoleta",
-      "fecha": "2026-12-24",
-      "hora": "18:00",
-      "title_es": "El campo en mí + Proyección del cortometraje Extraordinaria",
-      "title_en": "El campo en mí + Proyección del cortometraje Extraordinaria",
-      "original_title": "",
-      "director": "",
-      "country": "",
-      "year": null,
-      "duration": null,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "http://centroculturalrecoleta.org/agenda/el-campo-en-mi-proyeccion-del-cortometraje-extraordinaria",
-      "ciclo": ""
-    },
-    {
       "cine": "Centro Cultural Borges",
       "fecha": "2026-12-24",
       "hora": "19:00",
@@ -41639,6 +42471,38 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
       "ciclo": ""
     },
     {
@@ -45831,22 +46695,6 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Centro Cultural Recoleta",
-      "fecha": "2026-12-31",
-      "hora": "18:00",
-      "title_es": "El campo en mí + Proyección del cortometraje Extraordinaria",
-      "title_en": "El campo en mí + Proyección del cortometraje Extraordinaria",
-      "original_title": "",
-      "director": "",
-      "country": "",
-      "year": null,
-      "duration": null,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "http://centroculturalrecoleta.org/agenda/el-campo-en-mi-proyeccion-del-cortometraje-extraordinaria",
       "ciclo": ""
     },
     {

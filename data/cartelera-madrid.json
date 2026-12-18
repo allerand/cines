@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T02:34:09",
+  "updated": "2026-12-18T10:20:55",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 36,
@@ -39,8 +39,8 @@
       "publicadas": 81
     },
     "Golem Madrid": {
-      "scrapeadas": 96,
-      "publicadas": 96
+      "scrapeadas": 97,
+      "publicadas": 97
     },
     "Renoir Plaza de España": {
       "scrapeadas": 130,
@@ -7399,6 +7399,22 @@
       "genre": "Drama, Historia",
       "letterboxd": "https://letterboxd.com/film/rose-2026/",
       "ticket_url": "https://www.pillalas.com/pase/madrid/cines-princesa/rose/1101697/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Golem Madrid",
+      "fecha": "2026-12-21",
+      "hora": "16:10",
+      "title_es": "Go! Funeral",
+      "title_en": "Go! Funeral",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://www.golem.es/golem/urlcheck.php?idCine=8&perfCode=101444&eventCode=130019",
       "ciclo": ""
     },
     {
@@ -15822,14 +15838,14 @@
       "fecha": "2027-01-09",
       "hora": "20:30",
       "title_es": "Mako, el tiburón de la muerte",
-      "title_en": "Mako, el tiburón de la muerte",
+      "title_en": "Mako: The Jaws of Death",
       "original_title": "Mako: The Jaws of Death",
       "director": "William Grefé",
       "country": "Estados Unidos",
       "year": 1976,
       "duration": 86,
-      "genre": "Terror, Thriller",
-      "letterboxd": "",
+      "genre": "Thriller, Terror",
+      "letterboxd": "https://letterboxd.com/film/mako-the-jaws-of-death/",
       "ticket_url": "https://www.cinetecamadrid.com/programacion/mako-el-tiburon-de-la-muerte",
       "ciclo": ""
     },
