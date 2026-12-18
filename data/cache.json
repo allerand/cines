@@ -16277,8 +16277,10 @@
     "year": 1973,
     "duration": 93,
     "genre": "Terror",
+    "clase_titulo": "exacto",
     "title_es": "El hombre de mimbre",
-    "original_title": "The Wicker Man"
+    "original_title": "The Wicker Man",
+    "sin_hints": "título y duración"
   },
   "que perforado era mi valle|2026": {
     "url": "https://letterboxd.com/film/que-perforado-esta-mi-valle/",
@@ -43609,11 +43611,7 @@
     "director": "",
     "country": "",
     "year": null,
-    "duration": null,
-    "sin_ficha": "ninguna se llama así y lo que aparece no es estreno: Christmas Party (2023), Christmas Wonderland (2018), A Walt Disney Christmas (1982)",
-    "fecha": "2026-12-14",
-    "con_duracion": false,
-    "desempate": ""
+    "duration": null
   },
   "todo lo que no vemos|2026": {
     "url": "https://letterboxd.com/film/all-that-we-never-were/",
@@ -43777,8 +43775,8 @@
     "original_title": "The Ozu Diaries"
   },
   "principios de verano|1951": {
-    "url": "",
-    "title_en": "Principios de verano",
+    "url": "https://letterboxd.com/film/early-summer/",
+    "title_en": "Early Summer",
     "director": "Yasujirō Ozu",
     "country": "Japan",
     "year": 1951,
@@ -44052,7 +44050,8 @@
     "duration": 147,
     "title_es": "Mulholland Drive: Sueños, misterios y secretos",
     "original_title": "Mulholland Drive",
-    "genre": "Drama, Misterio"
+    "genre": "Drama, Misterio",
+    "clase_titulo": "exacto"
   },
   "ciudad de maría|2001": {
     "url": "https://letterboxd.com/film/ciudad-de-maria/",
@@ -44401,7 +44400,7 @@
   "hay unos tipos abajo|1985": {
     "url": "",
     "title_en": "Hay unos tipos abajo",
-    "director": "Rafael Filippelli, Emilio Alfaro",
+    "director": "Emilio Alfaro, Rafael Filippelli",
     "country": "Argentina",
     "year": 1985,
     "duration": 89,
@@ -44728,5 +44727,47 @@
     "genre": "Terror, Comedia",
     "title_es": "Terroríficamente muertos",
     "original_title": "Evil Dead II"
+  },
+  "cobarde": {
+    "url": "",
+    "title_en": "Cobarde",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "club nipón-ninja scroll de yoshiaki kawajiri 1993": {
+    "url": "",
+    "title_en": "CLUB NIPÓN-NINJA SCROLL de Yoshiaki Kawajiri 1993",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "club nipón-vampire hunter d de toyoo ashida 1985": {
+    "url": "",
+    "title_en": "CLUB NIPÓN-VAMPIRE HUNTER D de Toyoo Ashida 1985",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "perfume, una pelicula de maria gabriela epumer": {
+    "url": "https://letterboxd.com/film/perfume-una-pelicula-de-maria-gabriela-epumer/",
+    "title_en": "Perfume, una película de María Gabriela Epumer",
+    "director": "Lucía S. Ruiz",
+    "country": "Argentina, Uruguay",
+    "year": 2026,
+    "duration": 97,
+    "genre": "Documental",
+    "original_title": "Perfume"
+  },
+  "shivers- escalofrios": {
+    "url": "",
+    "title_en": "SHIVERS- ESCALOFRIOS",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
