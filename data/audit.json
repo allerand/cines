@@ -1842,6 +1842,12 @@
     "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (2 casos) en Cinema Club Lomas de Zamora…",
     "efimero": false
    },
+   "categorias/ba/titulo-gritado/-": {
+    "desde": "2026-12-18",
+    "sev": "AVISO",
+    "titulo": "Títulos con un tramo en mayúsculas (2 casos) en Cine Helios (2). Pasarlos por run._fix_caps. Por ejemplo:…",
+    "efimero": false
+   },
    "categorias/ba/titulo-no-es-pelicula/Amorina": {
     "desde": "2026-12-15",
     "sev": "ERROR",
@@ -1876,6 +1882,12 @@
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Títulos que quizás traen al director pegado (terminan en «de Nombre Apellido») (1 caso) en Cineteca…",
+    "efimero": false
+   },
+   "festivales/-/radar-sin-fecha/Festival Lumière en Buenos Aires": {
+    "desde": "2026-12-18",
+    "sev": "AVISO",
+    "titulo": "Festival Lumière en Buenos Aires: suele ser en febrero y el registro no tiene su próxima edición: buscar…",
     "efimero": false
    },
    "festivales/-/registro-incompleto/MADO": {
@@ -1926,12 +1938,6 @@
     "titulo": "10 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas.…",
     "efimero": false
    },
-   "fichas/ba/titulo-que-son-varias-peliculas/Centro Cultural Recoleta": {
-    "desde": "2026-11-28",
-    "sev": "ERROR",
-    "titulo": "Centro Cultural Recoleta: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
-    "efimero": false
-   },
    "fichas/madrid/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1942,12 +1948,6 @@
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "18 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas.…",
-    "efimero": false
-   },
-   "fichas/madrid/titulo-con-copete-pegado/Cineteca Madrid": {
-    "desde": "2026-11-18",
-    "sev": "ERROR",
-    "titulo": "Cineteca Madrid: el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de…",
     "efimero": false
    },
    "frescura/-/workflow-fallas/Post to Instagram": {
@@ -1990,6 +1990,12 @@
     "desde": "2026-12-10",
     "sev": "ERROR",
     "titulo": "Cines Pixel: sólo 2 película(s) distinta(s) en 70 funciones. Una sala de cadena nunca tiene tan poco: se está…",
+    "efimero": false
+   },
+   "fuentes/ba/rancio/Cinépolis Houssay": {
+    "desde": "2026-12-18",
+    "sev": "ERROR",
+    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está…",
     "efimero": false
    },
    "fuentes/ba/rancio/Multiplex Belgrano": {
@@ -2151,13 +2157,6 @@
     "titulo": "MALBA: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
     "efimero": false,
     "cerrado": "2026-11-20"
-   },
-   "categorias/ba/titulo-gritado/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Títulos con un tramo en mayúsculas (7 casos, 8 funciones) en Arthaus, Bellas Artes (2), Centro Cultural…",
-    "efimero": false,
-    "cerrado": "2026-12-01"
    },
    "categorias/ba/titulo-parece-ciclo/Cacodelphia": {
     "desde": "2026-11-25",
@@ -2418,12 +2417,12 @@
     "efimero": false,
     "cerrado": "2026-12-04"
    },
-   "fichas/ba/titulo-que-son-varias-peliculas/Filo Cine": {
-    "desde": "2026-11-16",
+   "fichas/ba/titulo-que-son-varias-peliculas/Centro Cultural Recoleta": {
+    "desde": "2026-11-28",
     "sev": "ERROR",
-    "titulo": "Filo Cine: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
+    "titulo": "Centro Cultural Recoleta: hay funciones cuyo título son varias películas juntas (o una película más una charla): así no matchean…",
     "efimero": false,
-    "cerrado": "2026-11-19"
+    "cerrado": "2026-12-18"
    },
    "fichas/madrid/director-que-no-es-un-nombre/-": {
     "desde": "2026-12-04",
@@ -2445,6 +2444,13 @@
     "titulo": "9 funciones sin link de Letterboxd: Cines Callao (9/12).",
     "efimero": false,
     "cerrado": "2026-12-11"
+   },
+   "fichas/madrid/titulo-con-copete-pegado/Cineteca Madrid": {
+    "desde": "2026-11-18",
+    "sev": "ERROR",
+    "titulo": "Cineteca Madrid: el título en realidad es el copete del ciclo o una actividad, no una película (×6). Ejemplo: 'Relatos de…",
+    "efimero": false,
+    "cerrado": "2026-12-18"
    },
    "fichas/madrid/titulo-que-son-varias-peliculas/Artistic Metropol": {
     "desde": "2026-12-12",
@@ -2669,13 +2675,6 @@
     "titulo": "Casa del Bicentenario publica 9 funciones, pero su scraper avisa: el listado no contesta (HTTP Error 403:…",
     "efimero": false,
     "cerrado": "2026-12-01"
-   },
-   "fuentes/ba/scraper-avisa/Cine Cosmos": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Cine Cosmos publica 24 funciones, pero su scraper avisa: cosmos.uba.ar no contesta (HTTP Error 503:…",
-    "efimero": false,
-    "cerrado": "2026-11-19"
    },
    "fuentes/ba/scraper-avisa/Cine Gaumont": {
     "desde": "2026-11-25",
