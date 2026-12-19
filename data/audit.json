@@ -1812,22 +1812,10 @@
     "titulo": "Funciones cuyo ciclo es el mismo título (1 caso) en Sala Lúcida. El ciclo va vacío. Por ejemplo: 16/12…",
     "efimero": false
    },
-   "categorias/ba/director-con-numeros/-": {
-    "desde": "2026-12-13",
-    "sev": "AVISO",
-    "titulo": "Directores con años o duraciones adentro (4 casos) en Sala Lúcida (4). El scraper leyó la ficha entera.…",
-    "efimero": false
-   },
    "categorias/ba/director-relleno/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
     "titulo": "Directores de relleno («Desconocido», «Varios») (1 caso, 4 funciones) en Hasta Trilce. Mejor vacío. Por…",
-    "efimero": false
-   },
-   "categorias/ba/sala-desconocida/Videoclub Ichi": {
-    "desde": "2026-12-10",
-    "sev": "ERROR",
-    "titulo": "Videoclub Ichi: hay funciones en una sala que la web no conoce (1 caso). Sumarla a index.html (chip y dirección) o…",
     "efimero": false
    },
    "categorias/ba/titulo-con-director/Centro Cultural 25 de Mayo": {
@@ -1950,6 +1938,12 @@
     "titulo": "18 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas.…",
     "efimero": false
    },
+   "frescura/-/workflow-fallando/Scrape cartelera (sin postear a IG)": {
+    "desde": "2026-12-19",
+    "sev": "ERROR",
+    "titulo": "Scrape cartelera (sin postear a IG): su última corrida falló (el 19/12); en la semana fallaron 1 de 7. Mirala en Actions.",
+    "efimero": false
+   },
    "frescura/-/workflow-fallas/Post to Instagram": {
     "desde": "2026-11-18",
     "sev": "AVISO",
@@ -1978,6 +1972,18 @@
     "desde": "2026-12-03",
     "sev": "ERROR",
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
+    "efimero": false
+   },
+   "fuentes/ba/floja/Cine York": {
+    "desde": "2026-12-19",
+    "sev": "AVISO",
+    "titulo": "Cine York está por debajo de lo habitual: 7 funciones de 7 películas, contra ~22 de siempre.",
+    "efimero": false
+   },
+   "fuentes/ba/floja/Sala Lúcida": {
+    "desde": "2026-12-19",
+    "sev": "AVISO",
+    "titulo": "Sala Lúcida está por debajo de lo habitual: 4 funciones de 4 películas, contra ~11 de siempre.",
     "efimero": false
    },
    "fuentes/ba/horizonte/-": {
@@ -2070,6 +2076,12 @@
     "titulo": "Centro Cultural de la Cooperación: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
     "efimero": false
    },
+   "fuentes/ba/sin-funciones/Cineclub Turdera": {
+    "desde": "2026-11-28",
+    "sev": "AVISO",
+    "titulo": "Cineclub Turdera lleva 1 día sin ninguna función (traía ~1 por día); entra y sale del cero seguido, puede…",
+    "efimero": false
+   },
    "fuentes/ba/sin-funciones/Filo Cine": {
     "desde": "2026-12-12",
     "sev": "ERROR",
@@ -2078,14 +2090,20 @@
    },
    "fuentes/ba/sin-funciones/Lumiton": {
     "desde": "2026-12-17",
-    "sev": "AVISO",
-    "titulo": "Lumiton lleva 1 día sin ninguna función (traía ~1 por día); entra y sale del cero seguido, puede que no…",
+    "sev": "ERROR",
+    "titulo": "Lumiton: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Sala Lugones": {
     "desde": "2026-12-14",
     "sev": "ERROR",
     "titulo": "Sala Lugones: no tiene ninguna función (traía ~17 por día). Revisá su scraper.",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Videoclub Ichi": {
+    "desde": "2026-12-19",
+    "sev": "AVISO",
+    "titulo": "Videoclub Ichi lleva 1 día sin ninguna función (traía ~1 por día); entra y sale del cero seguido, puede…",
     "efimero": false
    },
    "fuentes/madrid/de-cache/Cines Ideal": {
@@ -2144,6 +2162,13 @@
     "efimero": false,
     "cerrado": "2026-11-29"
    },
+   "categorias/ba/director-con-numeros/-": {
+    "desde": "2026-12-13",
+    "sev": "AVISO",
+    "titulo": "Directores con años o duraciones adentro (4 casos) en Sala Lúcida (4). El scraper leyó la ficha entera.…",
+    "efimero": false,
+    "cerrado": "2026-12-19"
+   },
    "categorias/ba/sala-desconocida/Cineclub Florida": {
     "desde": "2026-12-02",
     "sev": "ERROR",
@@ -2151,12 +2176,12 @@
     "efimero": false,
     "cerrado": "2026-12-04"
    },
-   "categorias/ba/titulo-con-director/MALBA": {
-    "desde": "2026-11-16",
+   "categorias/ba/sala-desconocida/Videoclub Ichi": {
+    "desde": "2026-12-10",
     "sev": "ERROR",
-    "titulo": "MALBA: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
+    "titulo": "Videoclub Ichi: hay funciones en una sala que la web no conoce (1 caso). Sumarla a index.html (chip y dirección) o…",
     "efimero": false,
-    "cerrado": "2026-11-20"
+    "cerrado": "2026-12-19"
    },
    "categorias/ba/titulo-parece-ciclo/Cacodelphia": {
     "desde": "2026-11-25",
@@ -2263,13 +2288,6 @@
     "efimero": false,
     "cerrado": "2026-11-26"
    },
-   "categorias/madrid/titulo-con-director/Cine Estudio": {
-    "desde": "2026-11-19",
-    "sev": "ERROR",
-    "titulo": "Cine Estudio: el título trae al director pegado (1 caso). El scraper tiene que partirlo: sin eso no encuentra la ficha.…",
-    "efimero": false,
-    "cerrado": "2026-11-20"
-   },
    "categorias/madrid/titulo-con-ficha/-": {
     "desde": "2026-12-03",
     "sev": "AVISO",
@@ -2339,13 +2357,6 @@
     "titulo": "Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires (2 funciones en Sala Lúcida)…",
     "efimero": false,
     "cerrado": "2026-12-01"
-   },
-   "festivales/-/suelto/Semana del 41° Festival Internacional MDQ en Gaumont": {
-    "desde": "2026-11-19",
-    "sev": "AVISO",
-    "titulo": "Semana del 41° Festival Internacional MDQ en Gaumont (7 funciones en Cine Gaumont) aparece en la pestaña…",
-    "efimero": false,
-    "cerrado": "2026-11-20"
    },
    "festivales/-/suelto/Semana del Festival de Biarritz en Buenos Aires": {
     "desde": "2026-11-27",
@@ -2655,13 +2666,6 @@
     "efimero": false,
     "cerrado": "2026-12-10"
    },
-   "fuentes/ba/fuente-inestable/Casa del Bicentenario": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Casa del Bicentenario: su fuente contestó 2 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
-    "efimero": false,
-    "cerrado": "2026-11-20"
-   },
    "fuentes/ba/fuente-inestable/Centro Cultural Borges": {
     "desde": "2026-12-03",
     "sev": "AVISO",
@@ -2724,13 +2728,6 @@
     "titulo": "Cineclub Farus: lleva 4 días sin ninguna función (traía ~4 por día), pero la fuente publica 4 eventos por venir en Central…",
     "efimero": false,
     "cerrado": "2026-12-03"
-   },
-   "fuentes/ba/sin-funciones/Cineclub Turdera": {
-    "desde": "2026-11-28",
-    "sev": "ERROR",
-    "titulo": "Cineclub Turdera: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
-    "efimero": false,
-    "cerrado": "2026-12-12"
    },
    "fuentes/ba/sin-funciones/Club Lucero": {
     "desde": "2026-11-28",
