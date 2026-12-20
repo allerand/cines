@@ -43786,13 +43786,13 @@
     "original_title": "麦秋"
   },
   "la chica que saltaba a través del tiempo|2006": {
-    "url": "",
-    "title_en": "La chica que saltaba a través del tiempo",
+    "url": "https://letterboxd.com/film/the-girl-who-leapt-through-time/",
+    "title_en": "The Girl Who Leapt Through Time",
     "director": "Mamoru Hosoda",
     "country": "Japan",
     "year": 2006,
     "duration": 98,
-    "genre": "Fantasía, Animación",
+    "genre": "Drama, Fantasía",
     "title_es": "La chica que saltaba a través del tiempo",
     "original_title": "時をかける少女"
   },
@@ -44614,7 +44614,8 @@
     "duration": 133,
     "genre": "Drama, Comedia",
     "title_es": "Los que se quedan",
-    "original_title": "The Holdovers"
+    "original_title": "The Holdovers",
+    "clase_titulo": "exacto"
   },
   "el grinch (doblada)|2000": {
     "url": "",
@@ -44898,5 +44899,13 @@
     "duration": 88,
     "genre": "Drama, Comedia",
     "original_title": "Las olas"
+  },
+  "el padrino": {
+    "url": "",
+    "title_en": "El Padrino",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
