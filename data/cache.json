@@ -22170,12 +22170,15 @@
     "duration": null
   },
   "la casa": {
-    "url": "",
-    "title_en": "LA CASA",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "url": "https://letterboxd.com/film/la-casa/",
+    "title_en": "La casa",
+    "director": "Gustavo Fontán",
+    "country": "Argentina, Spain",
+    "year": 2012,
+    "duration": 62,
+    "genre": "Documental",
+    "clase_titulo": "exacto",
+    "sin_hints": "la más nueva que se llama así"
   },
   "ficuba": {
     "url": "",
@@ -44396,7 +44399,7 @@
   "hay unos tipos abajo|1985": {
     "url": "",
     "title_en": "Hay unos tipos abajo",
-    "director": "Emilio Alfaro, Rafael Filippelli",
+    "director": "Rafael Filippelli, Emilio Alfaro",
     "country": "Argentina",
     "year": 1985,
     "duration": 89,
