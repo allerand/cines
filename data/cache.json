@@ -38529,7 +38529,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-17",
+    "fecha": "2026-12-21",
     "con_duracion": false,
     "desempate": ""
   },
@@ -43746,10 +43746,12 @@
   "ebullición|2025": {
     "url": "",
     "title_en": "Ebullición",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "director": "Diego García-Vega, Jaime Dezcallar",
+    "country": "Spain",
+    "year": 2025,
+    "duration": null,
+    "genre": "Documental",
+    "original_title": "Ebullición"
   },
   "plaza nueva a las diez|2025": {
     "url": "https://letterboxd.com/film/plaza-nueva-a-las-diez/",
@@ -43935,13 +43937,10 @@
   "¡que bello es vivir!": {
     "url": "",
     "title_en": "¡QUE BELLO ES VIVIR!",
-    "director": "Frank Capra",
-    "country": "United States",
-    "year": 1946,
-    "duration": 131,
-    "genre": "Drama, Familiar",
-    "title_es": "¡Qué bello es vivir!",
-    "original_title": "It's a Wonderful Life"
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   },
   "talento para matar": {
     "url": "",
@@ -44397,7 +44396,7 @@
   "hay unos tipos abajo|1985": {
     "url": "",
     "title_en": "Hay unos tipos abajo",
-    "director": "Rafael Filippelli, Emilio Alfaro",
+    "director": "Emilio Alfaro, Rafael Filippelli",
     "country": "Argentina",
     "year": 1985,
     "duration": 89,
@@ -44541,9 +44540,11 @@
     "url": "",
     "title_en": "La Facultad de Química Industrial e Ingeniería de Santa Fe",
     "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "country": "Argentina",
+    "year": 1928,
+    "duration": 30,
+    "genre": "Documental",
+    "original_title": "La Facultad de Química Industrial e Ingeniería de Santa Fe"
   },
   "paseos sin rumbo entre géneros: fotografía y cine de vanguardia checos": {
     "url": "",
