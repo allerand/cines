@@ -2170,14 +2170,8 @@
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
-    "sev": "AVISO",
-    "titulo": "Casa de la Lectura y la Escritura lleva 11 días sin ninguna función (traía ~1 por día) y su sonda tampoco…",
-    "efimero": false
-   },
-   "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
-    "desde": "2026-12-20",
     "sev": "ERROR",
-    "titulo": "Centro Cultural 25 de Mayo: lleva 1 día sin ninguna función (traía ~1 por día), pero la fuente publica 5 ítems en la listing. El…",
+    "titulo": "Casa de la Lectura y la Escritura: lleva 11 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural Munro": {
@@ -2802,6 +2796,13 @@
     "titulo": "Biblioteca Nacional: lleva 2 días sin ninguna función (traía ~2 por día), pero la fuente publica 2 ítems en la listing. El…",
     "efimero": false,
     "cerrado": "2026-12-02"
+   },
+   "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
+    "desde": "2026-12-20",
+    "sev": "ERROR",
+    "titulo": "Centro Cultural 25 de Mayo: lleva 1 día sin ninguna función (traía ~1 por día), pero la fuente publica 5 ítems en la listing. El…",
+    "efimero": false,
+    "cerrado": "2026-12-21"
    },
    "fuentes/ba/sin-funciones/Cine Cosmos": {
     "desde": "2026-12-10",
