@@ -12257,6 +12257,7 @@ def scrape_mula(semanas: int = 9) -> list[Screening]:
 
 CALIGARI_URL = "https://caligari.com.ar/autores/"
 CALIGARI_CICLO = "Caligari Autores"          # el `ciclo` de data/festivales.json
+CALIGARI_MANUAL_PATH = Path(__file__).parent / "data" / "caligari_manual.json"
 _CALIGARI_SALAS = {"gaumont": "Cine Gaumont", "multiplex belgrano": "Multiplex Belgrano",
                    "lorca": "Cine Lorca", "cacodelphia": "Cacodelphia"}
 _CALIGARI_CUANDO_RE = re.compile(
@@ -12351,6 +12352,27 @@ def _caligari_calendario(js: str) -> list[Screening]:
     return result
 
 
+def _sumar_caligari_manual(funciones: list[Screening], del_mes: list[Screening]) -> list[Screening]:
+    """Agrega lo cargado a mano (data/caligari_manual.json) que la página ya no
+    muestra: el calendario es de un mes solo, y cuando pasen a febrero lo que
+    quede de enero desaparece de ahí. En el mes que el calendario sí muestra
+    manda la página, así una función que muevan o levanten no queda fantasma."""
+    if not CALIGARI_MANUAL_PATH.exists():
+        return funciones
+    try:
+        filas = json.loads(CALIGARI_MANUAL_PATH.read_text(encoding="utf-8"))["screenings"]
+    except Exception as e:
+        print(f"[caligari_manual.json ilegible: {e}]", end=" ", flush=True)
+        return funciones
+    meses = {s.fecha[:7] for s in del_mes}
+    en_pagina = {(s.cine, titulo_norm(s.title)) for s in funciones if s not in del_mes}
+    return funciones + [
+        Screening(ticket_url=f.get("ticket_url") or CALIGARI_URL,
+                  **{k: v for k, v in f.items() if k != "ticket_url"})
+        for f in filas
+        if f["fecha"][:7] not in meses and (f["cine"], titulo_norm(f["title"])) not in en_pagina]
+
+
 def scrape_caligari(semanas: int = 9) -> Optional[list[Screening]]:
     """Lo que viene de Caligari, o None si la página no se pudo leer."""
     try:
@@ -12371,6 +12393,7 @@ def scrape_caligari(semanas: int = 9) -> Optional[list[Screening]]:
     if not funciones:
         print("[caligari: ninguna función con el formato de siempre]", end=" ", flush=True)
         return None
+    funciones = _sumar_caligari_manual(funciones, del_mes)
     hasta = hoy + timedelta(weeks=semanas)
     return [s for s in funciones if hoy <= date.fromisoformat(s.fecha) <= hasta]
 

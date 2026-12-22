@@ -1,0 +1,284 @@
+{
+  "_comment": "Funciones de Caligari Autores cargadas a mano a pedido de Mateo (22/12/2026), copiadas de caligari.com.ar/autores. En el mes que muestra el calendario de esa página manda la página; éstas cubren los meses que ya no muestra. Las pasadas se caen solas. Ver _sumar_caligari_manual en scraper.py.",
+  "screenings": [
+    {
+      "cine": "Cine Gaumont",
+      "title": "¡Qué bello es vivir!",
+      "fecha": "2026-12-23",
+      "hora": "19:30",
+      "director": "Frank Capra",
+      "year": 1946,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Citizen Kane",
+      "fecha": "2026-12-30",
+      "hora": "19:30",
+      "director": "Orson Welles",
+      "year": 1941,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Multiplex Belgrano",
+      "title": "Serpico",
+      "fecha": "2027-01-05",
+      "hora": "21:00",
+      "director": "Sidney Lumet",
+      "year": 1973,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Intriga internacional",
+      "fecha": "2027-01-07",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1959,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "La soga",
+      "fecha": "2027-01-08",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1948,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Psicosis",
+      "fecha": "2027-01-09",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1960,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "La ventana indiscreta",
+      "fecha": "2027-01-10",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1954,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "El hombre equivocado",
+      "fecha": "2027-01-11",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1956,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Marnie",
+      "fecha": "2027-01-12",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1964,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Multiplex Belgrano",
+      "title": "All the Presidents Men",
+      "fecha": "2027-01-12",
+      "hora": "21:00",
+      "director": "Alan J. Pakula",
+      "year": 1976,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "12 Angry Men",
+      "fecha": "2027-01-13",
+      "hora": "19:30",
+      "director": "Sidney Lumet",
+      "year": 1957,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Tuyo es mi corazón",
+      "fecha": "2027-01-14",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1946,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Vértigo",
+      "fecha": "2027-01-15",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1958,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Los pájaros",
+      "fecha": "2027-01-16",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1963,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "La soga",
+      "fecha": "2027-01-17",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1948,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Cuéntame tu vida",
+      "fecha": "2027-01-18",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1945,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "La llamada fatal",
+      "fecha": "2027-01-19",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1954,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Multiplex Belgrano",
+      "title": "Out of the Past",
+      "fecha": "2027-01-19",
+      "hora": "21:00",
+      "director": "Jacques Tourneur",
+      "year": 1947,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Intriga internacional",
+      "fecha": "2027-01-20",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1959,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Para atrapar al ladrón",
+      "fecha": "2027-01-21",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1955,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "La ventana indiscreta",
+      "fecha": "2027-01-22",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1954,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Vértigo",
+      "fecha": "2027-01-23",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1958,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "El hombre que sabía demasiado",
+      "fecha": "2027-01-24",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1956,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Marnie",
+      "fecha": "2027-01-25",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1964,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "El hombre equivocado",
+      "fecha": "2027-01-26",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1956,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Multiplex Belgrano",
+      "title": "Down by Law",
+      "fecha": "2027-01-26",
+      "hora": "21:00",
+      "director": "Jim Jarmusch",
+      "year": 1986,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Funny Games US",
+      "fecha": "2027-01-27",
+      "hora": "19:30",
+      "director": "Michael Haneke",
+      "year": 2007,
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Los pájaros",
+      "fecha": "2027-01-28",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1963,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Trama macabra",
+      "fecha": "2027-01-29",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1976,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Tuyo es mi corazón",
+      "fecha": "2027-01-30",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1946,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "title": "Para atrapar al ladrón",
+      "fecha": "2027-01-31",
+      "hora": "19:00",
+      "director": "Alfred Hitchcock",
+      "year": 1955,
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    }
+  ]
+}

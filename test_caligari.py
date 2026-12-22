@@ -7,6 +7,7 @@ Test local de Caligari Autores (caligari.com.ar/autores), sin red:
 La página es la del 22/12/2026, recortada: dos funciones en el Gaumont, una
 agotada y otra sin venta todavía, con el link de otra película en el botón.
 """
+import json
 from datetime import date
 
 from bs4 import BeautifulSoup
@@ -115,6 +116,16 @@ assert sumar_caligari(una, de_caligari[1:]) == (1, 0) and una[0]["hora"] == "20:
 dos = [fila(G, "2026-12-30", h, "Citizen Kane") for h in ("17:00", "22:00")]
 assert sumar_caligari(dos, de_caligari[1:]) == (0, 0) and not any(s["ciclo"] for s in dos)
 print("✓ marca la de la sala, agrega la que falta y no duplica")
+
+# Lo cargado a mano: completa los meses que el calendario ya no muestra.
+manuales = json.loads(scraper.CALIGARI_MANUAL_PATH.read_text(encoding="utf-8"))["screenings"]
+assert len(manuales) == 31 and {f["cine"] for f in manuales} <= set(scraper._CALIGARI_SALAS.values())
+con_enero = scraper._sumar_caligari_manual([kane] + cal, cal)
+assert [s.title for s in con_enero if s.fecha < "2027"] == ["Citizen Kane", "¡Qué bello es vivir!"], con_enero
+assert len([s for s in con_enero if s.fecha >= "2027"]) == len(cal)         # enero: manda la página
+febrero = [scraper.Screening(cine="Cine Lorca", title="X", fecha="2027-02-04", hora="20:00")]
+assert len(scraper._sumar_caligari_manual(list(febrero), febrero)) == 32     # enero: lo de a mano
+print("✓ lo cargado a mano cubre lo que la página deja de mostrar, sin fantasmas")
 
 # Página caída o cambiada: None, que para run.py es "valen las de ayer".
 for falsa in (lambda u: (_ for _ in ()).throw(OSError("timeout")),
