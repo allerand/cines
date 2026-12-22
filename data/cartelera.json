@@ -41,7 +41,7 @@
     },
     "Cine Gaumont": {
       "scrapeadas": 21,
-      "publicadas": 22
+      "publicadas": 47
     },
     "Cine Helios": {
       "scrapeadas": 13,
@@ -112,7 +112,7 @@
     },
     "Multiplex Belgrano": {
       "scrapeadas": 0,
-      "publicadas": 28
+      "publicadas": 32
     },
     "Multiplex Canning": {
       "scrapeadas": 0,
@@ -31830,6 +31830,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Multiplex Belgrano",
+      "fecha": "2027-01-05",
+      "hora": "21:00",
+      "title_es": "Serpico",
+      "title_en": "Serpico",
+      "original_title": "",
+      "director": "Sidney Lumet",
+      "country": "Estados Unidos, Italia",
+      "year": 1973,
+      "duration": 129,
+      "genre": "Drama, Crimen",
+      "letterboxd": "https://letterboxd.com/film/serpico/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores"
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2027-01-05",
       "hora": "22:00",
@@ -33014,6 +33030,22 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-07",
+      "hora": "19:00",
+      "title_es": "Intriga internacional",
+      "title_en": "North by Northwest",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1959,
+      "duration": 137,
+      "genre": "Misterio, Aventura",
+      "letterboxd": "https://letterboxd.com/film/north-by-northwest/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-07",
       "hora": "21:00",
@@ -33046,6 +33078,22 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-08",
+      "hora": "19:00",
+      "title_es": "La soga",
+      "title_en": "La soga",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1948,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-09",
       "hora": "18:00",
@@ -33060,6 +33108,22 @@
       "letterboxd": "https://letterboxd.com/film/perfume-una-pelicula-de-maria-gabriela-epumer/",
       "ticket_url": "https://cinehelios.adro.studio/pelicula/45/b5b48e7fbdb434362ad503050a3bd1ec",
       "ciclo": "Cine INCAA"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-09",
+      "hora": "19:00",
+      "title_es": "Psicosis",
+      "title_en": "Psycho",
+      "original_title": "Psycho",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1960,
+      "duration": 109,
+      "genre": "Misterio, Thriller",
+      "letterboxd": "https://letterboxd.com/film/psycho/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "Cine Helios",
@@ -33078,6 +33142,38 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-10",
+      "hora": "19:00",
+      "title_es": "La ventana indiscreta",
+      "title_en": "Rear Window",
+      "original_title": "Rear Window",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1954,
+      "duration": 113,
+      "genre": "Thriller, Misterio",
+      "letterboxd": "https://letterboxd.com/film/rear-window/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-11",
+      "hora": "19:00",
+      "title_es": "El hombre equivocado",
+      "title_en": "El hombre equivocado",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1956,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-12",
       "hora": "18:30",
@@ -33094,6 +33190,38 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-12",
+      "hora": "19:00",
+      "title_es": "Marnie",
+      "title_en": "Marnie",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1964,
+      "duration": 130,
+      "genre": "Romance, Misterio",
+      "letterboxd": "https://letterboxd.com/film/marnie/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Multiplex Belgrano",
+      "fecha": "2027-01-12",
+      "hora": "21:00",
+      "title_es": "All the Presidents Men",
+      "title_en": "All the President's Men",
+      "original_title": "",
+      "director": "Alan J. Pakula",
+      "country": "Estados Unidos",
+      "year": 1976,
+      "duration": 138,
+      "genre": "Misterio, Thriller",
+      "letterboxd": "https://letterboxd.com/film/all-the-presidents-men/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores"
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-13",
       "hora": "18:30",
@@ -33108,6 +33236,22 @@
       "letterboxd": "https://letterboxd.com/film/perfume-una-pelicula-de-maria-gabriela-epumer/",
       "ticket_url": "https://cinehelios.adro.studio/pelicula/45/b5b48e7fbdb434362ad503050a3bd1ec",
       "ciclo": "Cine INCAA"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-13",
+      "hora": "19:30",
+      "title_es": "12 Angry Men",
+      "title_en": "12 Angry Men",
+      "original_title": "12 Angry Men",
+      "director": "Sidney Lumet",
+      "country": "Estados Unidos",
+      "year": 1957,
+      "duration": 97,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/12-angry-men/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores"
     },
     {
       "cine": "MALBA",
@@ -33140,6 +33284,22 @@
       "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/2bd7db3851134dd6a9ca90a911a24e88",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-14",
+      "hora": "19:00",
+      "title_es": "Tuyo es mi corazón",
+      "title_en": "Tuyo es mi corazón",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1946,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "MALBA",
@@ -33236,6 +33396,22 @@
       "letterboxd": "https://letterboxd.com/film/sofia-e-a-educacao-sexual/",
       "ticket_url": "",
       "ciclo": "Festival MADO"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-15",
+      "hora": "19:00",
+      "title_es": "Vértigo",
+      "title_en": "Vertigo",
+      "original_title": "Vertigo",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1958,
+      "duration": 128,
+      "genre": "Thriller, Romance",
+      "letterboxd": "https://letterboxd.com/film/vertigo/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "MALBA",
@@ -33382,6 +33558,22 @@
       "ciclo": "Ciclo de Cine solidario: Todos con Venezuela"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-16",
+      "hora": "19:00",
+      "title_es": "Los pájaros",
+      "title_en": "The Birds",
+      "original_title": "The Birds",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1963,
+      "duration": 119,
+      "genre": "Terror, Thriller",
+      "letterboxd": "https://letterboxd.com/film/the-birds/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "MALBA",
       "fecha": "2027-01-16",
       "hora": "20:00",
@@ -33510,6 +33702,22 @@
       "ciclo": "Festival MADO"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-17",
+      "hora": "19:00",
+      "title_es": "La soga",
+      "title_en": "La soga",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1948,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "Museo del Cine",
       "fecha": "2027-01-18",
       "hora": "15:00",
@@ -33540,6 +33748,22 @@
       "letterboxd": "https://letterboxd.com/film/a-media-luz/",
       "ticket_url": "",
       "ciclo": "Festival MADO"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-18",
+      "hora": "19:00",
+      "title_es": "Cuéntame tu vida",
+      "title_en": "Cuéntame tu vida",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1945,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/spellbound/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "MALBA",
@@ -33606,6 +33830,22 @@
       "ciclo": "Festival MADO"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-19",
+      "hora": "19:00",
+      "title_es": "La llamada fatal",
+      "title_en": "La llamada fatal",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1954,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "Hasta Trilce",
       "fecha": "2027-01-19",
       "hora": "21:00",
@@ -33620,6 +33860,22 @@
       "letterboxd": "https://letterboxd.com/film/marriage-in-buenos-aires/",
       "ticket_url": "",
       "ciclo": "Festival MADO"
+    },
+    {
+      "cine": "Multiplex Belgrano",
+      "fecha": "2027-01-19",
+      "hora": "21:00",
+      "title_es": "Out of the Past",
+      "title_en": "Out of the Past",
+      "original_title": "",
+      "director": "Jacques Tourneur",
+      "country": "Estados Unidos",
+      "year": 1947,
+      "duration": 97,
+      "genre": "Thriller, Crimen",
+      "letterboxd": "https://letterboxd.com/film/out-of-the-past/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores"
     },
     {
       "cine": "Museo del Cine",
@@ -33668,6 +33924,22 @@
       "letterboxd": "",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/673",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-20",
+      "hora": "19:00",
+      "title_es": "Intriga internacional",
+      "title_en": "North by Northwest",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1959,
+      "duration": 137,
+      "genre": "Misterio, Aventura",
+      "letterboxd": "https://letterboxd.com/film/north-by-northwest/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "MALBA",
@@ -33780,6 +34052,22 @@
       "letterboxd": "",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/674",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-21",
+      "hora": "19:00",
+      "title_es": "Para atrapar al ladrón",
+      "title_en": "To Catch a Thief",
+      "original_title": "To Catch a Thief",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1955,
+      "duration": 106,
+      "genre": "Romance, Thriller",
+      "letterboxd": "https://letterboxd.com/film/to-catch-a-thief/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "MALBA",
@@ -33908,6 +34196,22 @@
       "letterboxd": "https://letterboxd.com/film/the-swimmers-2026/",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/670",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-22",
+      "hora": "19:00",
+      "title_es": "La ventana indiscreta",
+      "title_en": "Rear Window",
+      "original_title": "Rear Window",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1954,
+      "duration": 113,
+      "genre": "Thriller, Misterio",
+      "letterboxd": "https://letterboxd.com/film/rear-window/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "MALBA",
@@ -34070,6 +34374,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-23",
+      "hora": "19:00",
+      "title_es": "Vértigo",
+      "title_en": "Vertigo",
+      "original_title": "Vertigo",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1958,
+      "duration": 128,
+      "genre": "Thriller, Romance",
+      "letterboxd": "https://letterboxd.com/film/vertigo/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "MALBA",
       "fecha": "2027-01-23",
       "hora": "19:30",
@@ -34230,6 +34550,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-24",
+      "hora": "19:00",
+      "title_es": "El hombre que sabía demasiado",
+      "title_en": "El hombre que sabía demasiado",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1956,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "MALBA",
       "fecha": "2027-01-24",
       "hora": "20:00",
@@ -34294,6 +34630,70 @@
       "ciclo": "Festival MADO"
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-25",
+      "hora": "19:00",
+      "title_es": "Marnie",
+      "title_en": "Marnie",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1964,
+      "duration": 130,
+      "genre": "Romance, Misterio",
+      "letterboxd": "https://letterboxd.com/film/marnie/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-26",
+      "hora": "19:00",
+      "title_es": "El hombre equivocado",
+      "title_en": "El hombre equivocado",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1956,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Multiplex Belgrano",
+      "fecha": "2027-01-26",
+      "hora": "21:00",
+      "title_es": "Down by Law",
+      "title_en": "Down by Law",
+      "original_title": "",
+      "director": "Jim Jarmusch",
+      "country": "Estados Unidos, Alemania",
+      "year": 1986,
+      "duration": 106,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/down-by-law/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-27",
+      "hora": "19:30",
+      "title_es": "Funny Games US",
+      "title_en": "Funny Games",
+      "original_title": "",
+      "director": "Michael Haneke",
+      "country": "Estados Unidos, Austria",
+      "year": 2007,
+      "duration": 111,
+      "genre": "Thriller, Terror",
+      "letterboxd": "https://letterboxd.com/film/funny-games-us/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores"
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2027-01-28",
       "hora": "18:00",
@@ -34308,6 +34708,38 @@
       "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/2bd7db3851134dd6a9ca90a911a24e88",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-28",
+      "hora": "19:00",
+      "title_es": "Los pájaros",
+      "title_en": "The Birds",
+      "original_title": "The Birds",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1963,
+      "duration": 119,
+      "genre": "Terror, Thriller",
+      "letterboxd": "https://letterboxd.com/film/the-birds/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-29",
+      "hora": "19:00",
+      "title_es": "Trama macabra",
+      "title_en": "Trama macabra",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1976,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "Cine Helios",
@@ -34342,6 +34774,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-30",
+      "hora": "19:00",
+      "title_es": "Tuyo es mi corazón",
+      "title_en": "Tuyo es mi corazón",
+      "original_title": "",
+      "director": "Alfred Hitchcock",
+      "country": "",
+      "year": 1946,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-31",
       "hora": "16:00",
@@ -34356,6 +34804,22 @@
       "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
       "ticket_url": "https://cinehelios.adro.studio/pelicula/45/7d2122ba70f9f809a14425001749d7c9",
       "ciclo": "Cine INCAA"
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2027-01-31",
+      "hora": "19:00",
+      "title_es": "Para atrapar al ladrón",
+      "title_en": "To Catch a Thief",
+      "original_title": "To Catch a Thief",
+      "director": "Alfred Hitchcock",
+      "country": "Estados Unidos",
+      "year": 1955,
+      "duration": 106,
+      "genre": "Romance, Thriller",
+      "letterboxd": "https://letterboxd.com/film/to-catch-a-thief/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
       "cine": "Centro Cultural Borges",

@@ -56,6 +56,37 @@ assert leer(bloque("X", "Y, 2020", "Miércoles 23 de Diciembre · 20 hs", "Otra 
 print("✓ las cuatro salas; un día que no coincide o una sala desconocida no salen")
 
 
+# El calendario del mes: los renglones comentados son borradores.
+CAL = """
+  /* DATOS DEL MES */
+  var CAL = {
+    anio: 2027,
+    mes: 1,                 // 1 = enero
+    linkPorDefecto: 'https://caligari.com.ar/proyecciones/',
+    ciclos: {
+      martes:    { nombre: 'Martes en Belgrano', color: '#7d4f8f' },
+      hitchcock: { nombre: 'Ciclo Hitchcock', color: '#2b4a8b', compacto: true }
+    },
+    // Funciones: dia, hora, cine, ciclo, titulo, director, anio, img, link, sinopsis
+    funciones: [
+      // SÁBADO: { dia: 2,  hora: '20 hs', cine: 'Cine Gaumont', ciclo: 'isat', titulo: 'Seul contre tous', director: 'Gaspar Noé', anio: '1998', img: 'https://x/a.jpg', link: '', sinopsis: '' },
+      { dia: 5,  hora: '21 hs', cine: 'Cine Multiplex Belgrano', ciclo: 'martes', titulo: 'Serpico', director: 'Sidney Lumet', anio: '1973', img: 'https://x/S.jpg', link: '', sinopsis: 'Un {policía} de "Nueva York".' },
+      { dia: 13, hora: '19.30 hs', cine: 'Cine Gaumont', ciclo: 'ac', titulo: "You Don't Belong Here", director: 'Florin Serban', anio: '', img: '', link: 'https://www.cinegaumont.ar/x', sinopsis: '' },
+      { dia: 7,  hora: '19 hs', cine: 'Cine Gaumont', ciclo: 'hitchcock', titulo: 'Intriga internacional', director: 'Alfred Hitchcock', anio: '1959', img: '', link: '', sinopsis: '' },
+      { dia: 32, hora: '19 hs', cine: 'Cine Gaumont', ciclo: 'hitchcock', titulo: 'No existe', director: '', anio: '', img: '', link: '', sinopsis: '' }
+    ]
+  };"""
+cal = scraper._caligari_calendario(CAL)
+assert [(s.cine, s.fecha, s.hora, s.title, s.year, s.ciclo, s.ticket_url) for s in cal] == [
+    ("Multiplex Belgrano", "2027-01-05", "21:00", "Serpico", 1973, CALIGARI_CICLO, CALIGARI_URL),
+    ("Cine Gaumont", "2027-01-13", "19:30", "You Don't Belong Here", None, CALIGARI_CICLO,
+     "https://www.cinegaumont.ar/x"),
+    ("Cine Gaumont", "2027-01-07", "19:00", "Intriga internacional", 1959,
+     CALIGARI_CICLO + " - Ciclo Hitchcock", CALIGARI_URL)], cal
+assert scraper._caligari_calendario("") == []
+print("✓ calendario del mes: sin los comentados, con su sección")
+
+
 def fila(cine, fecha, hora, titulo, **kw):
     return {"cine": cine, "fecha": fecha, "hora": hora, "title_es": titulo, "title_en": "",
             "original_title": "", "director": "", "year": None, "letterboxd": "", "ciclo": "", **kw}
@@ -74,6 +105,10 @@ assert sumar_caligari(lista, de_caligari) == (2, 0) and len(lista) == 4
 # Cuando el Gaumont la publique, con su título: no se duplica.
 propia = [fila(G, "2026-12-30", "19:30", "El ciudadano", director="Orson Welles", year=1941)]
 assert sumar_caligari(propia, de_caligari[1:]) == (1, 0) and len(propia) == 1
+# Dos de Hitchcock de 1954 el mismo día no son la misma película.
+h54 = dict(director="Alfred Hitchcock", year=1954)
+ventana = [fila(G, "2027-01-19", "21:30", "La ventana indiscreta", **h54)]
+assert sumar_caligari(ventana, [fila(G, "2027-01-19", "19:00", "La llamada fatal", ciclo="x", **h54)]) == (0, 1)
 # Otra hora: manda la sala. Varias y ninguna a esa hora: no se toca nada.
 una = [fila(G, "2026-12-30", "20:00", "Citizen Kane")]
 assert sumar_caligari(una, de_caligari[1:]) == (1, 0) and una[0]["hora"] == "20:00"

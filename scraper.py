@@ -12236,6 +12236,20 @@ def scrape_mula(semanas: int = 9) -> list[Screening]:
 #   <div class="lp2-venue">CINE GAUMONT · Buenos Aires</div>
 #   <a class="lp2-btn" href="…">Entradas a la venta próximamente→</a>
 #
+# Más abajo está el calendario del mes, que arma el navegador: los datos van en
+# un <script>, un objeto por renglón. Ahí estaba todo enero de 2027 (los martes
+# del Multiplex y un ciclo Hitchcock en el Gaumont) y no en los bloques:
+#
+#   var CAL = { anio: 2027, mes: 1, …
+#     funciones: [
+#       // JUEVES: { dia: 7, hora: '20 hs', cine: 'Cine Lorca', … },
+#       { dia: 5, hora: '21 hs', cine: 'Cine Multiplex Belgrano', ciclo: 'martes',
+#         titulo: 'Serpico', director: 'Sidney Lumet', anio: '1973', … },
+#
+# Los renglones comentados son borradores que la página no muestra: no salen.
+# El calendario de la portada está más atrasado que éste (12 Angry Men el 20 en
+# vez del 13); se lee sólo el de /autores/.
+#
 # No entra a run.py como una sala más. Una función del Gaumont que viniera de
 # acá contaría como traída por el Gaumont el día que el Gaumont se cae, y
 # taparía la falla. Se suma al final, sobre la lista ya armada (sumar_caligari):
@@ -12264,8 +12278,7 @@ def _caligari_funciones(soup: BeautifulSoup, hoy: date) -> list[Screening]:
             e = bloque.select_one(sel)
             return re.sub(r"\s+", " ", e.get_text(" ", strip=True)) if e else ""
 
-        lugar = f" {titulo_norm(texto('.lp2-venue'))} "
-        cine = next((c for clave, c in _CALIGARI_SALAS.items() if f" {clave} " in lugar), "")
+        cine = _caligari_sala(texto(".lp2-venue"))
         m = _CALIGARI_CUANDO_RE.search(_sin_acentos(texto(".lp2-date")))
         mes = MESES_ES.get(m.group(3).lower()) if m else None
         dia = _moron_fecha(mes, int(m.group(2)), _MORON_DIAS[m.group(1).lower()], hoy) if mes else None
@@ -12291,6 +12304,53 @@ def _caligari_funciones(soup: BeautifulSoup, hoy: date) -> list[Screening]:
     return result
 
 
+def _caligari_sala(lugar: str) -> str:
+    lugar = f" {titulo_norm(lugar)} "
+    return next((c for clave, c in _CALIGARI_SALAS.items() if f" {clave} " in lugar), "")
+
+
+def _caligari_calendario(js: str) -> list[Screening]:
+    """Las funciones del calendario del mes, sin las comentadas."""
+    # Sólo el comentario que ocupa el renglón: "//" también está en los links.
+    js = re.sub(r"(?m)^\s*//.*$", "", re.sub(r"(?s)/\*.*?\*/", "", js))
+    anio, mes = (re.search(rf"\b{c}:\s*(\d+)", js) for c in ("anio", "mes"))
+    ini = js.find("funciones:")
+    if not anio or not mes or ini < 0:
+        return []
+
+    def campos(objeto: str) -> dict:
+        return {k: (d or a or c).replace("\\'", "'").replace('\\"', '"').strip()
+                for k, a, c, d in re.findall(
+                    r"""\b(\w+):\s*(?:'((?:[^'\\]|\\.)*)'|"((?:[^"\\]|\\.)*)"|(\d+))""", objeto)}
+
+    # Un ciclo adentro de Caligari ("Ciclo Hitchcock") va como sección; los
+    # otros nombres son el día o la línea de siempre y no agregan nada.
+    nombres = dict(re.findall(r"(\w+):\s*\{\s*nombre:\s*'([^']+)'", js[:ini]))
+    result: list[Screening] = []
+    cadena = r"""'(?:[^'\\]|\\.)*'|"(?:[^"\\]|\\.)*\""""
+    for m in re.finditer(r"\{\s*dia:(?:" + cadena + r"|[^{}'\"])*\}", js[ini:]):
+        f = campos(m.group(0))
+        cine = _caligari_sala(f.get("cine", ""))
+        hora = re.match(r"(\d{1,2})(?:[.:](\d{2}))?\s*h", f.get("hora", ""), re.IGNORECASE)
+        try:
+            dia = date(int(anio.group(1)), int(mes.group(1)), int(f["dia"]))
+        except (KeyError, ValueError):
+            dia = None
+        if not cine or not dia or not hora or int(hora.group(1)) > 23 or not f.get("titulo"):
+            print(f"[caligari: no se entiende «{f.get('titulo', '')}» del calendario: "
+                  f"{f.get('dia')}, {f.get('hora')}, {f.get('cine')}]", end=" ", flush=True)
+            continue
+        ciclo = nombres.get(f.get("ciclo", ""), "")
+        result.append(Screening(
+            cine=cine, title=f["titulo"], fecha=dia.isoformat(),
+            hora=f"{int(hora.group(1)):02d}:{hora.group(2) or '00'}",
+            ticket_url=f["link"] if f.get("link", "").startswith("http") else CALIGARI_URL,
+            ciclo=f"{CALIGARI_CICLO} - {ciclo}" if ciclo.lower().startswith("ciclo ") else CALIGARI_CICLO,
+            director=f.get("director", ""),
+            year=int(f["anio"]) if re.fullmatch(r"(?:18|19|20)\d{2}", f.get("anio", "")) else None))
+    return result
+
+
 def scrape_caligari(semanas: int = 9) -> Optional[list[Screening]]:
     """Lo que viene de Caligari, o None si la página no se pudo leer."""
     try:
@@ -12300,6 +12360,14 @@ def scrape_caligari(semanas: int = 9) -> Optional[list[Screening]]:
         return None
     hoy = date.today()
     funciones = _caligari_funciones(soup, hoy)
+    calendario = next((x.string for x in soup.find_all("script")
+                       if x.string and "var CAL" in x.string and "funciones:" in x.string), "")
+    del_mes = _caligari_calendario(calendario)
+    if not del_mes:
+        print("[caligari: sin calendario del mes]", end=" ", flush=True)
+    # La que está en los dos lados, la del bloque: trae el link de las entradas.
+    vistas = {(s.cine, s.fecha, s.hora) for s in funciones}
+    funciones += [s for s in del_mes if (s.cine, s.fecha, s.hora) not in vistas]
     if not funciones:
         print("[caligari: ninguna función con el formato de siempre]", end=" ", flush=True)
         return None
@@ -12310,7 +12378,8 @@ def scrape_caligari(semanas: int = 9) -> Optional[list[Screening]]:
 def _misma_ficha(a: dict, b: dict) -> bool:
     """¿Dos filas de la cartelera son la misma película? Por Letterboxd, por
     cualquiera de sus títulos ("El ciudadano" y "Citizen Kane" comparten el
-    original) o por director y año."""
+    original) o, a la misma hora, por director y año: Hitchcock estrenó dos en
+    1954 y un mismo día pueden estar las dos."""
     if a.get("letterboxd") and a.get("letterboxd") == b.get("letterboxd"):
         return True
     ta, tb = ({titulo_norm(s.get(c) or "") for c in ("title_es", "title_en", "original_title")} - {""}
@@ -12318,7 +12387,7 @@ def _misma_ficha(a: dict, b: dict) -> bool:
     if any(misma_pelicula(x, y) for x in ta for y in tb):
         return True
     da, db = (titulo_norm(s.get("director") or "") for s in (a, b))
-    return bool(da and da == db and a.get("year") and b.get("year")
+    return bool(a["hora"] == b["hora"] and da and da == db and a.get("year") and b.get("year")
                 and abs(int(a["year"]) - int(b["year"])) <= 1)
 
 
@@ -12333,7 +12402,7 @@ def sumar_caligari(screenings: list[dict], de_caligari: list[dict]) -> tuple[int
         elegida = next((s for s in mismas if s["hora"] == c["hora"]),
                        mismas[0] if len(mismas) == 1 else None)
         if elegida:
-            elegida["ciclo"] = CALIGARI_CICLO
+            elegida["ciclo"] = c["ciclo"]
             marcadas += 1
         elif not mismas:
             screenings.append(dict(c))
