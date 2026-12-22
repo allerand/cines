@@ -121,7 +121,7 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
         scrape_sala_lucida, scrape_manual, descartar_manual, aplicar_festivales,
         titulo_norm, misma_pelicula, limpiar_banderas,
         scrape_cinemark_hoyts, scrape_pena_sin_cadenas, scrape_multiplex, scrape_pixel, scrape_farus,
-        scrape_lucero, scrape_helios, scrape_cinema_club, scrape_moron, scrape_turdera, scrape_ichi, scrape_moderno, scrape_lectores,
+        scrape_lucero, scrape_helios, scrape_cinema_club, scrape_moron, scrape_turdera, scrape_ichi, scrape_caligari, sumar_caligari, scrape_moderno, scrape_lectores,
         scrape_dore, scrape_ideal, scrape_cineteca, scrape_renoir,
         scrape_embajadores, scrape_golem, scrape_metropol, scrape_cine_estudio,
         scrape_callao, scrape_reina_sofia, links_reina_sofia, scrape_sala_equis, CINES_MADRID, hoy_madrid,
@@ -437,6 +437,15 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
     except Exception as e:
         print(f"error — {e}")
 
+    # Caligari programa en salas de otros: va aparte y se suma al final.
+    print("🎬 Scrapeando Caligari Autores...", end=" ", flush=True)
+    try:
+        caligari = scrape_caligari(semanas)
+        print("no se pudo leer" if caligari is None else f"{len(caligari)} funciones")
+    except Exception as e:
+        caligari = None
+        print(f"error — {e}")
+
     print("🎬 Scrapeando Museo Moderno...", end=" ", flush=True)
     try:
         r = scrape_moderno(semanas)
@@ -577,7 +586,7 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
         # Para cada título único, juntamos los mejores hints disponibles desde
         # cualquier screening que lo cite (director / año / título original)
         hints: dict[str, dict] = {}
-        for s in all_screenings:
+        for s in all_screenings + (caligari or []):
             h = hints.setdefault(s.title, {})
             if not h.get("director") and getattr(s, "director", ""):
                 h["director"] = s.director
@@ -730,7 +739,7 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
 
     # Construir JSON final
     screenings_out = []
-    for s in all_screenings:
+    for s in all_screenings + (caligari or []):
         meta = title_meta.get(s.title, {})
         scraped = s.title
         # ¿Cine devolvió todo en MAYÚSCULAS? (Cacodelphia/Arthaus)
@@ -768,6 +777,8 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
             "ticket_url": getattr(s, "ticket_url", ""),
             "ciclo":      _fix_caps(getattr(s, "ciclo", "")),
         })
+        if caligari and any(s is c for c in caligari):
+            screenings_out[-1]["_caligari"] = True
 
     # Ordenar por fecha + hora
     def sort_key(x):
@@ -904,6 +915,9 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
     # Borges estuvo cuatro días caído mostrando ~15 funciones sin que ninguna
     # auditoría lo nombrara.
     from collections import Counter as _Counter
+    # Lo de Caligari no lo trajo la sala: no cuenta acá ni en el merge.
+    caligari_out = [s for s in screenings_out if s.pop("_caligari", False)]
+    screenings_out = [s for s in screenings_out if not any(s is c for c in caligari_out)]
     scrapeadas_hoy = _Counter(s["cine"] for s in screenings_out)
 
     if CARTELERA_JSON.exists():
@@ -1040,6 +1054,19 @@ async def run_scraper(semanas: int = 9, sin_proxy: bool = False) -> None:
         if n_lorca:
             print(f"  ↳ Lorca: {n_lorca} funciones de La Nación descartadas "
                   f"(el cartel no las confirma)")
+
+    # Caligari, sobre la lista final. Si hoy no se pudo leer su página, valen
+    # sus funciones de la corrida anterior.
+    if caligari is None and CARTELERA_JSON.exists():
+        from datetime import date
+        from scraper import CALIGARI_CICLO
+        caligari_out = [s for s in json.loads(CARTELERA_JSON.read_text(encoding="utf-8")).get("screenings", [])
+                        if (s.get("ciclo") or "").startswith(CALIGARI_CICLO)
+                        and s.get("fecha", "") >= date.today().isoformat()]
+    n_marcadas, n_sumadas = sumar_caligari(screenings_out, caligari_out)
+    if n_marcadas or n_sumadas:
+        screenings_out.sort(key=sort_key)
+        print(f"  ↳ Caligari: {n_marcadas} funciones marcadas en su sala, {n_sumadas} agregadas")
 
     # Un festival de Buenos Aires, en la web, es una búsqueda por el nombre
     # literal de su ciclo: acá las salas que lo escriben distinto pasan a

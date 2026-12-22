@@ -184,6 +184,14 @@
       "desde": "2027-01-14",
       "hasta": "2027-01-24",
       "logo": "data/logos/mado.png"
+    },
+    {
+      "slug": "caligari-autores",
+      "nombre": "Caligari Autores",
+      "bajada": "Ciclo de cine de autor de Caligari, con American Cinematheque",
+      "ciclo": "Caligari Autores",
+      "alias": ["Caligari Autores", "Ciclo Caligari", "Festival Caligari", "American Cinematheque at Caligari"],
+      "web": "https://caligari.com.ar/autores/"
     }
   ],
   "no_son_festivales": [

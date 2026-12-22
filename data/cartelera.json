@@ -41,7 +41,7 @@
     },
     "Cine Gaumont": {
       "scrapeadas": 21,
-      "publicadas": 21
+      "publicadas": 22
     },
     "Cine Helios": {
       "scrapeadas": 13,
@@ -11875,7 +11875,7 @@
       "genre": "Drama, Familiar",
       "letterboxd": "",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/6465",
-      "ciclo": "Festival Caligari"
+      "ciclo": "Caligari Autores"
     },
     {
       "cine": "Multiplex Canning",
@@ -26516,6 +26516,22 @@
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Gaumont",
+      "fecha": "2026-12-30",
+      "hora": "19:30",
+      "title_es": "Citizen Kane",
+      "title_en": "Citizen Kane",
+      "original_title": "Citizen Kane",
+      "director": "Orson Welles",
+      "country": "Estados Unidos",
+      "year": 1941,
+      "duration": 119,
+      "genre": "Drama, Misterio",
+      "letterboxd": "https://letterboxd.com/film/citizen-kane/",
+      "ticket_url": "https://caligari.com.ar/autores/",
+      "ciclo": "Caligari Autores"
     },
     {
       "cine": "Cinemark Palermo",

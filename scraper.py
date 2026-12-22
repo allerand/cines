@@ -12222,6 +12222,126 @@ def scrape_mula(semanas: int = 9) -> list[Screening]:
 
 
 # ---------------------------------------------------------------------------
+# Caligari Autores — caligari.com.ar/autores
+# ---------------------------------------------------------------------------
+# Caligari no es una sala: programa en las de otros (el Gaumont desde 2026; el
+# Multiplex Belgrano desde enero de 2027, el Lorca y Cacodelphia desde febrero).
+# Cada sala lo anuncia a su manera ("Festival Caligari" en el Gaumont) o no lo
+# anuncia, así que lo que es de Caligari sale de su página, un bloque por
+# función:
+#
+#   <div class="lp2-title">Citizen Kane</div>
+#   <div class="lp2-dir">Orson Welles, 1941</div>
+#   <div class="lp2-date">Miércoles 30 de Diciembre · 19.30 hs</div>
+#   <div class="lp2-venue">CINE GAUMONT · Buenos Aires</div>
+#   <a class="lp2-btn" href="…">Entradas a la venta próximamente→</a>
+#
+# No entra a run.py como una sala más. Una función del Gaumont que viniera de
+# acá contaría como traída por el Gaumont el día que el Gaumont se cae, y
+# taparía la falla. Se suma al final, sobre la lista ya armada (sumar_caligari):
+# si la sala ya tiene la película, sólo le pone el ciclo; si no, la agrega.
+
+CALIGARI_URL = "https://caligari.com.ar/autores/"
+CALIGARI_CICLO = "Caligari Autores"          # el `ciclo` de data/festivales.json
+_CALIGARI_SALAS = {"gaumont": "Cine Gaumont", "multiplex belgrano": "Multiplex Belgrano",
+                   "lorca": "Cine Lorca", "cacodelphia": "Cacodelphia"}
+_CALIGARI_CUANDO_RE = re.compile(
+    r"(lunes|martes|miercoles|jueves|viernes|sabado|domingo)\s+(\d{1,2})\s+de\s+([a-z]+)"
+    r"\D*?(\d{1,2})(?:[.:](\d{2}))?\s*h", re.IGNORECASE)
+
+
+def _caligari_funciones(soup: BeautifulSoup, hoy: date) -> list[Screening]:
+    """Las funciones de la página, sin filtrar por fecha. La que no tiene
+    título, sala conocida o una fecha que coincida con su día no sale."""
+    result: list[Screening] = []
+    for h in soup.select(".lp2-title"):
+        bloque = h.find_parent(lambda x: x.select_one(".lp2-date") and x.select_one(".lp2-btn"))
+        titulo = re.sub(r"\s+", " ", h.get_text(" ", strip=True))
+        if not titulo or bloque is None or len(bloque.select(".lp2-title")) != 1:
+            continue
+
+        def texto(sel: str) -> str:
+            e = bloque.select_one(sel)
+            return re.sub(r"\s+", " ", e.get_text(" ", strip=True)) if e else ""
+
+        lugar = f" {titulo_norm(texto('.lp2-venue'))} "
+        cine = next((c for clave, c in _CALIGARI_SALAS.items() if f" {clave} " in lugar), "")
+        m = _CALIGARI_CUANDO_RE.search(_sin_acentos(texto(".lp2-date")))
+        mes = MESES_ES.get(m.group(3).lower()) if m else None
+        dia = _moron_fecha(mes, int(m.group(2)), _MORON_DIAS[m.group(1).lower()], hoy) if mes else None
+        if not cine or not dia or int(m.group(4)) > 23:
+            print(f"[caligari: no se entiende «{titulo}»: {texto('.lp2-date')}, "
+                  f"{texto('.lp2-venue')}]", end=" ", flush=True)
+            continue
+        # "Frank Capra, 1946"
+        ficha = re.match(r"(.+?)(?:,\s*((?:18|19|20)\d{2}))?$", texto(".lp2-dir"))
+        # Mientras no hay venta el botón queda con el link de otra película (el
+        # de Citizen Kane era el de Jeanne Dielman), y agotada no lleva a nada.
+        boton = bloque.select_one(".lp2-btn")
+        link = boton.get("href") or ""
+        if not link.startswith("http") or re.search(r"proximamente|agotad",
+                                                    _sin_acentos(boton.get_text()), re.I):
+            link = CALIGARI_URL
+        result.append(Screening(
+            cine=cine, title=titulo, fecha=dia.isoformat(),
+            hora=f"{int(m.group(4)):02d}:{m.group(5) or '00'}",
+            ticket_url=link, ciclo=CALIGARI_CICLO,
+            director=ficha.group(1).strip() if ficha else "",
+            year=int(ficha.group(2)) if ficha and ficha.group(2) else None))
+    return result
+
+
+def scrape_caligari(semanas: int = 9) -> Optional[list[Screening]]:
+    """Lo que viene de Caligari, o None si la página no se pudo leer."""
+    try:
+        soup = fetch_html(CALIGARI_URL)
+    except Exception as e:
+        print(f"[caligari: la página no contestó: {e}]", end=" ", flush=True)
+        return None
+    hoy = date.today()
+    funciones = _caligari_funciones(soup, hoy)
+    if not funciones:
+        print("[caligari: ninguna función con el formato de siempre]", end=" ", flush=True)
+        return None
+    hasta = hoy + timedelta(weeks=semanas)
+    return [s for s in funciones if hoy <= date.fromisoformat(s.fecha) <= hasta]
+
+
+def _misma_ficha(a: dict, b: dict) -> bool:
+    """¿Dos filas de la cartelera son la misma película? Por Letterboxd, por
+    cualquiera de sus títulos ("El ciudadano" y "Citizen Kane" comparten el
+    original) o por director y año."""
+    if a.get("letterboxd") and a.get("letterboxd") == b.get("letterboxd"):
+        return True
+    ta, tb = ({titulo_norm(s.get(c) or "") for c in ("title_es", "title_en", "original_title")} - {""}
+              for s in (a, b))
+    if any(misma_pelicula(x, y) for x in ta for y in tb):
+        return True
+    da, db = (titulo_norm(s.get("director") or "") for s in (a, b))
+    return bool(da and da == db and a.get("year") and b.get("year")
+                and abs(int(a["year"]) - int(b["year"])) <= 1)
+
+
+def sumar_caligari(screenings: list[dict], de_caligari: list[dict]) -> tuple[int, int]:
+    """Pone el ciclo a las funciones que la sala ya tiene y agrega las que no.
+    Modifica `screenings`. Devuelve (marcadas, agregadas)."""
+    marcadas = agregadas = 0
+    for c in de_caligari:
+        mismas = [s for s in screenings
+                  if s["cine"] == c["cine"] and s["fecha"] == c["fecha"] and _misma_ficha(s, c)]
+        # Si difieren en la hora manda la sala, siempre que no haya duda de cuál es.
+        elegida = next((s for s in mismas if s["hora"] == c["hora"]),
+                       mismas[0] if len(mismas) == 1 else None)
+        if elegida:
+            elegida["ciclo"] = CALIGARI_CICLO
+            marcadas += 1
+        elif not mismas:
+            screenings.append(dict(c))
+            agregadas += 1
+    return marcadas, agregadas
+
+
+# ---------------------------------------------------------------------------
 # Madrid
 # ---------------------------------------------------------------------------
 # La web tiene una cartelera por ciudad (la perilla de arriba a la derecha de
