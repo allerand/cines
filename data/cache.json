@@ -22170,15 +22170,12 @@
     "duration": null
   },
   "la casa": {
-    "url": "https://letterboxd.com/film/la-casa/",
-    "title_en": "La casa",
-    "director": "Gustavo Fontán",
-    "country": "Argentina, Spain",
-    "year": 2012,
-    "duration": 62,
-    "genre": "Documental",
-    "clase_titulo": "exacto",
-    "sin_hints": "la más nueva que se llama así"
+    "url": "",
+    "title_en": "LA CASA",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   },
   "ficuba": {
     "url": "",
@@ -43940,10 +43937,13 @@
   "¡que bello es vivir!": {
     "url": "",
     "title_en": "¡QUE BELLO ES VIVIR!",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "director": "Frank Capra",
+    "country": "United States",
+    "year": 1946,
+    "duration": 131,
+    "genre": "Drama, Familiar",
+    "title_es": "¡Qué bello es vivir!",
+    "original_title": "It's a Wonderful Life"
   },
   "talento para matar": {
     "url": "",
@@ -44399,7 +44399,7 @@
   "hay unos tipos abajo|1985": {
     "url": "",
     "title_en": "Hay unos tipos abajo",
-    "director": "Rafael Filippelli, Emilio Alfaro",
+    "director": "Emilio Alfaro, Rafael Filippelli",
     "country": "Argentina",
     "year": 1985,
     "duration": 89,
@@ -44963,5 +44963,26 @@
     "fecha": "2026-12-20",
     "con_duracion": true,
     "desempate": ""
+  },
+  "memoria del saqueo|2004": {
+    "url": "https://letterboxd.com/film/memoria-del-saqueo/",
+    "title_en": "Social Genocide",
+    "director": "Fernando E. Solanas",
+    "country": "Argentina, France",
+    "year": 2004,
+    "duration": 120,
+    "genre": "Documental",
+    "title_es": "Memoria del saqueo",
+    "original_title": "Memoria del saqueo"
+  },
+  "pizza, birra, faso|1998": {
+    "url": "",
+    "title_en": "Pizza, Birra, Faso",
+    "director": "Bruno Stagnaro, Adrián Caetano",
+    "country": "Argentina",
+    "year": 1998,
+    "duration": 92,
+    "genre": "Drama, Crimen",
+    "original_title": "Pizza, birra, faso"
   }
 }
