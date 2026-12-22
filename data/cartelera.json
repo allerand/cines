@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T04:09:44",
+  "updated": "2026-12-22T11:04:36",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 5,
@@ -22,19 +22,14 @@
       "scrapeadas": 43,
       "publicadas": 43
     },
-    "Casa de la Lectura y la Escritura": {
-      "scrapeadas": 0,
-      "publicadas": 0,
-      "fuente_caida": "agendacultural15.com no contestó (JSONDecodeError)"
-    },
     "Casa del Bicentenario": {
       "scrapeadas": 0,
       "publicadas": 0,
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 15
+      "scrapeadas": 22,
+      "publicadas": 22
     },
     "Centro Cultural Recoleta": {
       "scrapeadas": 2,
@@ -96,8 +91,8 @@
       "publicadas": 15
     },
     "Cinépolis Recoleta": {
-      "scrapeadas": 40,
-      "publicadas": 40
+      "scrapeadas": 39,
+      "publicadas": 39
     },
     "Hasta Trilce": {
       "scrapeadas": 4,
@@ -2424,22 +2419,6 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-22",
-      "hora": "15:20",
-      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
-      "title_en": "The Hunger Games: Sunrise on the Reaping",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
-      "director": "Francis Lawrence",
-      "country": "Estados Unidos, Alemania",
-      "year": 2026,
-      "duration": 158,
-      "genre": "Acción, Ciencia ficción",
-      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -26411,6 +26390,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-30",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-30",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Dot",
       "fecha": "2026-12-30",
       "hora": "19:15",
@@ -34027,6 +34038,22 @@
       "ciclo": "Festival MADO"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-23",
+      "hora": "19:00",
+      "title_es": "El perro que no calla",
+      "title_en": "The Dog Who Wouldn't Be Quiet",
+      "original_title": "El perro que no calla",
+      "director": "Ana Katz",
+      "country": "Argentina",
+      "year": 2021,
+      "duration": 73,
+      "genre": "Drama",
+      "letterboxd": "https://letterboxd.com/film/el-perro-que-no-calla/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/679",
+      "ciclo": ""
+    },
+    {
       "cine": "MALBA",
       "fecha": "2027-01-23",
       "hora": "19:30",
@@ -34171,6 +34198,22 @@
       "ciclo": "Festival MADO"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-24",
+      "hora": "19:00",
+      "title_es": "El juego de la silla",
+      "title_en": "Musical Chairs",
+      "original_title": "El juego de la silla",
+      "director": "Ana Katz",
+      "country": "Argentina",
+      "year": 2003,
+      "duration": 93,
+      "genre": "Familiar, Comedia",
+      "letterboxd": "https://letterboxd.com/film/el-juego-de-la-silla/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/680",
+      "ciclo": ""
+    },
+    {
       "cine": "MALBA",
       "fecha": "2027-01-24",
       "hora": "20:00",
@@ -34267,6 +34310,22 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-30",
+      "hora": "19:00",
+      "title_es": "Sueño Florianópolis",
+      "title_en": "Florianópolis Dream",
+      "original_title": "Sueño Florianópolis",
+      "director": "Ana Katz",
+      "country": "Argentina, Brasil",
+      "year": 2018,
+      "duration": 106,
+      "genre": "Drama, Comedia",
+      "letterboxd": "https://letterboxd.com/film/sueno-florianopolis/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/681",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-31",
       "hora": "16:00",
@@ -34312,6 +34371,38 @@
       "genre": "Drama, Comedia",
       "letterboxd": "",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/671",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-02-17",
+      "hora": "19:00",
+      "title_es": "El verano más largo del mundo",
+      "title_en": "The Longest Summer",
+      "original_title": "El verano más largo del mundo",
+      "director": "Alejandra Lipoma, Romina Vlachoff,",
+      "country": "Argentina",
+      "year": 2024,
+      "duration": 80,
+      "genre": "Comedia",
+      "letterboxd": "https://letterboxd.com/film/el-verano-mas-largo-del-mundo/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/677",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-02-19",
+      "hora": "19:00",
+      "title_es": "Balnearios",
+      "title_en": "Balnearios",
+      "original_title": "Balnearios",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2002,
+      "duration": 82,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/balnearios/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/678",
       "ciclo": ""
     }
   ]
