@@ -1959,6 +1959,12 @@
     "titulo": "Festival Lumière en Buenos Aires: suele ser en febrero y el registro no tiene su próxima edición: buscar…",
     "efimero": false
    },
+   "festivales/-/registro-incompleto/Caligari Autores": {
+    "desde": "2026-12-22",
+    "sev": "AVISO",
+    "titulo": "Caligari Autores: en el registro le falta las fechas",
+    "efimero": false
+   },
    "festivales/-/registro-incompleto/MADO": {
     "desde": "2026-12-16",
     "sev": "AVISO",
@@ -2079,16 +2085,10 @@
     "titulo": "Se quedan sin programación entre hoy y mañana: Museo del Cine (hasta el 6/12; suele tener ~5 días por…",
     "efimero": false
    },
-   "fuentes/ba/rancio/Cines Pixel": {
-    "desde": "2026-12-10",
+   "fuentes/ba/rancio/Cinépolis Houssay": {
+    "desde": "2026-12-18",
     "sev": "ERROR",
-    "titulo": "Cines Pixel: sólo 2 película(s) distinta(s) en 70 funciones. Una sala de cadena nunca tiene tan poco: se está…",
-    "efimero": false
-   },
-   "fuentes/ba/rancio/Multiplex Belgrano": {
-    "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Multiplex Belgrano: sólo 2 película(s) distinta(s) en 124 funciones. Una sala de cadena nunca tiene tan poco: se está…",
+    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está…",
     "efimero": false
    },
    "fuentes/ba/rancio/Multiplex Canning": {
@@ -2133,6 +2133,12 @@
     "titulo": "Bellas Artes: lleva 3 días sin ninguna función (traía ~2 por día), y su scraper avisa: la agenda del museo no contestó…",
     "efimero": false
    },
+   "fuentes/ba/sin-funciones/Biblioteca Nacional": {
+    "desde": "2026-12-22",
+    "sev": "AVISO",
+    "titulo": "Biblioteca Nacional lleva 7 días sin ninguna función (traía ~1 por día) y su sonda tampoco ve nada…",
+    "efimero": false
+   },
    "fuentes/ba/sin-funciones/Biblioteca del Congreso": {
     "desde": "2026-12-11",
     "sev": "ERROR",
@@ -2143,12 +2149,6 @@
     "desde": "2026-12-14",
     "sev": "ERROR",
     "titulo": "CCK: no tiene ninguna función (traía ~2 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No es el…",
-    "efimero": false
-   },
-   "fuentes/ba/sin-funciones/CEA": {
-    "desde": "2026-12-14",
-    "sev": "AVISO",
-    "titulo": "CEA lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
@@ -2173,12 +2173,6 @@
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Centro Cultural de la Cooperación: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
-    "efimero": false
-   },
-   "fuentes/ba/sin-funciones/Cine Gaumont": {
-    "desde": "2026-12-22",
-    "sev": "ERROR",
-    "titulo": "Cine Gaumont: no tiene ninguna función (traía ~64 por día), y su scraper avisa: la API no contestó el 21/12.",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Cineclub Turdera": {
@@ -2221,12 +2215,6 @@
     "desde": "2026-12-02",
     "sev": "AVISO",
     "titulo": "Golem Madrid está por debajo de lo habitual: 32 funciones de 9 películas, contra ~81 de siempre.",
-    "efimero": false
-   },
-   "fuentes/madrid/horizonte/-": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Golem Madrid (hasta el 23/12; suele tener ~5 días por…",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
@@ -2790,10 +2778,17 @@
     "efimero": false,
     "cerrado": "2026-12-08"
    },
-   "fuentes/ba/rancio/Cinépolis Houssay": {
-    "desde": "2026-12-18",
+   "fuentes/ba/rancio/Cines Pixel": {
+    "desde": "2026-12-10",
     "sev": "ERROR",
-    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está…",
+    "titulo": "Cines Pixel: sólo 2 película(s) distinta(s) en 70 funciones. Una sala de cadena nunca tiene tan poco: se está…",
+    "efimero": false,
+    "cerrado": "2026-12-22"
+   },
+   "fuentes/ba/rancio/Multiplex Belgrano": {
+    "desde": "2026-12-15",
+    "sev": "ERROR",
+    "titulo": "Multiplex Belgrano: sólo 2 película(s) distinta(s) en 124 funciones. Una sala de cadena nunca tiene tan poco: se está…",
     "efimero": false,
     "cerrado": "2026-12-22"
    },
@@ -2818,12 +2813,12 @@
     "efimero": false,
     "cerrado": "2026-12-02"
    },
-   "fuentes/ba/sin-funciones/Biblioteca Nacional": {
-    "desde": "2026-11-29",
-    "sev": "ERROR",
-    "titulo": "Biblioteca Nacional: lleva 2 días sin ninguna función (traía ~2 por día), pero la fuente publica 2 ítems en la listing. El…",
+   "fuentes/ba/sin-funciones/CEA": {
+    "desde": "2026-12-14",
+    "sev": "AVISO",
+    "titulo": "CEA lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya…",
     "efimero": false,
-    "cerrado": "2026-12-02"
+    "cerrado": "2026-12-22"
    },
    "fuentes/ba/sin-funciones/Cine Cosmos": {
     "desde": "2026-12-10",
@@ -2831,6 +2826,13 @@
     "titulo": "Cine Cosmos: no tiene ninguna función (traía ~28 por día). Revisá su scraper.",
     "efimero": false,
     "cerrado": "2026-12-11"
+   },
+   "fuentes/ba/sin-funciones/Cine Gaumont": {
+    "desde": "2026-12-22",
+    "sev": "ERROR",
+    "titulo": "Cine Gaumont: no tiene ninguna función (traía ~64 por día), y su scraper avisa: la API no contestó el 21/12.",
+    "efimero": false,
+    "cerrado": "2026-12-22"
    },
    "fuentes/ba/sin-funciones/Cine Helios": {
     "desde": "2026-12-02",
@@ -2929,6 +2931,13 @@
     "titulo": "Cines Ideal: su fuente contestó 1 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
     "efimero": false,
     "cerrado": "2026-12-21"
+   },
+   "fuentes/madrid/horizonte/-": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Golem Madrid (hasta el 23/12; suele tener ~5 días por…",
+    "efimero": false,
+    "cerrado": "2026-12-22"
    },
    "fuentes/madrid/sin-hoy/Cines Callao": {
     "desde": "2026-12-09",
