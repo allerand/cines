@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T03:36:34",
+  "updated": "2026-12-23T11:16:06",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 5,
@@ -28,8 +28,8 @@
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 22
+      "scrapeadas": 27,
+      "publicadas": 27
     },
     "Centro Cultural Recoleta": {
       "scrapeadas": 2,
@@ -27302,6 +27302,38 @@
       "ciclo": "Drama / Romance"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-31",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2026-12-31",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2027-01-01",
       "hora": "01:15",
@@ -34630,6 +34662,22 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-31",
+      "hora": "19:00",
+      "title_es": "Una novia errante",
+      "title_en": "Una novia errante",
+      "original_title": "Una novia errante",
+      "director": "Ana Katz",
+      "country": "Argentina",
+      "year": 2007,
+      "duration": 85,
+      "genre": "Drama",
+      "letterboxd": "",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/686",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Gaumont",
       "fecha": "2027-01-31",
       "hora": "19:00",
@@ -34659,6 +34707,38 @@
       "genre": "",
       "letterboxd": "https://letterboxd.com/film/las-insoladas/",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/672",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-02-06",
+      "hora": "19:00",
+      "title_es": "Mi amiga del parque",
+      "title_en": "My Friend from the Park",
+      "original_title": "Mi amiga del parque",
+      "director": "Ana Katz",
+      "country": "Uruguay, Argentina",
+      "year": 2015,
+      "duration": 85,
+      "genre": "Comedia, Drama",
+      "letterboxd": "https://letterboxd.com/film/mi-amiga-del-parque/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/687",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-02-07",
+      "hora": "19:00",
+      "title_es": "Los Marziano",
+      "title_en": "Los Marziano",
+      "original_title": "Los Marziano",
+      "director": "Ana Katz",
+      "country": "Argentina",
+      "year": 2011,
+      "duration": 82,
+      "genre": "Comedia, Familiar",
+      "letterboxd": "https://letterboxd.com/film/los-marziano/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/688",
       "ciclo": ""
     },
     {
