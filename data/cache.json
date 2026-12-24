@@ -737,10 +737,13 @@
   "padre madre hermana hermano": {
     "url": "",
     "title_en": "Padre madre hermana hermano",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "director": "Jim Jarmusch",
+    "country": "United States, France",
+    "year": 2025,
+    "duration": 111,
+    "genre": "Drama",
+    "title_es": "Padre, madre, hermana, hermano",
+    "original_title": "Father Mother Sister Brother"
   },
   "el mago del kremlin": {
     "url": "",
@@ -22170,12 +22173,15 @@
     "duration": null
   },
   "la casa": {
-    "url": "",
-    "title_en": "LA CASA",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "url": "https://letterboxd.com/film/la-casa/",
+    "title_en": "La casa",
+    "director": "Gustavo Fontán",
+    "country": "Argentina, Spain",
+    "year": 2012,
+    "duration": 62,
+    "genre": "Documental",
+    "clase_titulo": "exacto",
+    "sin_hints": "la más nueva que se llama así"
   },
   "ficuba": {
     "url": "",
@@ -30570,7 +30576,8 @@
     "country": "Spain, France",
     "year": 2026,
     "duration": 135,
-    "genre": "Drama"
+    "genre": "Drama",
+    "clase_titulo": "exacto"
   },
   "esta soledad|2026": {
     "url": "https://letterboxd.com/film/esta-soledad/",
@@ -43744,12 +43751,12 @@
     "duration": null
   },
   "ebullición|2025": {
-    "url": "",
+    "url": "https://letterboxd.com/film/ebullicion/",
     "title_en": "Ebullición",
     "director": "Diego García-Vega, Jaime Dezcallar",
     "country": "Spain",
     "year": 2025,
-    "duration": null,
+    "duration": 66,
     "genre": "Documental",
     "original_title": "Ebullición"
   },
@@ -44978,7 +44985,7 @@
   "pizza, birra, faso|1998": {
     "url": "",
     "title_en": "Pizza, Birra, Faso",
-    "director": "Adrián Caetano, Bruno Stagnaro",
+    "director": "Bruno Stagnaro, Adrián Caetano",
     "country": "Argentina",
     "year": 1998,
     "duration": 92,
@@ -45501,5 +45508,366 @@
     "duration": 82,
     "genre": "Comedia, Familiar",
     "original_title": "Los Marziano"
+  },
+  "guerra": {
+    "url": "",
+    "title_en": "Guerra",
+    "director": "José Oliveira, Marta Ramos",
+    "country": "Portugal",
+    "year": 2020,
+    "duration": 104,
+    "genre": "Drama",
+    "original_title": "Guerra"
+  },
+  "génesis": {
+    "url": "",
+    "title_en": "Génesis",
+    "director": "Marta Ramos, José Oliveira",
+    "country": "",
+    "year": 2024,
+    "duration": null,
+    "genre": "Aventura",
+    "original_title": "Génesis"
+  },
+  "walkabout": {
+    "url": "https://letterboxd.com/film/walkabout/",
+    "title_en": "Walkabout",
+    "director": "Nicolas Roeg",
+    "country": "USA",
+    "year": 1971,
+    "duration": 95,
+    "genre": "Drama, Aventura",
+    "original_title": "Walkabout"
+  },
+  "licencia para matar|1975": {
+    "url": "",
+    "title_en": "LICENCIA PARA MATAR",
+    "director": "Clint Eastwood",
+    "country": "United States",
+    "year": 1975,
+    "duration": 129,
+    "genre": "Acción, Aventura",
+    "title_es": "Licencia para matar",
+    "original_title": "The Eiger Sanction"
+  },
+  "el viaje de carol|2002": {
+    "url": "https://letterboxd.com/film/el-viaje-de-carol/",
+    "title_en": "Carol's Journey",
+    "director": "Imanol Uribe",
+    "country": "Spain",
+    "year": 2002,
+    "duration": 100,
+    "genre": "Drama",
+    "title_es": "El viaje de Carol",
+    "original_title": "El viaje de Carol"
+  },
+  "shadows|1959": {
+    "url": "https://letterboxd.com/film/shadows-1959/",
+    "title_en": "Shadows",
+    "director": "John Cassavetes",
+    "country": "USA",
+    "year": 1958,
+    "duration": 87,
+    "genre": "Drama",
+    "title_es": "Sombras",
+    "original_title": "Shadows"
+  },
+  "frente de madrid|1940": {
+    "url": "",
+    "title_en": "FRENTE DE MADRID",
+    "director": "Edgar Neville",
+    "country": "Italy, Spain",
+    "year": 1939,
+    "duration": 77,
+    "genre": "Drama, Bélica",
+    "original_title": "Frente de Madrid"
+  },
+  "àvia. el jardín de la memoria|2025": {
+    "url": "https://letterboxd.com/film/avia-el-jardin-de-la-memoria/",
+    "title_en": "Àvia el jardín de la memoria",
+    "director": "Rodrigo Imaz",
+    "country": "Mexico, Spain",
+    "year": 2025,
+    "duration": 86,
+    "genre": "Documental",
+    "original_title": "Àvia el jardín de la memoria"
+  },
+  "lolita|1962": {
+    "url": "https://letterboxd.com/film/lolita/",
+    "title_en": "Lolita",
+    "director": "Stanley Kubrick",
+    "country": "UK, USA",
+    "year": 1962,
+    "duration": 154,
+    "genre": "Drama, Comedia",
+    "original_title": "Lolita"
+  },
+  "rojo y negro|1942": {
+    "url": "https://letterboxd.com/film/rojo-y-negro/",
+    "title_en": "Red and Black",
+    "director": "Carlos Arévalo",
+    "country": "Spain",
+    "year": 1942,
+    "duration": 76,
+    "genre": "Bélica, Drama",
+    "original_title": "Rojo y negro"
+  },
+  "el fuera de la ley|1976": {
+    "url": "",
+    "title_en": "EL FUERA DE LA LEY",
+    "director": "Clint Eastwood",
+    "country": "United States",
+    "year": 1976,
+    "duration": 135,
+    "genre": "Western",
+    "title_es": "El fuera de la ley",
+    "original_title": "The Outlaw Josey Wales"
+  },
+  "soldados de salamina|2002": {
+    "url": "https://letterboxd.com/film/soldados-de-salamina/",
+    "title_en": "Soldiers of Salamina",
+    "director": "David Trueba",
+    "country": "Spain",
+    "year": 2003,
+    "duration": 120,
+    "genre": "Historia, Drama",
+    "original_title": "Soldados de Salamina"
+  },
+  "primavera en otoño|1973": {
+    "url": "",
+    "title_en": "PRIMAVERA EN OTOÑO",
+    "director": "Clint Eastwood",
+    "country": "United States",
+    "year": 1973,
+    "duration": 108,
+    "genre": "Drama, Romance",
+    "title_es": "Primavera en otoño",
+    "original_title": "Breezy"
+  },
+  "l’atalante|1934": {
+    "url": "https://letterboxd.com/film/latalante/",
+    "title_en": "L'Atalante",
+    "director": "Jean Vigo",
+    "country": "France",
+    "year": 1934,
+    "duration": 88,
+    "genre": "Romance, Drama",
+    "original_title": "L'Atalante"
+  },
+  "infierno de cobardes|1973": {
+    "url": "",
+    "title_en": "INFIERNO DE COBARDES",
+    "director": "Clint Eastwood",
+    "country": "United States",
+    "year": 1973,
+    "duration": 106,
+    "genre": "Western, Drama",
+    "title_es": "Infierno de cobardes",
+    "original_title": "High Plains Drifter"
+  },
+  "no time to think + dont look back ben creech, d.a. pennebaker,|1967": {
+    "url": "",
+    "title_en": "NO TIME TO THINK + DONT LOOK BACK BEN CREECH, D.A. PENNEBAKER,",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "fuga de alcatraz|1979": {
+    "url": "",
+    "title_en": "FUGA DE ALCATRAZ",
+    "director": "Don Siegel",
+    "country": "United States",
+    "year": 1979,
+    "duration": 113,
+    "genre": "Drama, Thriller",
+    "title_es": "Fuga de Alcatraz",
+    "original_title": "Escape from Alcatraz"
+  },
+  "scénarios + exposé du film annonce du film ‘scénario’|2024": {
+    "url": "",
+    "title_en": "SCÉNARIOS + EXPOSÉ DU FILM ANNONCE DU FILM ‘SCÉNARIO’",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "cine español de los orígenes vv.aa., 1896-1906": {
+    "url": "",
+    "title_en": "CINE ESPAÑOL DE LOS ORÍGENES VV.AA., 1896-1906",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "ten|2002": {
+    "url": "https://letterboxd.com/film/ten-2002/",
+    "title_en": "Ten",
+    "director": "Abbas Kiarostami",
+    "country": "Iran, France",
+    "year": 2002,
+    "duration": 92,
+    "genre": "Drama",
+    "title_es": "Ten",
+    "original_title": "ده"
+  },
+  "rocío|1980": {
+    "url": "",
+    "title_en": "ROCÍO",
+    "director": "Fernando Ruiz Vergara",
+    "country": "Spain",
+    "year": 1980,
+    "duration": 69,
+    "genre": "Documental",
+    "original_title": "Rocío"
+  },
+  "sierra de teruel|1939": {
+    "url": "",
+    "title_en": "SIERRA DE TERUEL",
+    "director": "André Malraux",
+    "country": "France, Spain",
+    "year": 1940,
+    "duration": 71,
+    "genre": "Drama, Bélica",
+    "original_title": "Espoir - Sierra de Teruel"
+  },
+  "diario para mis hijos|1984": {
+    "url": "",
+    "title_en": "DIARIO PARA MIS HIJOS",
+    "director": "Márta Mészáros",
+    "country": "Hungary",
+    "year": 1984,
+    "duration": 106,
+    "genre": "Drama",
+    "title_es": "Diario para mis hijos",
+    "original_title": "Napló gyermekeimnek"
+  },
+  "bled number one|2006": {
+    "url": "https://letterboxd.com/film/bled-number-one/",
+    "title_en": "Bled Number One",
+    "director": "Rabah Ameur-Zaïmeche",
+    "country": "Algeria, France",
+    "year": 2006,
+    "duration": 100,
+    "genre": "Drama",
+    "original_title": "Bled Number One"
+  },
+  "sing street|2016": {
+    "url": "https://letterboxd.com/film/sing-street/",
+    "title_en": "Sing Street",
+    "director": "John Carney",
+    "country": "Ireland, UK",
+    "year": 2016,
+    "duration": 105,
+    "genre": "Romance, Drama",
+    "title_es": "Sing Street",
+    "original_title": "Sing Street"
+  },
+  "bronco billy|1980": {
+    "url": "https://letterboxd.com/film/bronco-billy/",
+    "title_en": "Bronco Billy",
+    "director": "Clint Eastwood",
+    "country": "USA",
+    "year": 1980,
+    "duration": 116,
+    "genre": "Drama, Romance",
+    "title_es": "Bronco Billy",
+    "original_title": "Bronco Billy"
+  },
+  "ascensor para el cadalso|1958": {
+    "url": "",
+    "title_en": "ASCENSOR PARA EL CADALSO",
+    "director": "Louis Malle",
+    "country": "France",
+    "year": 1958,
+    "duration": 92,
+    "genre": "Crimen, Drama",
+    "title_es": "Ascensor para el cadalso",
+    "original_title": "Ascenseur pour l'échafaud"
+  },
+  "bloqueo|1938": {
+    "url": "",
+    "title_en": "BLOQUEO",
+    "director": "William Dieterle",
+    "country": "United States",
+    "year": 1938,
+    "duration": 85,
+    "genre": "Bélica, Drama",
+    "title_es": "Bloqueo",
+    "original_title": "Blockade"
+  },
+  "diario para mis amores|1987": {
+    "url": "",
+    "title_en": "DIARIO PARA MIS AMORES",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "firefox: el arma definitiva|1982": {
+    "url": "",
+    "title_en": "FIREFOX: EL ARMA DEFINITIVA",
+    "director": "Clint Eastwood",
+    "country": "United States",
+    "year": 1982,
+    "duration": 136,
+    "genre": "Ciencia ficción, Acción",
+    "title_es": "Firefox. El arma definitiva",
+    "original_title": "Firefox"
+  },
+  "cuatro aventuras de reine- tte y mirabelle|1987": {
+    "url": "",
+    "title_en": "CUATRO AVENTURAS DE REINE- TTE Y MIRABELLE",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "un couple parfait|2005": {
+    "url": "https://letterboxd.com/film/un-couple-parfait/",
+    "title_en": "A Perfect Couple",
+    "director": "Nobuhiro Suwa",
+    "country": "France, Japan",
+    "year": 2005,
+    "duration": 104,
+    "genre": "Drama",
+    "original_title": "Un couple parfait"
+  },
+  "diario para mis padres|1990": {
+    "url": "",
+    "title_en": "DIARIO PARA MIS PADRES",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "aurora|2016": {
+    "url": "",
+    "title_en": "AURORA",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "dead man|1995": {
+    "url": "https://letterboxd.com/film/dead-man/",
+    "title_en": "Dead Man",
+    "director": "Jim Jarmusch",
+    "country": "USA, Germany",
+    "year": 1995,
+    "duration": 122,
+    "genre": "Fantasía, Western",
+    "title_es": "Hombre muerto",
+    "original_title": "Dead Man"
+  },
+  "rock ‘n’ roll high school|1979": {
+    "url": "https://letterboxd.com/film/rock-n-roll-high-school/",
+    "title_en": "Rock 'n' Roll High School",
+    "director": "Allan Arkush",
+    "country": "USA",
+    "year": 1979,
+    "duration": 93,
+    "genre": "Música, Comedia",
+    "original_title": "Rock 'n' Roll High School"
   }
 }
