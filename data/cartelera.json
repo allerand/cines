@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:30:05",
+  "updated": "2026-12-24T11:14:58",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 4,
@@ -28,8 +28,8 @@
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 25
+      "scrapeadas": 27,
+      "publicadas": 27
     },
     "Centro Cultural Recoleta": {
       "scrapeadas": 2,
@@ -87,7 +87,7 @@
       "publicadas": 15
     },
     "Cinépolis Recoleta": {
-      "scrapeadas": 39,
+      "scrapeadas": 35,
       "publicadas": 39
     },
     "Hasta Trilce": {
@@ -123,7 +123,7 @@
       "publicadas": 1
     },
     "Showcase Belgrano": {
-      "scrapeadas": 31,
+      "scrapeadas": 24,
       "publicadas": 31
     },
     "Universidad del Cine": {
@@ -313,22 +313,6 @@
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-24",
       "hora": "11:40",
-      "title_es": "La nueva Focker",
-      "title_en": "Focker-in-Law",
-      "original_title": "Focker-in-Law",
-      "director": "John Hamburg",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 105,
-      "genre": "Comedia, Romance",
-      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
-      "ticket_url": "https://www.hoyts.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Hoyts Abasto",
-      "fecha": "2026-12-24",
-      "hora": "11:40",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -338,6 +322,22 @@
       "duration": 150,
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Hoyts Abasto",
+      "fecha": "2026-12-24",
+      "hora": "11:40",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
       "ticket_url": "https://www.hoyts.com.ar/",
       "ciclo": ""
     },
@@ -21811,6 +21811,38 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-01",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-01",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
       "ciclo": ""
     },
     {
