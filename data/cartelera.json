@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T03:23:05",
+  "updated": "2026-12-25T11:26:57",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 4,
@@ -28,8 +28,8 @@
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 25
+      "scrapeadas": 27,
+      "publicadas": 27
     },
     "Centro Cultural Recoleta": {
       "scrapeadas": 2,
@@ -111,6 +111,10 @@
       "publicadas": 22
     },
     "Sala Lúcida": {
+      "scrapeadas": 1,
+      "publicadas": 1
+    },
+    "Showcase Belgrano": {
       "scrapeadas": 1,
       "publicadas": 1
     },
@@ -423,6 +427,22 @@
       "genre": "Romance, Drama",
       "letterboxd": "https://letterboxd.com/film/love-actually/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=60",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-25",
+      "hora": "18:20",
+      "title_es": "Hechizo: Bienvenidos a Hexe",
+      "title_en": "Hechizo: Bienvenidos a Hexe",
+      "original_title": "Hexed",
+      "director": "Jason Hand, Fawn Veerasunthorn",
+      "country": "Estados Unidos, Canadá",
+      "year": 2026,
+      "duration": 103,
+      "genre": "Animación, Aventura",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -21671,6 +21691,38 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-02",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-02",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
       "ciclo": ""
     },
     {
