@@ -1905,6 +1905,12 @@
  },
  "estado": {
   "abiertos": {
+   "categorias/ba/director-relleno/-": {
+    "desde": "2026-11-16",
+    "sev": "AVISO",
+    "titulo": "Directores de relleno («Desconocido», «Varios») (1 caso, 6 funciones) en Hasta Trilce. Mejor vacío. Por…",
+    "efimero": false
+   },
    "categorias/ba/titulo-con-ficha/-": {
     "desde": "2026-12-23",
     "sev": "AVISO",
@@ -1995,12 +2001,6 @@
     "titulo": "MADO: 13 programas sin lista de películas («Bajo dos banderas», «Taller de Cine Minero. Un cine a ras de…",
     "efimero": false
    },
-   "festivales/-/web-no-abre/Caligari Autores": {
-    "desde": "2026-12-24",
-    "sev": "AVISO",
-    "titulo": "Caligari Autores: no se pudo leer su web (URLError): esta semana no se sabe si cambió la grilla.…",
-    "efimero": true
-   },
    "fichas/ba/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2055,22 +2055,10 @@
     "titulo": "Scrape cartelera (sin postear a IG) (workflow): fallaron 1 de 7 corridas de la semana, la última el 19/12.",
     "efimero": false
    },
-   "fuentes/ba/de-cache/Cine Gaumont": {
-    "desde": "2026-12-21",
-    "sev": "ERROR",
-    "titulo": "Cine Gaumont: publica 26 funciones pero no scrapeó ninguna en la última corrida: la API no contestó el 21/12. Lo que se…",
-    "efimero": false
-   },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
     "desde": "2026-12-03",
     "sev": "ERROR",
     "titulo": "Multiplex Belgrano: publica 466 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
-    "efimero": false
-   },
-   "fuentes/ba/floja/Centro Cultural Recoleta": {
-    "desde": "2026-12-21",
-    "sev": "AVISO",
-    "titulo": "Centro Cultural Recoleta está por debajo de lo habitual: 2 funciones de 2 películas, contra ~7 de siempre.",
     "efimero": false
    },
    "fuentes/ba/floja/Cine York": {
@@ -2079,22 +2067,16 @@
     "titulo": "Cine York está por debajo de lo habitual: 7 funciones de 7 películas, contra ~22 de siempre.",
     "efimero": false
    },
-   "fuentes/ba/floja/Cinema Club Palermo": {
-    "desde": "2026-12-24",
-    "sev": "AVISO",
-    "titulo": "Cinema Club Palermo está por debajo de lo habitual: 2 funciones de 2 películas, contra ~7 de siempre.",
-    "efimero": false
-   },
    "fuentes/ba/floja/Sala Lúcida": {
     "desde": "2026-12-19",
     "sev": "AVISO",
     "titulo": "Sala Lúcida está por debajo de lo habitual: 4 funciones de 4 películas, contra ~11 de siempre.",
     "efimero": false
    },
-   "fuentes/ba/rancio/Cinépolis Houssay": {
-    "desde": "2026-12-18",
+   "fuentes/ba/rancio/Showcase Belgrano": {
+    "desde": "2026-12-25",
     "sev": "ERROR",
-    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está…",
+    "titulo": "Showcase Belgrano: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
     "efimero": false
    },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
@@ -2141,8 +2123,14 @@
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
+    "sev": "AVISO",
+    "titulo": "Casa de la Lectura y la Escritura lleva 15 días sin ninguna función (traía ~2 por día) y su sonda tampoco…",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
+    "desde": "2026-12-20",
     "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: lleva 14 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
+    "titulo": "Centro Cultural 25 de Mayo: lleva 6 días sin ninguna función (traía ~1 por día), pero la fuente publica 5 ítems en la listing. El…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural Munro": {
@@ -2211,22 +2199,10 @@
     "titulo": "Videoclub Ichi: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
     "efimero": false
    },
-   "fuentes/ba/sin-hoy/Cacodelphia": {
-    "desde": "2026-12-24",
-    "sev": "ERROR",
-    "titulo": "Cacodelphia: tiene 58 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
-    "efimero": false
-   },
    "fuentes/ba/sin-hoy/Cine York": {
     "desde": "2026-12-23",
     "sev": "ERROR",
     "titulo": "Cine York: tiene 3 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
-    "efimero": false
-   },
-   "fuentes/ba/sin-hoy/MALBA": {
-    "desde": "2026-12-24",
-    "sev": "ERROR",
-    "titulo": "MALBA: tiene 35 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
     "efimero": false
    },
    "fuentes/ba/sin-hoy/Sala Lúcida": {
@@ -2245,24 +2221,6 @@
     "desde": "2026-12-13",
     "sev": "ERROR",
     "titulo": "Museo Reina Sofía: lleva 4 días sin ninguna función (traía ~4 por día). Revisá su scraper.",
-    "efimero": false
-   },
-   "fuentes/madrid/sin-hoy/Cine Doré": {
-    "desde": "2026-12-24",
-    "sev": "ERROR",
-    "titulo": "Cine Doré: tiene 73 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
-    "efimero": false
-   },
-   "fuentes/madrid/sin-hoy/Cine Estudio": {
-    "desde": "2026-12-24",
-    "sev": "ERROR",
-    "titulo": "Cine Estudio: tiene 18 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
-    "efimero": false
-   },
-   "fuentes/madrid/sin-hoy/Cineteca Madrid": {
-    "desde": "2026-12-24",
-    "sev": "ERROR",
-    "titulo": "Cineteca Madrid: tiene 58 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
     "efimero": false
    }
   },
@@ -2315,13 +2273,6 @@
     "titulo": "Directores con años o duraciones adentro (4 casos) en Sala Lúcida (4). El scraper leyó la ficha entera.…",
     "efimero": false,
     "cerrado": "2026-12-19"
-   },
-   "categorias/ba/director-relleno/-": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Directores de relleno («Desconocido», «Varios») (1 caso, 4 funciones) en Hasta Trilce. Mejor vacío. Por…",
-    "efimero": false,
-    "cerrado": "2026-12-23"
    },
    "categorias/ba/sala-desconocida/Cineclub Florida": {
     "desde": "2026-12-02",
@@ -2414,13 +2365,6 @@
     "efimero": false,
     "cerrado": "2026-12-04"
    },
-   "categorias/madrid/titulo-con-director/Artistic Metropol": {
-    "desde": "2026-11-20",
-    "sev": "ERROR",
-    "titulo": "Artistic Metropol: el título trae al director pegado (1 caso, 4 funciones). El scraper tiene que partirlo: sin eso no…",
-    "efimero": false,
-    "cerrado": "2026-11-26"
-   },
    "categorias/madrid/titulo-quizas-con-director/-": {
     "desde": "2026-12-10",
     "sev": "AVISO",
@@ -2490,6 +2434,13 @@
     "titulo": "MASS: su web cambió desde el 24/11: 7 líneas nuevas y 8 que ya no están. Lo nuevo: «04/12/2026». Revisar la…",
     "efimero": true,
     "cerrado": "2026-11-29"
+   },
+   "festivales/-/web-no-abre/Caligari Autores": {
+    "desde": "2026-12-24",
+    "sev": "AVISO",
+    "titulo": "Caligari Autores: no se pudo leer su web (URLError): esta semana no se sabe si cambió la grilla.…",
+    "efimero": true,
+    "cerrado": "2026-12-25"
    },
    "festivales/-/web-no-abre/Festival de Cine Indígena BAIn": {
     "desde": "2026-11-18",
@@ -2617,6 +2568,13 @@
     "efimero": false,
     "cerrado": "2026-12-02"
    },
+   "fuentes/ba/de-cache/Cine Gaumont": {
+    "desde": "2026-12-21",
+    "sev": "ERROR",
+    "titulo": "Cine Gaumont: publica 26 funciones pero no scrapeó ninguna en la última corrida: la API no contestó el 21/12. Lo que se…",
+    "efimero": false,
+    "cerrado": "2026-12-25"
+   },
    "fuentes/ba/de-cache/Cinépolis Houssay": {
     "desde": "2026-11-25",
     "sev": "ERROR",
@@ -2708,6 +2666,13 @@
     "efimero": false,
     "cerrado": "2026-11-27"
    },
+   "fuentes/ba/floja/Centro Cultural Recoleta": {
+    "desde": "2026-12-21",
+    "sev": "AVISO",
+    "titulo": "Centro Cultural Recoleta está por debajo de lo habitual: 2 funciones de 2 películas, contra ~7 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-25"
+   },
    "fuentes/ba/floja/Cine Cosmos": {
     "desde": "2026-11-18",
     "sev": "AVISO",
@@ -2728,6 +2693,13 @@
     "titulo": "Cinema Club Lomas de Zamora está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-12"
+   },
+   "fuentes/ba/floja/Cinema Club Palermo": {
+    "desde": "2026-12-24",
+    "sev": "AVISO",
+    "titulo": "Cinema Club Palermo está por debajo de lo habitual: 2 funciones de 2 películas, contra ~7 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-25"
    },
    "fuentes/ba/floja/Club Lucero": {
     "desde": "2026-11-27",
@@ -2799,6 +2771,13 @@
     "efimero": false,
     "cerrado": "2026-12-22"
    },
+   "fuentes/ba/rancio/Cinépolis Houssay": {
+    "desde": "2026-12-18",
+    "sev": "ERROR",
+    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está…",
+    "efimero": false,
+    "cerrado": "2026-12-25"
+   },
    "fuentes/ba/rancio/Multiplex Belgrano": {
     "desde": "2026-12-15",
     "sev": "ERROR",
@@ -2855,13 +2834,6 @@
     "efimero": false,
     "cerrado": "2026-12-22"
    },
-   "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
-    "desde": "2026-12-20",
-    "sev": "ERROR",
-    "titulo": "Centro Cultural 25 de Mayo: lleva 2 días sin ninguna función (traía ~1 por día), pero la fuente publica 5 ítems en la listing. El…",
-    "efimero": false,
-    "cerrado": "2026-12-24"
-   },
    "fuentes/ba/sin-funciones/Cine Cosmos": {
     "desde": "2026-12-10",
     "sev": "ERROR",
@@ -2903,6 +2875,20 @@
     "titulo": "Hasta Trilce: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
     "efimero": false,
     "cerrado": "2026-12-13"
+   },
+   "fuentes/ba/sin-hoy/Cacodelphia": {
+    "desde": "2026-12-24",
+    "sev": "ERROR",
+    "titulo": "Cacodelphia: tiene 58 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
+    "efimero": false,
+    "cerrado": "2026-12-25"
+   },
+   "fuentes/ba/sin-hoy/MALBA": {
+    "desde": "2026-12-24",
+    "sev": "ERROR",
+    "titulo": "MALBA: tiene 35 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
+    "efimero": false,
+    "cerrado": "2026-12-25"
    },
    "fuentes/madrid/de-cache/Sala Equis": {
     "desde": "2026-12-20",
@@ -2988,12 +2974,33 @@
     "efimero": false,
     "cerrado": "2026-12-22"
    },
+   "fuentes/madrid/sin-hoy/Cine Doré": {
+    "desde": "2026-12-24",
+    "sev": "ERROR",
+    "titulo": "Cine Doré: tiene 73 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
+    "efimero": false,
+    "cerrado": "2026-12-25"
+   },
+   "fuentes/madrid/sin-hoy/Cine Estudio": {
+    "desde": "2026-12-24",
+    "sev": "ERROR",
+    "titulo": "Cine Estudio: tiene 18 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
+    "efimero": false,
+    "cerrado": "2026-12-25"
+   },
    "fuentes/madrid/sin-hoy/Cines Callao": {
     "desde": "2026-12-09",
     "sev": "ERROR",
     "titulo": "Cines Callao: tiene 8 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
     "efimero": false,
     "cerrado": "2026-12-11"
+   },
+   "fuentes/madrid/sin-hoy/Cineteca Madrid": {
+    "desde": "2026-12-24",
+    "sev": "ERROR",
+    "titulo": "Cineteca Madrid: tiene 58 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
+    "efimero": false,
+    "cerrado": "2026-12-25"
    }
   }
  }
