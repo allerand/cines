@@ -22173,15 +22173,14 @@
     "duration": null
   },
   "la casa": {
-    "url": "https://letterboxd.com/film/la-casa/",
-    "title_en": "La casa",
-    "director": "Gustavo Fontán",
-    "country": "Argentina, Spain",
-    "year": 2012,
-    "duration": 62,
-    "genre": "Documental",
-    "clase_titulo": "exacto",
-    "sin_hints": "la más nueva que se llama así"
+    "url": "",
+    "title_en": "LA CASA",
+    "director": "Gustavo Triviño",
+    "country": "Argentina",
+    "year": 2026,
+    "duration": 95,
+    "genre": "Drama",
+    "original_title": "La casa"
   },
   "ficuba": {
     "url": "",
@@ -33272,15 +33271,14 @@
   },
   "caballo salvaje nueve": {
     "url": "",
-    "title_en": "Caballo Salvaje Nueve",
+    "title_en": "CABALLO SALVAJE NUEVE",
     "director": "Martin McDonagh",
     "country": "United Kingdom, United States",
     "year": 2026,
     "duration": 117,
     "genre": "Comedia, Crimen",
     "title_es": "Caballo salvaje nueve",
-    "original_title": "Wild Horse Nine",
-    "sin_hints": "título"
+    "original_title": "Wild Horse Nine"
   },
   "como robar un banco": {
     "url": "https://letterboxd.com/film/how-to-rob-a-bank-2026/",
@@ -38536,7 +38534,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-21",
+    "fecha": "2026-12-25",
     "con_duracion": false,
     "desempate": ""
   },
@@ -45879,5 +45877,44 @@
     "duration": 104,
     "genre": "Drama",
     "original_title": "Close"
+  },
+  "la quimera del oro con piano en directo con federico lechner|1925": {
+    "url": "",
+    "title_en": "LA QUIMERA DEL ORO con piano en directo con Federico Lechner",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "el ultimo viaje a china": {
+    "url": "https://letterboxd.com/film/el-ultimo-viaje-a-china/",
+    "title_en": "El último viaje a China",
+    "director": "Alejandro Maci",
+    "country": "Argentina, Uruguay",
+    "year": 2024,
+    "duration": 79,
+    "genre": "Documental",
+    "original_title": "El último viaje a China"
+  },
+  "una cancion para mi tierra": {
+    "url": "https://letterboxd.com/film/una-cancion-para-mi-tierra/",
+    "title_en": "A Song for My Land",
+    "director": "Mauricio Albornoz Iniesta",
+    "country": "Argentina, Germany",
+    "year": 2024,
+    "duration": 93,
+    "genre": "Documental",
+    "original_title": "Una canción para mi tierra"
+  },
+  "citizen kane": {
+    "url": "https://letterboxd.com/film/citizen-kane/",
+    "title_en": "Citizen Kane",
+    "director": "Orson Welles",
+    "country": "USA",
+    "year": 1941,
+    "duration": 119,
+    "genre": "Drama, Misterio",
+    "title_es": "Ciudadano Kane",
+    "original_title": "Citizen Kane"
   }
 }
