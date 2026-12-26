@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:15:21",
+  "updated": "2026-12-26T11:10:10",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 3,
@@ -22,14 +22,19 @@
       "scrapeadas": 58,
       "publicadas": 58
     },
+    "Casa de la Lectura y la Escritura": {
+      "scrapeadas": 0,
+      "publicadas": 0,
+      "fuente_caida": "agendacultural15.com no contestó (JSONDecodeError)"
+    },
     "Casa del Bicentenario": {
       "scrapeadas": 0,
       "publicadas": 0,
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 25
+      "scrapeadas": 27,
+      "publicadas": 27
     },
     "Centro Cultural Recoleta": {
       "scrapeadas": 2,
@@ -83,12 +88,12 @@
       "publicadas": 60
     },
     "Cinépolis Houssay": {
-      "scrapeadas": 2,
-      "publicadas": 2
+      "scrapeadas": 8,
+      "publicadas": 8
     },
     "Cinépolis Recoleta": {
-      "scrapeadas": 5,
-      "publicadas": 5
+      "scrapeadas": 17,
+      "publicadas": 17
     },
     "Hasta Trilce": {
       "scrapeadas": 8,
@@ -123,8 +128,8 @@
       "publicadas": 1
     },
     "Showcase Belgrano": {
-      "scrapeadas": 4,
-      "publicadas": 4
+      "scrapeadas": 20,
+      "publicadas": 20
     },
     "Universidad del Cine": {
       "scrapeadas": 1,
@@ -2598,6 +2603,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "18:20",
+      "title_es": "Hechizo: Bienvenidos a Hexe",
+      "title_en": "Hechizo: Bienvenidos a Hexe",
+      "original_title": "Hexed",
+      "director": "Jason Hand, Fawn Veerasunthorn",
+      "country": "Estados Unidos, Canadá",
+      "year": 2026,
+      "duration": 103,
+      "genre": "Animación, Aventura",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "18:20",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2026-12-26",
       "hora": "18:20",
@@ -2710,6 +2747,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "18:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "18:35",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-26",
       "hora": "18:45",
@@ -2787,6 +2856,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-26",
+      "hora": "18:45",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -2886,6 +2971,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-26",
       "hora": "19:00",
@@ -2899,6 +3016,22 @@
       "genre": "Acción, Ciencia ficción",
       "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "19:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -2947,6 +3080,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "19:10",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -3158,6 +3307,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-26",
+      "hora": "19:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "19:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-26",
       "hora": "19:30",
@@ -3174,6 +3355,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "19:30",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "19:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-26",
       "hora": "19:40",
@@ -3187,6 +3400,22 @@
       "genre": "Acción, Ciencia ficción",
       "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "19:40",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -3254,6 +3483,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "19:45",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "MALBA",
       "fecha": "2026-12-26",
       "hora": "20:00",
@@ -3299,6 +3544,38 @@
       "genre": "Crimen, Thriller",
       "letterboxd": "https://letterboxd.com/film/pepita-the-gunslinger/",
       "ticket_url": "https://www.cinegaumont.ar/es-AR/programacion/500",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "20:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "20:00",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -3395,6 +3672,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/73ddb6d63b7648e16fc429d51fe87b83",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "20:45",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -3686,6 +3979,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "21:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "21:35",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-26",
       "hora": "21:40",
@@ -3795,6 +4120,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "21:50",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -3910,6 +4251,54 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-26",
+      "hora": "22:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "22:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "22:00",
+      "title_es": "Puedes verlo todo",
+      "title_en": "You Can See Everything",
+      "original_title": "You Can See Everything",
+      "director": "Nathan Fielder, Lance Oppenheim",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 174,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Showcase Belgrano",
       "fecha": "2026-12-26",
       "hora": "22:00",
@@ -3990,6 +4379,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-26",
+      "hora": "22:15",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-26",
       "hora": "22:15",
@@ -4035,6 +4440,38 @@
       "genre": "Romance, Drama",
       "letterboxd": "https://letterboxd.com/film/love-actually/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=60",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "22:20",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "22:25",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -4150,6 +4587,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "22:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Showcase Belgrano",
       "fecha": "2026-12-26",
       "hora": "22:30",
@@ -4162,6 +4615,22 @@
       "duration": 158,
       "genre": "Acción, Ciencia ficción",
       "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "22:35",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
@@ -4214,6 +4683,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "22:40",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-26",
       "hora": "22:45",
@@ -4243,6 +4728,38 @@
       "genre": "Acción, Ciencia ficción",
       "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-26",
+      "hora": "22:45",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-26",
+      "hora": "22:50",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -4329,6 +4846,22 @@
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-26",
       "hora": "23:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "23:00",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -4371,6 +4904,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-26",
+      "hora": "23:30",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -9209,22 +9758,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-28",
       "hora": "15:10",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-28",
-      "hora": "15:10",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -9234,6 +9767,22 @@
       "duration": 150,
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-28",
+      "hora": "15:10",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -13801,22 +14350,6 @@
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-29",
       "hora": "19:20",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.hoyts.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Hoyts Abasto",
-      "fecha": "2026-12-29",
-      "hora": "19:20",
       "title_es": "La nueva Focker",
       "title_en": "Focker-in-Law",
       "original_title": "Focker-in-Law",
@@ -13826,6 +14359,22 @@
       "duration": 105,
       "genre": "Comedia, Romance",
       "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Hoyts Abasto",
+      "fecha": "2026-12-29",
+      "hora": "19:20",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
       "ciclo": ""
     },
@@ -16105,22 +16654,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-30",
       "hora": "15:10",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-30",
-      "hora": "15:10",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -16130,6 +16663,22 @@
       "duration": 150,
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-30",
+      "hora": "15:10",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -21203,6 +21752,38 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-03",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-03",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
       "ciclo": ""
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T03:15:21",
+  "updated": "2026-12-26T11:10:10",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 25,
@@ -42,6 +42,11 @@
       "scrapeadas": 70,
       "publicadas": 70
     },
+    "Museo Reina Sofía": {
+      "scrapeadas": 0,
+      "publicadas": 0,
+      "fuente_caida": "el buscador de actividades no contesta"
+    },
     "Renoir Plaza de España": {
       "scrapeadas": 110,
       "publicadas": 110
@@ -51,8 +56,9 @@
       "publicadas": 83
     },
     "Sala Equis": {
-      "scrapeadas": 10,
-      "publicadas": 10
+      "scrapeadas": 0,
+      "publicadas": 10,
+      "fuente_caida": "la home no carga: <urlopen error timed out>"
     }
   },
   "retenidas": [],
@@ -794,22 +800,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Sala Equis",
-      "fecha": "2026-12-26",
-      "hora": "17:30",
-      "title_es": "Jaleos",
-      "title_en": "Jaleos",
-      "original_title": "Jaleos",
-      "director": "Isaki Lacuesta",
-      "country": "España",
-      "year": 2026,
-      "duration": 78,
-      "genre": "Documental",
-      "letterboxd": "https://letterboxd.com/film/jaleos/",
-      "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=3012",
-      "ciclo": ""
-    },
-    {
       "cine": "Cine Doré",
       "fecha": "2026-12-26",
       "hora": "17:30",
@@ -824,6 +814,22 @@
       "letterboxd": "https://letterboxd.com/film/rare-exports-a-christmas-tale/",
       "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/rare-exports-26-dic/2026-12-26",
       "ciclo": "Filmoteca Jr."
+    },
+    {
+      "cine": "Sala Equis",
+      "fecha": "2026-12-26",
+      "hora": "17:30",
+      "title_es": "Jaleos",
+      "title_en": "Jaleos",
+      "original_title": "Jaleos",
+      "director": "Isaki Lacuesta",
+      "country": "España",
+      "year": 2026,
+      "duration": 78,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/jaleos/",
+      "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=3012",
+      "ciclo": ""
     },
     {
       "cine": "Embajadores Ercilla",
@@ -3098,22 +3104,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Sala Equis",
-      "fecha": "2026-12-27",
-      "hora": "17:30",
-      "title_es": "Tierra de Mi Padre",
-      "title_en": "Fatherland",
-      "original_title": "Ojczyzna",
-      "director": "Pawel Pawlikowski",
-      "country": "Polonia, Alemania",
-      "year": 2026,
-      "duration": 82,
-      "genre": "Drama, Historia",
-      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
-      "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=3010",
-      "ciclo": ""
-    },
-    {
       "cine": "Cine Doré",
       "fecha": "2026-12-27",
       "hora": "17:30",
@@ -3128,6 +3118,22 @@
       "letterboxd": "https://letterboxd.com/film/libertarias/",
       "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/libertarias-27-dic/2026-12-27",
       "ciclo": "Guerra Civil. 90 Años"
+    },
+    {
+      "cine": "Sala Equis",
+      "fecha": "2026-12-27",
+      "hora": "17:30",
+      "title_es": "Tierra de Mi Padre",
+      "title_en": "Fatherland",
+      "original_title": "Ojczyzna",
+      "director": "Pawel Pawlikowski",
+      "country": "Polonia, Alemania",
+      "year": 2026,
+      "duration": 82,
+      "genre": "Drama, Historia",
+      "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
+      "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=3010",
+      "ciclo": ""
     },
     {
       "cine": "Embajadores Ercilla",
