@@ -1929,12 +1929,6 @@
     "titulo": "Títulos con un tramo en mayúsculas (2 casos) en Cine Helios (2). Pasarlos por run._fix_caps. Por ejemplo:…",
     "efimero": false
    },
-   "categorias/ba/titulo-no-es-pelicula/Amorina": {
-    "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Amorina: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por…",
-    "efimero": false
-   },
    "categorias/madrid/director-con-numeros/-": {
     "desde": "2026-12-24",
     "sev": "AVISO",
@@ -2001,6 +1995,12 @@
     "titulo": "MADO: 13 programas sin lista de películas («Bajo dos banderas», «Taller de Cine Minero. Un cine a ras de…",
     "efimero": false
    },
+   "festivales/-/web-cambio/Caligari Autores": {
+    "desde": "2026-12-26",
+    "sev": "ERROR",
+    "titulo": "Caligari Autores: su web cambió desde el 22/12: 34 líneas nuevas y 5 que ya no están. Lo nuevo: «Del 7 de enero al 3 de…",
+    "efimero": true
+   },
    "fichas/ba/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2049,34 +2049,22 @@
     "titulo": "18 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas.…",
     "efimero": false
    },
-   "frescura/-/workflow-fallas/Scrape cartelera (sin postear a IG)": {
-    "desde": "2026-12-20",
-    "sev": "AVISO",
-    "titulo": "Scrape cartelera (sin postear a IG) (workflow): fallaron 1 de 7 corridas de la semana, la última el 19/12.",
-    "efimero": false
-   },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
     "desde": "2026-12-03",
     "sev": "ERROR",
     "titulo": "Multiplex Belgrano: publica 466 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false
    },
-   "fuentes/ba/floja/Cine York": {
-    "desde": "2026-12-19",
+   "fuentes/ba/horizonte/-": {
+    "desde": "2026-11-17",
     "sev": "AVISO",
-    "titulo": "Cine York está por debajo de lo habitual: 7 funciones de 7 películas, contra ~22 de siempre.",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Centro Cultural Recoleta (hasta el 27/12; suele tener ~18…",
     "efimero": false
    },
-   "fuentes/ba/floja/Sala Lúcida": {
-    "desde": "2026-12-19",
-    "sev": "AVISO",
-    "titulo": "Sala Lúcida está por debajo de lo habitual: 4 funciones de 4 películas, contra ~11 de siempre.",
-    "efimero": false
-   },
-   "fuentes/ba/rancio/Showcase Belgrano": {
-    "desde": "2026-12-25",
+   "fuentes/ba/rancio/Cinépolis Houssay": {
+    "desde": "2026-12-18",
     "sev": "ERROR",
-    "titulo": "Showcase Belgrano: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
+    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 8 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
     "efimero": false
    },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
@@ -2123,8 +2111,8 @@
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
-    "sev": "AVISO",
-    "titulo": "Casa de la Lectura y la Escritura lleva 15 días sin ninguna función (traía ~2 por día) y su sonda tampoco…",
+    "sev": "ERROR",
+    "titulo": "Casa de la Lectura y la Escritura: lleva 16 días sin ninguna función (traía ~2 por día), y su scraper avisa: agendacultural15.com no contestó…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
@@ -2205,16 +2193,16 @@
     "titulo": "Cine York: tiene 3 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo…",
     "efimero": false
    },
-   "fuentes/ba/sin-hoy/Sala Lúcida": {
-    "desde": "2026-12-23",
-    "sev": "ERROR",
-    "titulo": "Sala Lúcida: tiene 1 función publicada pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo para…",
-    "efimero": false
-   },
    "fuentes/madrid/de-cache/Cines Ideal": {
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Cines Ideal: publica 289 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
+    "efimero": false
+   },
+   "fuentes/madrid/de-cache/Sala Equis": {
+    "desde": "2026-12-20",
+    "sev": "ERROR",
+    "titulo": "Sala Equis: publica 10 funciones pero no scrapeó ninguna en la última corrida: la home no carga: <urlopen error timed…",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
@@ -2301,6 +2289,13 @@
     "titulo": "Títulos con la versión o el tipo de sesión pegados (VOSE, 35 mm) (2 casos) en Cinema Club Lomas de Zamora…",
     "efimero": false,
     "cerrado": "2026-12-24"
+   },
+   "categorias/ba/titulo-no-es-pelicula/Amorina": {
+    "desde": "2026-12-15",
+    "sev": "ERROR",
+    "titulo": "Amorina: hay actividades que no son películas (1 caso). Se descartan en el scraper o en manual_screenings.json. Por…",
+    "efimero": false,
+    "cerrado": "2026-12-26"
    },
    "categorias/ba/titulo-parece-ciclo/Cacodelphia": {
     "desde": "2026-11-25",
@@ -2421,13 +2416,6 @@
     "efimero": false,
     "cerrado": "2026-12-08"
    },
-   "festivales/-/web-cambio/Bazofi": {
-    "desde": "2026-11-21",
-    "sev": "AVISO",
-    "titulo": "Bazofi: su web cambió desde el 24/11: 1 línea nueva y 1 que ya no está. Lo nuevo: «Hoy martes el museo…",
-    "efimero": true,
-    "cerrado": "2026-11-27"
-   },
    "festivales/-/web-cambio/MASS": {
     "desde": "2026-11-17",
     "sev": "ERROR",
@@ -2540,12 +2528,12 @@
     "efimero": false,
     "cerrado": "2026-12-23"
    },
-   "fuentes/ba/de-cache/Bellas Artes": {
-    "desde": "2026-11-26",
-    "sev": "ERROR",
-    "titulo": "Bellas Artes: publica 2 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
+   "frescura/-/workflow-fallas/Scrape cartelera (sin postear a IG)": {
+    "desde": "2026-12-20",
+    "sev": "AVISO",
+    "titulo": "Scrape cartelera (sin postear a IG) (workflow): fallaron 1 de 7 corridas de la semana, la última el 19/12.",
     "efimero": false,
-    "cerrado": "2026-11-27"
+    "cerrado": "2026-12-26"
    },
    "fuentes/ba/de-cache/CCK": {
     "desde": "2026-11-16",
@@ -2553,13 +2541,6 @@
     "titulo": "CCK: publica 9 funciones pero su fuente no contesta hace 3 días: no se pudo leer palaciolibertad.gob.ar/cine/.…",
     "efimero": false,
     "cerrado": "2026-12-01"
-   },
-   "fuentes/ba/de-cache/Casa de la Lectura y la Escritura": {
-    "desde": "2026-11-26",
-    "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: publica 1 función pero no scrapeó ninguna en la última corrida: agendacultural15.com no contestó…",
-    "efimero": false,
-    "cerrado": "2026-11-27"
    },
    "fuentes/ba/de-cache/Centro Cultural Borges": {
     "desde": "2026-11-16",
@@ -2574,13 +2555,6 @@
     "titulo": "Cine Gaumont: publica 26 funciones pero no scrapeó ninguna en la última corrida: la API no contestó el 21/12. Lo que se…",
     "efimero": false,
     "cerrado": "2026-12-25"
-   },
-   "fuentes/ba/de-cache/Cinépolis Houssay": {
-    "desde": "2026-11-25",
-    "sev": "ERROR",
-    "titulo": "Cinépolis Houssay: publica 15 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
-    "efimero": false,
-    "cerrado": "2026-11-27"
    },
    "fuentes/ba/de-cache/Multiplex Canning": {
     "desde": "2026-12-03",
@@ -2602,13 +2576,6 @@
     "titulo": "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false,
     "cerrado": "2026-12-24"
-   },
-   "fuentes/ba/de-cache/Sala Lugones": {
-    "desde": "2026-11-26",
-    "sev": "ERROR",
-    "titulo": "Sala Lugones: publica 41 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
-    "efimero": false,
-    "cerrado": "2026-11-27"
    },
    "fuentes/ba/faltantes/Espacio INCAA Morón": {
     "desde": "2026-11-24",
@@ -2659,13 +2626,6 @@
     "efimero": false,
     "cerrado": "2026-12-05"
    },
-   "fuentes/ba/floja/Centro Cultural Borges": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "Centro Cultural Borges está por debajo de lo habitual: 5 funciones de 5 películas, contra ~14 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-11-27"
-   },
    "fuentes/ba/floja/Centro Cultural Recoleta": {
     "desde": "2026-12-21",
     "sev": "AVISO",
@@ -2686,6 +2646,13 @@
     "titulo": "Cine Gaumont está por debajo de lo habitual: 14 funciones de 11 películas, contra ~64 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-22"
+   },
+   "fuentes/ba/floja/Cine York": {
+    "desde": "2026-12-19",
+    "sev": "AVISO",
+    "titulo": "Cine York está por debajo de lo habitual: 7 funciones de 7 películas, contra ~22 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-26"
    },
    "fuentes/ba/floja/Cinema Club Lomas de Zamora": {
     "desde": "2026-12-10",
@@ -2736,6 +2703,13 @@
     "efimero": false,
     "cerrado": "2026-12-14"
    },
+   "fuentes/ba/floja/Sala Lúcida": {
+    "desde": "2026-12-19",
+    "sev": "AVISO",
+    "titulo": "Sala Lúcida está por debajo de lo habitual: 4 funciones de 4 películas, contra ~11 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-26"
+   },
    "fuentes/ba/floja/Universidad del Cine": {
     "desde": "2026-11-26",
     "sev": "AVISO",
@@ -2757,26 +2731,12 @@
     "efimero": false,
     "cerrado": "2026-12-08"
    },
-   "fuentes/ba/horizonte/-": {
-    "desde": "2026-11-17",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Museo del Cine (hasta el 6/12; suele tener ~5 días por…",
-    "efimero": false,
-    "cerrado": "2026-12-24"
-   },
    "fuentes/ba/rancio/Cines Pixel": {
     "desde": "2026-12-10",
     "sev": "ERROR",
     "titulo": "Cines Pixel: sólo 2 película(s) distinta(s) en 70 funciones. Una sala de cadena nunca tiene tan poco: se está…",
     "efimero": false,
     "cerrado": "2026-12-22"
-   },
-   "fuentes/ba/rancio/Cinépolis Houssay": {
-    "desde": "2026-12-18",
-    "sev": "ERROR",
-    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está…",
-    "efimero": false,
-    "cerrado": "2026-12-25"
    },
    "fuentes/ba/rancio/Multiplex Belgrano": {
     "desde": "2026-12-15",
@@ -2805,6 +2765,13 @@
     "titulo": "Multiplex Pilar: sólo 2 película(s) distinta(s) en 178 funciones. Una sala de cadena nunca tiene tan poco: se está…",
     "efimero": false,
     "cerrado": "2026-12-24"
+   },
+   "fuentes/ba/rancio/Showcase Belgrano": {
+    "desde": "2026-12-25",
+    "sev": "ERROR",
+    "titulo": "Showcase Belgrano: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
+    "efimero": false,
+    "cerrado": "2026-12-26"
    },
    "fuentes/ba/scraper-avisa/Casa del Bicentenario": {
     "desde": "2026-11-16",
@@ -2890,12 +2857,12 @@
     "efimero": false,
     "cerrado": "2026-12-25"
    },
-   "fuentes/madrid/de-cache/Sala Equis": {
-    "desde": "2026-12-20",
+   "fuentes/ba/sin-hoy/Sala Lúcida": {
+    "desde": "2026-12-23",
     "sev": "ERROR",
-    "titulo": "Sala Equis: publica 19 funciones pero no scrapeó ninguna en la última corrida: la home no carga: <urlopen error timed…",
+    "titulo": "Sala Lúcida: tiene 1 función publicada pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo para…",
     "efimero": false,
-    "cerrado": "2026-12-21"
+    "cerrado": "2026-12-26"
    },
    "fuentes/madrid/floja/Artistic Metropol": {
     "desde": "2026-12-09",
