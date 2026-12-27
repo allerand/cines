@@ -1941,12 +1941,6 @@
     "titulo": "Directores de relleno («Desconocido», «Varios») (2 casos) en Cineteca Madrid (2). Mejor vacío. Por…",
     "efimero": false
    },
-   "categorias/madrid/titulo-con-ciclo/Embajadores Glorieta": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "Embajadores Glorieta: el título trae el ciclo pegado adelante (9 casos). El scraper tiene que partirlo: el ciclo a su columna y…",
-    "efimero": false
-   },
    "categorias/madrid/titulo-con-etiqueta/-": {
     "desde": "2026-12-15",
     "sev": "AVISO",
@@ -2111,8 +2105,8 @@
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: lleva 16 días sin ninguna función (traía ~2 por día), y su scraper avisa: agendacultural15.com no contestó…",
+    "sev": "AVISO",
+    "titulo": "Casa de la Lectura y la Escritura lleva 17 días sin ninguna función (traía ~2 por día) y su sonda tampoco…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
@@ -2197,12 +2191,6 @@
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Cines Ideal: publica 289 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
-    "efimero": false
-   },
-   "fuentes/madrid/de-cache/Sala Equis": {
-    "desde": "2026-12-20",
-    "sev": "ERROR",
-    "titulo": "Sala Equis: publica 10 funciones pero no scrapeó ninguna en la última corrida: la home no carga: <urlopen error timed…",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
@@ -2339,19 +2327,19 @@
     "efimero": false,
     "cerrado": "2026-12-16"
    },
-   "categorias/madrid/titulo-con-ciclo/Cines Ideal": {
-    "desde": "2026-11-25",
-    "sev": "ERROR",
-    "titulo": "Cines Ideal: el título trae el ciclo pegado adelante (1 caso). El scraper tiene que partirlo: el ciclo a su columna y…",
-    "efimero": false,
-    "cerrado": "2026-11-28"
-   },
    "categorias/madrid/titulo-con-ciclo/Cineteca Madrid": {
     "desde": "2026-11-19",
     "sev": "ERROR",
     "titulo": "Cineteca Madrid: el título trae el ciclo pegado adelante (3 casos). El scraper tiene que partirlo: el ciclo a su columna y…",
     "efimero": false,
     "cerrado": "2026-12-13"
+   },
+   "categorias/madrid/titulo-con-ciclo/Embajadores Glorieta": {
+    "desde": "2026-11-16",
+    "sev": "ERROR",
+    "titulo": "Embajadores Glorieta: el título trae el ciclo pegado adelante (9 casos). El scraper tiene que partirlo: el ciclo a su columna y…",
+    "efimero": false,
+    "cerrado": "2026-12-27"
    },
    "categorias/madrid/titulo-con-ciclo/Golem Madrid": {
     "desde": "2026-11-16",
@@ -2668,13 +2656,6 @@
     "efimero": false,
     "cerrado": "2026-12-25"
    },
-   "fuentes/ba/floja/Club Lucero": {
-    "desde": "2026-11-27",
-    "sev": "AVISO",
-    "titulo": "Club Lucero está por debajo de lo habitual: 1 función de 1 película, contra ~6 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-11-28"
-   },
    "fuentes/ba/floja/Espacio INCAA Morón": {
     "desde": "2026-11-28",
     "sev": "AVISO",
@@ -2709,13 +2690,6 @@
     "titulo": "Sala Lúcida está por debajo de lo habitual: 4 funciones de 4 películas, contra ~11 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-26"
-   },
-   "fuentes/ba/floja/Universidad del Cine": {
-    "desde": "2026-11-26",
-    "sev": "AVISO",
-    "titulo": "Universidad del Cine está por debajo de lo habitual: 10 funciones de 10 películas, contra ~26 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-11-28"
    },
    "fuentes/ba/fuente-inestable/CCK": {
     "desde": "2026-12-03",
@@ -2863,6 +2837,13 @@
     "titulo": "Sala Lúcida: tiene 1 función publicada pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo para…",
     "efimero": false,
     "cerrado": "2026-12-26"
+   },
+   "fuentes/madrid/de-cache/Sala Equis": {
+    "desde": "2026-12-20",
+    "sev": "ERROR",
+    "titulo": "Sala Equis: publica 10 funciones pero no scrapeó ninguna en la última corrida: la home no carga: <urlopen error timed…",
+    "efimero": false,
+    "cerrado": "2026-12-27"
    },
    "fuentes/madrid/floja/Artistic Metropol": {
     "desde": "2026-12-09",
