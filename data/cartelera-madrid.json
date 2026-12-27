@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:55:57",
+  "updated": "2026-12-27T11:01:49",
   "fuentes": {
     "Artistic Metropol": {
       "scrapeadas": 22,
@@ -42,11 +42,6 @@
       "scrapeadas": 56,
       "publicadas": 56
     },
-    "Museo Reina Sofía": {
-      "scrapeadas": 0,
-      "publicadas": 0,
-      "fuente_caida": "el buscador de actividades no contesta"
-    },
     "Renoir Plaza de España": {
       "scrapeadas": 90,
       "publicadas": 90
@@ -56,9 +51,8 @@
       "publicadas": 68
     },
     "Sala Equis": {
-      "scrapeadas": 0,
-      "publicadas": 7,
-      "fuente_caida": "la home no carga: <urlopen error timed out>"
+      "scrapeadas": 7,
+      "publicadas": 7
     }
   },
   "retenidas": [],
@@ -800,22 +794,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cine Doré",
-      "fecha": "2026-12-27",
-      "hora": "17:30",
-      "title_es": "Libertarias",
-      "title_en": "Freedomfighters",
-      "original_title": "Libertarias",
-      "director": "Vicente Aranda",
-      "country": "Bélgica, Italia",
-      "year": 1996,
-      "duration": 125,
-      "genre": "Drama, Bélica",
-      "letterboxd": "https://letterboxd.com/film/libertarias/",
-      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/libertarias-27-dic/2026-12-27",
-      "ciclo": "Guerra Civil. 90 Años"
-    },
-    {
       "cine": "Sala Equis",
       "fecha": "2026-12-27",
       "hora": "17:30",
@@ -830,6 +808,22 @@
       "letterboxd": "https://letterboxd.com/film/fatherland-2026/",
       "ticket_url": "https://kinetike.com/pelicula.html?cine=EQUIS&id=3010",
       "ciclo": ""
+    },
+    {
+      "cine": "Cine Doré",
+      "fecha": "2026-12-27",
+      "hora": "17:30",
+      "title_es": "Libertarias",
+      "title_en": "Freedomfighters",
+      "original_title": "Libertarias",
+      "director": "Vicente Aranda",
+      "country": "Bélgica, Italia",
+      "year": 1996,
+      "duration": 125,
+      "genre": "Drama, Bélica",
+      "letterboxd": "https://letterboxd.com/film/libertarias/",
+      "ticket_url": "https://entradasfilmoteca.sacatuentrada.es/es/entradas/libertarias-27-dic/2026-12-27",
+      "ciclo": "Guerra Civil. 90 Años"
     },
     {
       "cine": "Embajadores Ercilla",

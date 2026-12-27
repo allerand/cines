@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T02:55:57",
+  "updated": "2026-12-27T11:01:49",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 2,
@@ -22,18 +22,13 @@
       "scrapeadas": 52,
       "publicadas": 52
     },
-    "Casa de la Lectura y la Escritura": {
-      "scrapeadas": 0,
-      "publicadas": 0,
-      "fuente_caida": "agendacultural15.com no contestó (JSONDecodeError)"
-    },
     "Casa del Bicentenario": {
       "scrapeadas": 0,
       "publicadas": 0,
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
+      "scrapeadas": 25,
       "publicadas": 25
     },
     "Centro Cultural Recoleta": {
@@ -46,8 +41,7 @@
     },
     "Cine Gaumont": {
       "scrapeadas": 54,
-      "publicadas": 79,
-      "fuente_caida": "la API no contestó el 31/12"
+      "publicadas": 79
     },
     "Cine Helios": {
       "scrapeadas": 13,
@@ -93,8 +87,8 @@
       "publicadas": 15
     },
     "Cinépolis Recoleta": {
-      "scrapeadas": 39,
-      "publicadas": 39
+      "scrapeadas": 41,
+      "publicadas": 41
     },
     "Hasta Trilce": {
       "scrapeadas": 8,
@@ -129,8 +123,8 @@
       "publicadas": 1
     },
     "Showcase Belgrano": {
-      "scrapeadas": 30,
-      "publicadas": 30
+      "scrapeadas": 31,
+      "publicadas": 31
     },
     "Universidad del Cine": {
       "scrapeadas": 1,
@@ -1100,6 +1094,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-27",
+      "hora": "14:00",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Showcase Belgrano",
       "fecha": "2026-12-27",
       "hora": "14:05",
@@ -1369,6 +1379,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-27",
+      "hora": "14:45",
+      "title_es": "Hechizo: Bienvenidos a Hexe",
+      "title_en": "Hechizo: Bienvenidos a Hexe",
+      "original_title": "Hexed",
+      "director": "Jason Hand, Fawn Veerasunthorn",
+      "country": "Estados Unidos, Canadá",
+      "year": 2026,
+      "duration": 103,
+      "genre": "Animación, Aventura",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -1657,6 +1683,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-27",
+      "hora": "15:20",
+      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "director": "Francis Lawrence",
+      "country": "Estados Unidos, Alemania",
+      "year": 2026,
+      "duration": 158,
+      "genre": "Acción, Ciencia ficción",
+      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -2252,6 +2294,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-27",
+      "hora": "16:30",
+      "title_es": "La nueva Focker",
+      "title_en": "Focker-in-Law",
+      "original_title": "Focker-in-Law",
+      "director": "John Hamburg",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 105,
+      "genre": "Comedia, Romance",
+      "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Cosmos",
       "fecha": "2026-12-27",
       "hora": "16:40",
@@ -2409,6 +2467,22 @@
       "genre": "",
       "letterboxd": "",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-27",
+      "hora": "17:15",
+      "title_es": "Hechizo: Bienvenidos a Hexe",
+      "title_en": "Hechizo: Bienvenidos a Hexe",
+      "original_title": "Hexed",
+      "director": "Jason Hand, Fawn Veerasunthorn",
+      "country": "Estados Unidos, Canadá",
+      "year": 2026,
+      "duration": 103,
+      "genre": "Animación, Aventura",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -2857,38 +2931,6 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Showcase Belgrano",
-      "fecha": "2026-12-27",
-      "hora": "18:20",
-      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
-      "title_en": "The Hunger Games: Sunrise on the Reaping",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
-      "director": "Francis Lawrence",
-      "country": "Estados Unidos, Alemania",
-      "year": 2026,
-      "duration": 158,
-      "genre": "Acción, Ciencia ficción",
-      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
-      "ticket_url": "https://www.todoshowcase.com/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Showcase Belgrano",
-      "fecha": "2026-12-27",
-      "hora": "18:20",
-      "title_es": "Hechizo: Bienvenidos a Hexe",
-      "title_en": "Hechizo: Bienvenidos a Hexe",
-      "original_title": "Hexed",
-      "director": "Jason Hand, Fawn Veerasunthorn",
-      "country": "Estados Unidos, Canadá",
-      "year": 2026,
-      "duration": 103,
-      "genre": "Animación, Aventura",
-      "letterboxd": "",
-      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -6287,22 +6329,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-28",
       "hora": "15:10",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-28",
-      "hora": "15:10",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -6312,6 +6338,22 @@
       "duration": 150,
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-28",
+      "hora": "15:10",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -9727,22 +9769,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-29",
       "hora": "15:10",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-29",
-      "hora": "15:10",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -9752,6 +9778,22 @@
       "duration": 150,
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-29",
+      "hora": "15:10",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
@@ -10879,22 +10921,6 @@
       "cine": "Hoyts Abasto",
       "fecha": "2026-12-29",
       "hora": "19:20",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.hoyts.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Hoyts Abasto",
-      "fecha": "2026-12-29",
-      "hora": "19:20",
       "title_es": "La nueva Focker",
       "title_en": "Focker-in-Law",
       "original_title": "Focker-in-Law",
@@ -10904,6 +10930,22 @@
       "duration": 105,
       "genre": "Comedia, Romance",
       "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Hoyts Abasto",
+      "fecha": "2026-12-29",
+      "hora": "19:20",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
       "ciclo": ""
     },
@@ -13183,22 +13225,6 @@
       "cine": "Cinemark Palermo",
       "fecha": "2026-12-30",
       "hora": "15:10",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinemark.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinemark Palermo",
-      "fecha": "2026-12-30",
-      "hora": "15:10",
       "title_es": "Vengadores: Doomsday",
       "title_en": "Avengers: Doomsday",
       "original_title": "Avengers: Doomsday",
@@ -13208,6 +13234,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinemark Palermo",
+      "fecha": "2026-12-30",
+      "hora": "15:10",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinemark.com.ar/",
       "ciclo": ""
     },
