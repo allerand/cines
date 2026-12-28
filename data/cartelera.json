@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T03:06:52",
+  "updated": "2026-12-28T12:49:18",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 2,
@@ -24,7 +24,7 @@
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
+      "scrapeadas": 23,
       "publicadas": 23
     },
     "Cine Cosmos": {
@@ -79,7 +79,7 @@
       "publicadas": 15
     },
     "Cinépolis Recoleta": {
-      "scrapeadas": 45,
+      "scrapeadas": 40,
       "publicadas": 45
     },
     "Hasta Trilce": {
