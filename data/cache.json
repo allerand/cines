@@ -11697,14 +11697,16 @@
     "original_title": "La Pianiste"
   },
   "historias extraordinarias": {
-    "url": "",
-    "title_en": "Historias Extraordinarias",
+    "url": "https://letterboxd.com/film/historias-extraordinarias/",
+    "title_en": "Extraordinary Stories",
     "director": "Mariano Llinás",
     "country": "Argentina",
     "year": 2008,
     "duration": 242,
     "genre": "Drama",
-    "original_title": "Historias extraordinarias"
+    "clase_titulo": "exacto",
+    "original_title": "Historias extraordinarias",
+    "sin_hints": "título y duración"
   },
   "el exilio de los músicos": {
     "url": "https://letterboxd.com/film/el-exilio-de-los-musicos/",
@@ -43812,8 +43814,8 @@
     "original_title": "大人の見る繪本 生れてはみたけれど"
   },
   "historia de un vecindario|1947": {
-    "url": "",
-    "title_en": "Historia de un vecindario",
+    "url": "https://letterboxd.com/film/record-of-a-tenement-gentleman/",
+    "title_en": "Record of a Tenement Gentleman",
     "director": "Yasujirō Ozu",
     "country": "Japan",
     "year": 1947,
@@ -45197,7 +45199,7 @@
   "intocable": {
     "url": "",
     "title_en": "INTOCABLE",
-    "director": "Éric Toledano, Olivier Nakache",
+    "director": "Olivier Nakache, Éric Toledano",
     "country": "France",
     "year": 2011,
     "duration": 113,
@@ -45927,5 +45929,29 @@
     "genre": "Drama, Crimen",
     "title_es": "El padrino II",
     "original_title": "The Godfather Part II"
+  },
+  "la flor - parte 1": {
+    "url": "",
+    "title_en": "LA FLOR - PARTE 1",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la flor - parte 2": {
+    "url": "",
+    "title_en": "LA FLOR - PARTE 2",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
+  },
+  "la flor - parte 3": {
+    "url": "",
+    "title_en": "LA FLOR - PARTE 3",
+    "director": "",
+    "country": "",
+    "year": null,
+    "duration": null
   }
 }
