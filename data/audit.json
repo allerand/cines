@@ -1,18 +1,18 @@
 {
- "fecha": "2026-12-28",
- "generado": "2026-12-28T22:53:55",
- "veredicto": "🔴 Hay 20 cosas para mirar, 5 nuevas",
- "contexto": "Datos de hace 10 h. Buenos Aires: 27 salas y 1.254 funciones. Madrid: 13 salas y 709 funciones.",
+ "fecha": "2026-12-29",
+ "generado": "2026-12-29T03:08:28",
+ "veredicto": "🔴 Hay 19 cosas para mirar, 5 nuevas",
+ "contexto": "Datos de hace 14 h. Buenos Aires: 24 salas y 939 funciones. Madrid: 13 salas y 585 funciones.",
  "hallazgos": [
   {
-   "id": "fuentes/ba/rancio/Cinépolis Houssay",
-   "sev": "ERROR",
+   "id": "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora",
+   "sev": "AVISO",
    "agente": "fuentes",
    "ciudad": "ba",
-   "cine": "Cinépolis Houssay",
-   "regla": "rancio",
-   "msg": "sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está publicando data vieja.",
-   "desde": "2026-12-18",
+   "cine": "Cinema Club Lomas de Zamora",
+   "regla": "scraper-avisa",
+   "msg": "**Cinema Club Lomas de Zamora** publica 5 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper no conoce: sin lugar.",
+   "desde": "2026-11-26",
    "nuevo": false,
    "ejemplos": []
   },
@@ -23,19 +23,7 @@
    "ciudad": "ba",
    "cine": "Cinema Club Recoleta",
    "regla": "scraper-avisa",
-   "msg": "**Cinema Club Recoleta** publica 6 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper no conoce: sin lugar.",
-   "desde": "2026-11-26",
-   "nuevo": false,
-   "ejemplos": []
-  },
-  {
-   "id": "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora",
-   "sev": "AVISO",
-   "agente": "fuentes",
-   "ciudad": "ba",
-   "cine": "Cinema Club Lomas de Zamora",
-   "regla": "scraper-avisa",
-   "msg": "**Cinema Club Lomas de Zamora** publica 5 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper no conoce: sin lugar.",
+   "msg": "**Cinema Club Recoleta** publica 4 funciones, pero su scraper avisa: hay funciones en un lugar que el scraper no conoce: sin lugar.",
    "desde": "2026-11-26",
    "nuevo": false,
    "ejemplos": []
@@ -71,7 +59,7 @@
    "ciudad": "ba",
    "cine": "Bellas Artes",
    "regla": "sin-funciones",
-   "msg": "lleva 30 días sin ninguna función (traía ~3 por día), y su scraper avisa: la agenda del museo no contestó (HTTP 403).",
+   "msg": "lleva 31 días sin ninguna función (traía ~3 por día), y su scraper avisa: la agenda del museo no contestó (HTTP 403).",
    "desde": "2026-11-29",
    "nuevo": false,
    "ejemplos": []
@@ -85,7 +73,7 @@
    "regla": "sin-funciones",
    "msg": "**Biblioteca Nacional** lleva 13 días sin ninguna función (traía ~1 por día) y su sonda tampoco ve nada publicado. Si el cine sigue programando, cambió dónde publica: hay que mirar la sonda y el scraper.",
    "desde": "2026-12-22",
-   "nuevo": true,
+   "nuevo": false,
    "ejemplos": []
   },
   {
@@ -95,7 +83,7 @@
    "ciudad": "ba",
    "cine": "Biblioteca del Congreso",
    "regla": "sin-funciones",
-   "msg": "lleva 18 días sin ninguna función (traía ~2 por día), pero la fuente publica 1 ítems en la listing. El scraper se rompió.",
+   "msg": "lleva 19 días sin ninguna función (traía ~2 por día), pero la fuente publica 1 ítems en la listing. El scraper se rompió.",
    "desde": "2026-12-11",
    "nuevo": false,
    "ejemplos": []
@@ -107,7 +95,7 @@
    "ciudad": "ba",
    "cine": "CCK",
    "regla": "sin-funciones",
-   "msg": "lleva 15 días sin ninguna función (traía ~4 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No es el parser: es acceso al sitio. Revisá que el proxy de scraping siga vivo.",
+   "msg": "lleva 16 días sin ninguna función (traía ~4 por día), y la fuente tampoco nos deja sondearla (HTTP 403). No es el parser: es acceso al sitio. Revisá que el proxy de scraping siga vivo.",
    "desde": "2026-12-14",
    "nuevo": false,
    "ejemplos": []
@@ -126,24 +114,24 @@
   },
   {
    "id": "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura",
-   "sev": "ERROR",
+   "sev": "AVISO",
    "agente": "fuentes",
    "ciudad": "ba",
    "cine": "Casa de la Lectura y la Escritura",
    "regla": "sin-funciones",
-   "msg": "lleva 18 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
+   "msg": "**Casa de la Lectura y la Escritura** lleva 19 días sin ninguna función (traía ~2 por día) y su sonda tampoco ve nada publicado. Si el cine sigue programando, cambió dónde publica: hay que mirar la sonda y el scraper.",
    "desde": "2026-12-15",
    "nuevo": false,
    "ejemplos": []
   },
   {
    "id": "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo",
-   "sev": "AVISO",
+   "sev": "ERROR",
    "agente": "fuentes",
    "ciudad": "ba",
    "cine": "Centro Cultural 25 de Mayo",
    "regla": "sin-funciones",
-   "msg": "**Centro Cultural 25 de Mayo** lleva 9 días sin ninguna función (traía ~1 por día) y su sonda tampoco ve nada publicado. Si el cine sigue programando, cambió dónde publica: hay que mirar la sonda y el scraper.",
+   "msg": "lleva 9 días sin ninguna función (traía ~1 por día), pero la fuente publica 5 ítems en la listing. El scraper se rompió.",
    "desde": "2026-12-20",
    "nuevo": false,
    "ejemplos": []
@@ -179,7 +167,7 @@
    "ciudad": "ba",
    "cine": "Centro Cultural de la Cooperación",
    "regla": "sin-funciones",
-   "msg": "lleva 40 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
+   "msg": "lleva 41 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": []
@@ -193,6 +181,18 @@
    "regla": "sin-funciones",
    "msg": "lleva 7 días sin ninguna función (traía ~20 por día). Revisá su scraper.",
    "desde": "2026-12-23",
+   "nuevo": true,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/ba/sin-funciones/Cineclub Farus",
+   "sev": "ERROR",
+   "agente": "fuentes",
+   "ciudad": "ba",
+   "cine": "Cineclub Farus",
+   "regla": "sin-funciones",
+   "msg": "lleva 5 días sin ninguna función (traía ~2 por día), pero la fuente publica 2 eventos por venir en Central Ticket. El scraper se rompió.",
+   "desde": "2026-12-29",
    "nuevo": true,
    "ejemplos": []
   },
@@ -215,7 +215,7 @@
    "ciudad": "ba",
    "cine": "Filo Cine",
    "regla": "sin-funciones",
-   "msg": "lleva 17 días sin ninguna función (traía ~5 por día). Revisá su scraper.",
+   "msg": "lleva 18 días sin ninguna función (traía ~5 por día). Revisá su scraper.",
    "desde": "2026-12-12",
    "nuevo": false,
    "ejemplos": []
@@ -275,7 +275,7 @@
    "ciudad": "ba",
    "cine": "Sala Lugones",
    "regla": "sin-funciones",
-   "msg": "lleva 15 días sin ninguna función (traía ~36 por día). Revisá su scraper.",
+   "msg": "lleva 16 días sin ninguna función (traía ~36 por día). Revisá su scraper.",
    "desde": "2026-12-14",
    "nuevo": false,
    "ejemplos": []
@@ -416,9 +416,33 @@
    "ciudad": "madrid",
    "cine": "Cines Ideal",
    "regla": "de-cache",
-   "msg": "publica 137 funciones pero su fuente no contesta hace 8 días: yelmocines.es no devolvió la cartelera (¿Cloudflare?). Lo que se ve es lo último bueno, y se vacía solo a medida que pasan las fechas.",
+   "msg": "publica 126 funciones pero su fuente no contesta hace 8 días: yelmocines.es no devolvió la cartelera (¿Cloudflare?). Lo que se ve es lo último bueno, y se vacía solo a medida que pasan las fechas.",
    "desde": "2026-11-16",
    "nuevo": false,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/madrid/floja/Golem Madrid",
+   "sev": "AVISO",
+   "agente": "fuentes",
+   "ciudad": "madrid",
+   "cine": "Golem Madrid",
+   "regla": "floja",
+   "msg": "**Golem Madrid** está por debajo de lo habitual: 28 funciones de 7 películas, contra ~74 de siempre.",
+   "desde": "2026-12-02",
+   "nuevo": false,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/madrid/floja/Artistic Metropol",
+   "sev": "AVISO",
+   "agente": "fuentes",
+   "ciudad": "madrid",
+   "cine": "Artistic Metropol",
+   "regla": "floja",
+   "msg": "**Artistic Metropol** está por debajo de lo habitual: 11 funciones de 9 películas, contra ~31 de siempre.",
+   "desde": "2026-12-29",
+   "nuevo": true,
    "ejemplos": []
   },
   {
@@ -440,8 +464,20 @@
    "ciudad": "madrid",
    "cine": "Museo Reina Sofía",
    "regla": "sin-funciones",
-   "msg": "lleva 16 días sin ninguna función (traía ~4 por día). Revisá su scraper.",
+   "msg": "lleva 17 días sin ninguna función (traía ~4 por día). Revisá su scraper.",
    "desde": "2026-12-13",
+   "nuevo": false,
+   "ejemplos": []
+  },
+  {
+   "id": "fuentes/madrid/horizonte/-",
+   "sev": "AVISO",
+   "agente": "fuentes",
+   "ciudad": "madrid",
+   "cine": "",
+   "regla": "horizonte",
+   "msg": "Se quedan sin programación entre hoy y mañana: Sala Equis (hasta el 30/12; suele tener ~16 días por delante). Si su web ya publicó lo que sigue, el scraper no lo está viendo.",
+   "desde": "2026-12-02",
    "nuevo": false,
    "ejemplos": []
   },
@@ -540,17 +576,17 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "dos-titulos-en-el-mismo-horario",
-   "msg": "Dos títulos en el mismo horario: Cines Princesa ×51, Golem Madrid ×18, Renoir Retiro ×11, Renoir Plaza de España ×7, Embajadores Glorieta ×4, Cineteca Madrid ×3, Embajadores Ercilla ×3, Artistic Metropol ×1, Cine Doré ×1. Ejemplo (Cines Princesa): 2026-12-28 15:45: 'Club Kid' vs 'Puedes verlo todo'",
+   "msg": "Dos títulos en el mismo horario: Cines Princesa ×37, Golem Madrid ×12, Renoir Retiro ×8, Renoir Plaza de España ×5, Cineteca Madrid ×3, Embajadores Glorieta ×3, Embajadores Ercilla ×2, Artistic Metropol ×1, Cine Doré ×1. Ejemplo (Cines Princesa): 2026-12-29 15:45: 'Club Kid' vs 'Puedes verlo todo'",
    "desde": "2026-11-16",
    "nuevo": false,
    "ejemplos": [
-    "Cines Princesa: 2026-12-28 15:45: 'Club Kid' vs 'Puedes verlo todo'",
-    "Golem Madrid: 2026-12-28 16:10: 'Sucederá esta noche' vs 'La bola negra'",
-    "Renoir Retiro: 2026-12-28 15:45: 'Dune: Parte tres' vs 'Wild Horse Nine'",
-    "Renoir Plaza de España: 2026-12-28 15:50: 'El mal padre' vs 'Tierra de Mi Padre'",
-    "Embajadores Glorieta: 2026-12-28 16:00: 'Sucederá esta noche' vs 'Las maestras de la República'",
+    "Cines Princesa: 2026-12-29 15:45: 'Club Kid' vs 'Puedes verlo todo'",
+    "Golem Madrid: 2026-12-29 16:10: 'Sucederá esta noche' vs 'La bola negra'",
+    "Renoir Retiro: 2026-12-29 15:45: 'Dune: Parte tres' vs 'Wild Horse Nine'",
+    "Renoir Plaza de España: 2026-12-29 15:50: 'El mal padre' vs 'Tierra de Mi Padre'",
     "Cineteca Madrid: 2027-01-10 19:00: 'Aquel último tiburón' vs '¡Tintorera!'",
-    "Embajadores Ercilla: 2026-12-28 16:00: 'Desmadre en la granja' vs 'Tierra de Mi Padre'",
+    "Embajadores Glorieta: 2026-12-30 22:35: 'Club Kid' vs 'Close'",
+    "Embajadores Ercilla: 2026-12-29 16:00: 'Jumanji: Mundo abierto' vs 'Tierra de Mi Padre'",
     "Artistic Metropol: 2026-12-30 16:00: 'Tierra de Mi Padre' vs 'El mal padre'",
     "Cine Doré: 2027-01-26 20:30: 'Bloqueo' vs 'Así es Spinal Tap'"
    ]
@@ -562,7 +598,7 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "sin-director",
-   "msg": "27 funciones sin director: Cines Callao (27/37).",
+   "msg": "27 funciones sin director: Cines Callao (27/34).",
    "desde": "2026-12-21",
    "nuevo": false,
    "ejemplos": []
@@ -574,7 +610,7 @@
    "ciudad": "madrid",
    "cine": "",
    "regla": "sin-letterboxd",
-   "msg": "27 funciones sin link de Letterboxd: Cines Callao (27/37).",
+   "msg": "27 funciones sin link de Letterboxd: Cines Callao (27/34).",
    "desde": "2026-12-21",
    "nuevo": false,
    "ejemplos": []
@@ -627,7 +663,7 @@
    "regla": "registro-incompleto",
    "msg": "**Caligari Autores**: en el registro le falta las fechas",
    "desde": "2026-12-22",
-   "nuevo": true,
+   "nuevo": false,
    "ejemplos": []
   },
   {
@@ -641,24 +677,9 @@
    "desde": "2026-12-18",
    "nuevo": false,
    "ejemplos": []
-  },
-  {
-   "id": "festivales/-/web-cambio/Caligari Autores",
-   "sev": "ERROR",
-   "agente": "festivales",
-   "ciudad": "",
-   "cine": "Caligari Autores",
-   "regla": "web-cambio",
-   "msg": "su web cambió desde el 22/12: 34 líneas nuevas y 5 que ya no están. Lo nuevo: «Del 7 de enero al 3 de febrero · 19 hs»; «Jue 7 Ene Intriga internacional 1959 136 min»; «Vie 8 Ene La soga 1948 80 min». Revisar la grilla contra lo cargado: https://caligari.com.ar/autores/",
-   "desde": "2026-12-26",
-   "nuevo": true,
-   "ejemplos": []
   }
  ],
  "resueltos": [
-  "Cines Pixel: sólo 2 película(s) distinta(s) en 70 funciones. Una sala de cadena nunca tiene tan poco: se está… (estaba desde el 10/12)",
-  "Multiplex Belgrano: sólo 2 película(s) distinta(s) en 124 funciones. Una sala de cadena nunca tiene tan poco: se está… (estaba desde el 15/12)",
-  "Cine Gaumont: no tiene ninguna función (traía ~64 por día), y su scraper avisa: la API no contestó el 21/12. (estaba desde el 22/12)",
   "Multiplex Canning: publica 368 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es… (estaba desde el 3/12)",
   "Multiplex Lavalle: publica 395 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es… (estaba desde el 3/12)",
   "Multiplex Pilar: publica 471 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es… (estaba desde el 3/12)",
@@ -676,24 +697,26 @@
   "Sala Lúcida: tiene 1 función publicada pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo para… (estaba desde el 23/12)",
   "Embajadores Glorieta: el título trae el ciclo pegado adelante (9 casos). El scraper tiene que partirlo: el ciclo a su columna y… (estaba desde el 16/11)",
   "Sala Equis: publica 10 funciones pero no scrapeó ninguna en la última corrida: la home no carga: <urlopen error timed… (estaba desde el 20/12)",
-  "Cine York: tiene 3 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo… (estaba desde el 23/12)"
+  "Cine York: tiene 3 funciones publicadas pero ninguna para hoy ni para mañana, y las últimas 4 semanas siempre tuvo… (estaba desde el 23/12)",
+  "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 8 funciones. Una sala de cadena nunca tiene tan poco: se está publicando… (estaba desde el 18/12)"
  ],
  "cambios": [
-  "**Multiplex Pilar** desapareció: 63 → 0 funciones.",
-  "**Multiplex Canning** desapareció: 57 → 0 funciones.",
-  "**Multiplex Lavalle** desapareció: 51 → 0 funciones.",
-  "**Cine Lorca** desapareció: 8 → 0 funciones.",
+  "**Multiplex Pilar** desapareció: 42 → 0 funciones.",
+  "**Cinépolis Recoleta** desapareció: 39 → 0 funciones.",
+  "**Multiplex Canning** desapareció: 38 → 0 funciones.",
+  "**Multiplex Lavalle** desapareció: 34 → 0 funciones.",
+  "**Showcase Belgrano** desapareció: 31 → 0 funciones.",
+  "**Cinépolis Houssay** desapareció: 15 → 0 funciones.",
+  "**CEA** desapareció: 2 → 0 funciones.",
   "**Centro Cultural Recoleta** desapareció: 2 → 0 funciones.",
-  "**Cineclub Farus** desapareció: 2 → 0 funciones.",
-  "**Multiplex Belgrano** bajó bastante: 42 → 4 funciones.",
-  "**Cine Gaumont** subió bastante: 14 → 65 funciones.",
-  "**Cines Ideal** (Madrid) bajó bastante: 289 → 137 funciones.",
+  "…y 6 cines más con cambios de tamaño parecido (corré `python3 scripts/audit.py` para verlos).",
+  "**Renoir Retiro** (Madrid) bajó bastante: 96 → 38 funciones.",
   "**Sala Equis** (Madrid) bajó bastante: 16 → 4 funciones.",
   "**Cine Doré** (Madrid) subió bastante: 15 → 68 funciones."
  ],
  "festivales": [
-  "**Caligari Autores** (30 dic al 31 ene, empieza en 2 días): 30 funciones por delante en 2 salas. Tiene 2 cosas para mirar.",
-  "**MADO** (14 al 24 ene, empieza en 17 días): 64 funciones por delante en 8 salas. Tiene 2 cosas para mirar.",
+  "**Caligari Autores** (30 dic al 31 ene, empieza mañana): 30 funciones por delante en 2 salas. Tiene 1 cosa para mirar.",
+  "**MADO** (14 al 24 ene, empieza en 16 días): 64 funciones por delante en 8 salas. Tiene 2 cosas para mirar.",
   "En el radar y sin cargar: **Festival Lumière en Buenos Aires** (suele ser en febrero)."
  ],
  "partes": {
@@ -701,7 +724,7 @@
    "reviso": [
     "2 carteleras",
     "las stories de 7 días",
-    "99 corridas de 5 workflows en la semana"
+    "93 corridas de 5 workflows en la semana"
    ],
    "caido": ""
   },
@@ -714,8 +737,8 @@
   },
   "categorias": {
    "reviso": [
-    "1.254 funciones de Buenos Aires contra 25 reglas",
-    "709 funciones de Madrid contra 25 reglas",
+    "939 funciones de Buenos Aires contra 25 reglas",
+    "585 funciones de Madrid contra 25 reglas",
     "el padrón de index.html (59 salas)"
    ],
    "caido": ""
@@ -728,8 +751,8 @@
   },
   "fichas": {
    "reviso": [
-    "1.254 funciones de Buenos Aires",
-    "709 funciones de Madrid"
+    "939 funciones de Buenos Aires",
+    "585 funciones de Madrid"
    ],
    "caido": ""
   }
@@ -738,10 +761,10 @@
   "ba": [
    {
     "sala": "Cine Gaumont",
-    "funciones": 65,
-    "titulos": 33,
+    "funciones": 51,
+    "titulos": 30,
     "hasta": "2027-01-31",
-    "hace_7_dias": 14,
+    "hace_7_dias": 47,
     "scrapeadas": 40,
     "publicadas": 65,
     "a_mano": 0,
@@ -753,7 +776,7 @@
    },
    {
     "sala": "Cacodelphia",
-    "funciones": 49,
+    "funciones": 43,
     "titulos": 14,
     "hasta": "2027-01-30",
     "hace_7_dias": 43,
@@ -782,26 +805,11 @@
     "cuatro_semanas": "▆▇▂▇▆▆▅▅▅▅▅▅▄▄▄███▇▇▆▆▆▆▆▆▆▅"
    },
    {
-    "sala": "Cine Cosmos",
-    "funciones": 24,
-    "titulos": 8,
-    "hasta": "2026-12-30",
-    "hace_7_dias": 24,
-    "scrapeadas": 24,
-    "publicadas": 24,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "▃▂▇▆▅▄▄▃▂█▇▆▅▄▃▂█▇▆▅▄▃▂▆▆▆▅▄"
-   },
-   {
     "sala": "Centro Cultural Borges",
     "funciones": 23,
     "titulos": 15,
     "hasta": "2027-02-19",
-    "hace_7_dias": 15,
+    "hace_7_dias": 22,
     "scrapeadas": 23,
     "publicadas": 23,
     "a_mano": 0,
@@ -825,6 +833,21 @@
     "motivo": "",
     "ultima_vez_con_funciones": "2026-12-28",
     "cuatro_semanas": "█████▅_________█████████████"
+   },
+   {
+    "sala": "Cine Cosmos",
+    "funciones": 16,
+    "titulos": 8,
+    "hasta": "2026-12-30",
+    "hace_7_dias": 16,
+    "scrapeadas": 24,
+    "publicadas": 24,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-12-28",
+    "cuatro_semanas": "▃▂▇▆▅▄▄▃▂█▇▆▅▄▃▂█▇▆▅▄▃▂▆▆▆▅▄"
    },
    {
     "sala": "Cine Helios",
@@ -857,21 +880,6 @@
     "cuatro_semanas": "▄▃▃▃▃▃▃▃___▅▅▅▅▅▅▅▅▅▅▅▃▃████"
    },
    {
-    "sala": "Cinema Club Recoleta",
-    "funciones": 6,
-    "titulos": 6,
-    "hasta": "2027-01-03",
-    "hace_7_dias": 10,
-    "scrapeadas": 6,
-    "publicadas": 6,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "hay funciones en un lugar que el scraper no conoce: sin lugar",
-    "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "▃▃▃▅▇▇▇▅▅▃▅▅▅▅▃▃█████▇▇▅▅▅▅▅"
-   },
-   {
     "sala": "Cinema Club Lomas de Zamora",
     "funciones": 5,
     "titulos": 4,
@@ -885,6 +893,21 @@
     "motivo": "hay funciones en un lugar que el scraper no conoce: sin lugar",
     "ultima_vez_con_funciones": "2026-12-28",
     "cuatro_semanas": "▅▅▄▇▇▇▆▆▄▂▄▄▄▃▃▄█▇▆▆▅▅▆▅▅▅▅▄"
+   },
+   {
+    "sala": "Cinema Club Recoleta",
+    "funciones": 4,
+    "titulos": 4,
+    "hasta": "2027-01-03",
+    "hace_7_dias": 8,
+    "scrapeadas": 6,
+    "publicadas": 6,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "hay funciones en un lugar que el scraper no conoce: sin lugar",
+    "ultima_vez_con_funciones": "2026-12-28",
+    "cuatro_semanas": "▃▃▃▅▇▇▇▅▅▃▅▅▅▅▃▃█████▇▇▅▅▅▅▅"
    },
    {
     "sala": "Arthaus",
@@ -1101,7 +1124,7 @@
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 0,
+    "hace_7_dias": 2,
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
@@ -1221,7 +1244,7 @@
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 8,
+    "hace_7_dias": 0,
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
@@ -1443,10 +1466,10 @@
    },
    {
     "sala": "Hoyts Dot",
-    "funciones": 219,
+    "funciones": 178,
     "titulos": 7,
     "hasta": "2027-01-06",
-    "hace_7_dias": 319,
+    "hace_7_dias": 293,
     "scrapeadas": 219,
     "publicadas": 219,
     "a_mano": 0,
@@ -1458,10 +1481,10 @@
    },
    {
     "sala": "Hoyts Abasto",
-    "funciones": 209,
+    "funciones": 164,
     "titulos": 7,
     "hasta": "2027-01-06",
-    "hace_7_dias": 397,
+    "hace_7_dias": 324,
     "scrapeadas": 209,
     "publicadas": 209,
     "a_mano": 0,
@@ -1473,10 +1496,10 @@
    },
    {
     "sala": "Cinemark Palermo",
-    "funciones": 174,
+    "funciones": 133,
     "titulos": 7,
     "hasta": "2027-01-06",
-    "hace_7_dias": 275,
+    "hace_7_dias": 413,
     "scrapeadas": 174,
     "publicadas": 174,
     "a_mano": 0,
@@ -1488,10 +1511,10 @@
    },
    {
     "sala": "Cinemark Puerto Madero",
-    "funciones": 142,
+    "funciones": 111,
     "titulos": 7,
     "hasta": "2027-01-06",
-    "hace_7_dias": 249,
+    "hace_7_dias": 333,
     "scrapeadas": 142,
     "publicadas": 142,
     "a_mano": 0,
@@ -1503,10 +1526,10 @@
    },
    {
     "sala": "Cinemark Caballito",
-    "funciones": 120,
+    "funciones": 96,
     "titulos": 5,
     "hasta": "2027-01-06",
-    "hace_7_dias": 205,
+    "hace_7_dias": 259,
     "scrapeadas": 120,
     "publicadas": 120,
     "a_mano": 0,
@@ -1517,26 +1540,11 @@
     "cuatro_semanas": "█▇███▇▇▆█▇██▇▇▇▆▆▆▅▅▄▅▅▄▄▄▃▃"
    },
    {
-    "sala": "Cinépolis Recoleta",
-    "funciones": 45,
-    "titulos": 7,
-    "hasta": "2026-12-28",
-    "hace_7_dias": 45,
-    "scrapeadas": 40,
-    "publicadas": 45,
-    "a_mano": 0,
-    "fuente_viva": "6 de 6 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "▆██▇█████▆▅▅▅▅▅▃▂█▇▇█▇▇▇_▄▇█"
-   },
-   {
     "sala": "Cines Pixel",
-    "funciones": 36,
+    "funciones": 24,
     "titulos": 4,
     "hasta": "2026-12-30",
-    "hace_7_dias": 33,
+    "hace_7_dias": 76,
     "scrapeadas": 36,
     "publicadas": 36,
     "a_mano": 0,
@@ -1547,25 +1555,25 @@
     "cuatro_semanas": "▇▆▆▅▅▄▃▂▂█▇▇▆▅▅▄▄▄▃▃▂▄▄▄▄▄▃▃"
    },
    {
-    "sala": "Showcase Belgrano",
-    "funciones": 31,
-    "titulos": 6,
-    "hasta": "2026-12-28",
-    "hace_7_dias": 31,
-    "scrapeadas": 31,
-    "publicadas": 31,
+    "sala": "Multiplex Belgrano",
+    "funciones": 4,
+    "titulos": 4,
+    "hasta": "2027-01-26",
+    "hace_7_dias": 32,
+    "scrapeadas": 0,
+    "publicadas": 4,
     "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
+    "fuente_viva": "0 de 7 días",
+    "dias_sin_contestar": 27,
     "motivo": "",
     "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "▇▇▇▇▇▇▇▇▇██▇██▇▇▇▆▆▆▆▆▆▆▁▅▆▆"
+    "cuatro_semanas": "█▇▇▆▆▅▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁"
    },
    {
     "sala": "Cinépolis Houssay",
-    "funciones": 15,
-    "titulos": 2,
-    "hasta": "2026-12-28",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
     "hace_7_dias": 15,
     "scrapeadas": 15,
     "publicadas": 15,
@@ -1577,26 +1585,26 @@
     "cuatro_semanas": "▅████████▇█▇██▆▆▃▇▇▇▇▇▇▇_▄▇▇"
    },
    {
-    "sala": "Multiplex Belgrano",
-    "funciones": 4,
-    "titulos": 4,
-    "hasta": "2027-01-26",
-    "hace_7_dias": 42,
-    "scrapeadas": 0,
-    "publicadas": 4,
+    "sala": "Cinépolis Recoleta",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 39,
+    "scrapeadas": 40,
+    "publicadas": 45,
     "a_mano": 0,
-    "fuente_viva": "0 de 7 días",
-    "dias_sin_contestar": 27,
+    "fuente_viva": "6 de 6 días",
+    "dias_sin_contestar": 0,
     "motivo": "",
     "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "█▇▇▆▆▅▄▄▃▃▃▃▃▃▃▂▂▂▂▂▂▁▁▁▁▁▁▁"
+    "cuatro_semanas": "▆██▇█████▆▅▅▅▅▅▃▂█▇▇█▇▇▇_▄▇█"
    },
    {
     "sala": "Multiplex Canning",
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 57,
+    "hace_7_dias": 38,
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
@@ -1611,7 +1619,7 @@
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 51,
+    "hace_7_dias": 34,
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
@@ -1626,7 +1634,7 @@
     "funciones": 0,
     "titulos": 0,
     "hasta": "",
-    "hace_7_dias": 63,
+    "hace_7_dias": 42,
     "scrapeadas": null,
     "publicadas": null,
     "a_mano": 0,
@@ -1635,15 +1643,30 @@
     "motivo": "",
     "ultima_vez_con_funciones": "2026-12-23",
     "cuatro_semanas": "█▇▇▆▆▅▅▄▄▃▃▃▃▃▃▃▃▃▂▂▂▂▁_____"
+   },
+   {
+    "sala": "Showcase Belgrano",
+    "funciones": 0,
+    "titulos": 0,
+    "hasta": "",
+    "hace_7_dias": 31,
+    "scrapeadas": 31,
+    "publicadas": 31,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-12-28",
+    "cuatro_semanas": "▇▇▇▇▇▇▇▇▇██▇██▇▇▇▆▆▆▆▆▆▆▁▅▆▆"
    }
   ],
   "madrid": [
    {
     "sala": "Cines Ideal",
-    "funciones": 137,
+    "funciones": 126,
     "titulos": 11,
     "hasta": "2027-02-16",
-    "hace_7_dias": 289,
+    "hace_7_dias": 252,
     "scrapeadas": 0,
     "publicadas": 137,
     "a_mano": 0,
@@ -1655,10 +1678,10 @@
    },
    {
     "sala": "Cines Princesa",
-    "funciones": 120,
+    "funciones": 85,
     "titulos": 13,
     "hasta": "2026-12-31",
-    "hace_7_dias": 133,
+    "hace_7_dias": 95,
     "scrapeadas": 120,
     "publicadas": 120,
     "a_mano": 0,
@@ -1667,21 +1690,6 @@
     "motivo": "",
     "ultima_vez_con_funciones": "2026-12-28",
     "cuatro_semanas": "█▇▇▇▆▅▄▆▇▇▆▅▅▄▇▇▇▆▆▅▄▃▆▆▆▅▄▄"
-   },
-   {
-    "sala": "Renoir Plaza de España",
-    "funciones": 70,
-    "titulos": 7,
-    "hasta": "2026-12-31",
-    "hace_7_dias": 70,
-    "scrapeadas": 70,
-    "publicadas": 70,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "█▇▇▇▆▅▅▄▇▇▇▆▅▄▄▇▇▇▆▅▄▃▆▆▆▆▅▄"
    },
    {
     "sala": "Cine Doré",
@@ -1703,7 +1711,7 @@
     "funciones": 54,
     "titulos": 48,
     "hasta": "2027-01-31",
-    "hace_7_dias": 47,
+    "hace_7_dias": 61,
     "scrapeadas": 54,
     "publicadas": 54,
     "a_mano": 0,
@@ -1714,11 +1722,26 @@
     "cuatro_semanas": "████▇▇▇▇▇▇▇▆▅▄▇▆▆▆▆▆▆▇▇▇▇▇▆▆"
    },
    {
+    "sala": "Renoir Plaza de España",
+    "funciones": 50,
+    "titulos": 7,
+    "hasta": "2026-12-31",
+    "hace_7_dias": 50,
+    "scrapeadas": 70,
+    "publicadas": 70,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-12-28",
+    "cuatro_semanas": "█▇▇▇▆▅▅▄▇▇▇▆▅▄▄▇▇▇▆▅▄▃▆▆▆▆▅▄"
+   },
+   {
     "sala": "Embajadores Glorieta",
-    "funciones": 53,
-    "titulos": 26,
+    "funciones": 42,
+    "titulos": 25,
     "hasta": "2027-02-28",
-    "hace_7_dias": 53,
+    "hace_7_dias": 43,
     "scrapeadas": 53,
     "publicadas": 53,
     "a_mano": 0,
@@ -1730,10 +1753,10 @@
    },
    {
     "sala": "Renoir Retiro",
-    "funciones": 53,
+    "funciones": 38,
     "titulos": 7,
     "hasta": "2026-12-31",
-    "hace_7_dias": 56,
+    "hace_7_dias": 96,
     "scrapeadas": 53,
     "publicadas": 53,
     "a_mano": 0,
@@ -1744,11 +1767,26 @@
     "cuatro_semanas": "█▇▇▇▆▆▅▄▇▇▇▆▆▅▄▇▇▇▆▅▄▆▆▆▆▆▅▄"
    },
    {
+    "sala": "Cines Callao",
+    "funciones": 34,
+    "titulos": 2,
+    "hasta": "2027-01-31",
+    "hace_7_dias": 44,
+    "scrapeadas": 37,
+    "publicadas": 37,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-12-28",
+    "cuatro_semanas": "▃▅▅▅▄▄▃▃▂██▇▆▆▅▅▅▇▆▅▇▇█▇▇▇▆▆"
+   },
+   {
     "sala": "Embajadores Ercilla",
-    "funciones": 44,
-    "titulos": 21,
+    "funciones": 33,
+    "titulos": 18,
     "hasta": "2027-01-12",
-    "hace_7_dias": 42,
+    "hace_7_dias": 35,
     "scrapeadas": 44,
     "publicadas": 44,
     "a_mano": 0,
@@ -1760,10 +1798,10 @@
    },
    {
     "sala": "Golem Madrid",
-    "funciones": 42,
+    "funciones": 28,
     "titulos": 7,
     "hasta": "2026-12-30",
-    "hace_7_dias": 49,
+    "hace_7_dias": 32,
     "scrapeadas": 42,
     "publicadas": 42,
     "a_mano": 0,
@@ -1772,36 +1810,6 @@
     "motivo": "",
     "ultima_vez_con_funciones": "2026-12-28",
     "cuatro_semanas": "▄███▇▆▅▄▃██▇▆▅▄██▇▆▅▄▃▆▆▆▅▄▃"
-   },
-   {
-    "sala": "Cines Callao",
-    "funciones": 37,
-    "titulos": 2,
-    "hasta": "2027-01-31",
-    "hace_7_dias": 50,
-    "scrapeadas": 37,
-    "publicadas": 37,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "▃▅▅▅▄▄▃▃▂██▇▆▆▅▅▅▇▆▅▇▇█▇▇▇▆▆"
-   },
-   {
-    "sala": "Artistic Metropol",
-    "funciones": 15,
-    "titulos": 10,
-    "hasta": "2027-01-02",
-    "hace_7_dias": 22,
-    "scrapeadas": 15,
-    "publicadas": 15,
-    "a_mano": 0,
-    "fuente_viva": "7 de 7 días",
-    "dias_sin_contestar": 0,
-    "motivo": "",
-    "ultima_vez_con_funciones": "2026-12-28",
-    "cuatro_semanas": "▅█▇▆▆▅▄▃▆▅▅▄▄▆▆▇▆▅▅▄▄▃▅▅▅▄▄▃"
    },
    {
     "sala": "Cine Estudio",
@@ -1817,6 +1825,21 @@
     "motivo": "",
     "ultima_vez_con_funciones": "2026-12-28",
     "cuatro_semanas": "▄▅▅▇█▇▇▆▆▇▆▅▅▄▄▄▅▆▆▅▄▄▄▄▄▄▄▃"
+   },
+   {
+    "sala": "Artistic Metropol",
+    "funciones": 11,
+    "titulos": 9,
+    "hasta": "2027-01-02",
+    "hace_7_dias": 14,
+    "scrapeadas": 15,
+    "publicadas": 15,
+    "a_mano": 0,
+    "fuente_viva": "7 de 7 días",
+    "dias_sin_contestar": 0,
+    "motivo": "",
+    "ultima_vez_con_funciones": "2026-12-28",
+    "cuatro_semanas": "▅█▇▆▆▅▄▃▆▅▅▄▄▆▆▇▆▅▅▄▄▃▅▅▅▄▄▃"
    },
    {
     "sala": "Sala Equis",
@@ -2072,6 +2095,12 @@
     "desde": "2026-12-23",
     "sev": "ERROR",
     "titulo": "Cine Lorca: lleva 2 días sin ninguna función (traía ~8 por día). Revisá su scraper.",
+    "efimero": false
+   },
+   "fuentes/ba/sin-funciones/Cineclub Farus": {
+    "desde": "2026-12-29",
+    "sev": "ERROR",
+    "titulo": "Cineclub Farus: lleva 5 días sin ninguna función (traía ~2 por día), pero la fuente publica 2 eventos por venir en Central…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Cineclub Turdera": {
@@ -2733,13 +2762,6 @@
     "titulo": "Cine Helios: lleva 14 días sin ninguna función, pero la fuente publica 1 ítems en la listing. El scraper se rompió.",
     "efimero": false,
     "cerrado": "2026-12-13"
-   },
-   "fuentes/ba/sin-funciones/Cineclub Farus": {
-    "desde": "2026-12-02",
-    "sev": "ERROR",
-    "titulo": "Cineclub Farus: lleva 4 días sin ninguna función (traía ~4 por día), pero la fuente publica 4 eventos por venir en Central…",
-    "efimero": false,
-    "cerrado": "2026-12-03"
    },
    "fuentes/ba/sin-funciones/Club Lucero": {
     "desde": "2026-11-28",
