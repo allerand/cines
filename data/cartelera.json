@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:55:10",
+  "updated": "2026-12-29T12:00:01",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 2,
@@ -24,8 +24,8 @@
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 23
+      "scrapeadas": 25,
+      "publicadas": 25
     },
     "Cine Cosmos": {
       "scrapeadas": 16,
@@ -22495,6 +22495,38 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-06",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-06",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
       "ciclo": ""
     },
     {

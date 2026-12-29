@@ -43837,8 +43837,8 @@
     "original_title": "クレヨンしんちゃん 嵐を呼ぶ モーレツ！オトナ帝国の逆襲"
   },
   "crepúsculo en tokio|1957": {
-    "url": "",
-    "title_en": "Crepúsculo en Tokio",
+    "url": "https://letterboxd.com/film/tokyo-twilight/",
+    "title_en": "Tokyo Twilight",
     "director": "Yasujirō Ozu",
     "country": "Japan",
     "year": 1957,
@@ -44407,7 +44407,7 @@
   "hay unos tipos abajo|1985": {
     "url": "",
     "title_en": "Hay unos tipos abajo",
-    "director": "Emilio Alfaro, Rafael Filippelli",
+    "director": "Rafael Filippelli, Emilio Alfaro",
     "country": "Argentina",
     "year": 1985,
     "duration": 89,
@@ -44741,10 +44741,13 @@
   "cobarde": {
     "url": "",
     "title_en": "Cobarde",
-    "director": "",
-    "country": "",
-    "year": null,
-    "duration": null
+    "director": "Lukas Dhont",
+    "country": "Belgium, France",
+    "year": 2026,
+    "duration": 127,
+    "genre": "Drama, Romance",
+    "title_es": "Cobarde",
+    "original_title": "Les Braves"
   },
   "club nipón-ninja scroll de yoshiaki kawajiri 1993": {
     "url": "",
@@ -46104,5 +46107,26 @@
     "title_es": "Sin perdón",
     "original_title": "Unforgiven",
     "sin_hints": "la más popular que se llama así"
+  },
+  "angry birds 3: la película": {
+    "url": "",
+    "title_en": "Angry Birds 3: La película",
+    "director": "John Rice",
+    "country": "Finland, Japan",
+    "year": 2026,
+    "duration": 98,
+    "genre": "Aventura, Animación",
+    "title_es": "Angry Birds 3: La Pelicula",
+    "original_title": "The Angry Birds Movie 3"
+  },
+  "nosferatu": {
+    "url": "",
+    "title_en": "Nosferatu",
+    "director": "Robert Eggers",
+    "country": "United States",
+    "year": 2024,
+    "duration": 133,
+    "genre": "Terror, Fantasía",
+    "original_title": "Nosferatu"
   }
 }
