@@ -1936,12 +1936,6 @@
     "titulo": "MADO: 13 programas sin lista de películas («Bajo dos banderas», «Taller de Cine Minero. Un cine a ras de…",
     "efimero": false
    },
-   "festivales/-/web-cambio/Caligari Autores": {
-    "desde": "2026-12-26",
-    "sev": "ERROR",
-    "titulo": "Caligari Autores: su web cambió desde el 22/12: 34 líneas nuevas y 5 que ya no están. Lo nuevo: «Del 7 de enero al 3 de…",
-    "efimero": true
-   },
    "fichas/ba/dos-titulos-en-el-mismo-horario/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -1996,12 +1990,6 @@
     "titulo": "Multiplex Belgrano: publica 466 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
     "efimero": false
    },
-   "fuentes/ba/rancio/Cinépolis Houssay": {
-    "desde": "2026-12-18",
-    "sev": "ERROR",
-    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 8 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
-    "efimero": false
-   },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
     "desde": "2026-11-26",
     "sev": "AVISO",
@@ -2052,14 +2040,14 @@
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: lleva 18 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
+    "sev": "AVISO",
+    "titulo": "Casa de la Lectura y la Escritura lleva 19 días sin ninguna función (traía ~2 por día) y su sonda tampoco…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
     "desde": "2026-12-20",
-    "sev": "AVISO",
-    "titulo": "Centro Cultural 25 de Mayo lleva 9 días sin ninguna función (traía ~1 por día) y su sonda tampoco ve nada…",
+    "sev": "ERROR",
+    "titulo": "Centro Cultural 25 de Mayo: lleva 9 días sin ninguna función (traía ~1 por día), pero la fuente publica 5 ítems en la listing. El…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural Munro": {
@@ -2140,10 +2128,28 @@
     "titulo": "Cines Ideal: publica 289 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
     "efimero": false
    },
+   "fuentes/madrid/floja/Artistic Metropol": {
+    "desde": "2026-12-29",
+    "sev": "AVISO",
+    "titulo": "Artistic Metropol está por debajo de lo habitual: 11 funciones de 9 películas, contra ~31 de siempre.",
+    "efimero": false
+   },
+   "fuentes/madrid/floja/Golem Madrid": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Golem Madrid está por debajo de lo habitual: 28 funciones de 7 películas, contra ~74 de siempre.",
+    "efimero": false
+   },
    "fuentes/madrid/floja/Sala Equis": {
     "desde": "2026-12-28",
     "sev": "AVISO",
     "titulo": "Sala Equis está por debajo de lo habitual: 4 funciones de 4 películas, contra ~16 de siempre.",
+    "efimero": false
+   },
+   "fuentes/madrid/horizonte/-": {
+    "desde": "2026-12-02",
+    "sev": "AVISO",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Sala Equis (hasta el 30/12; suele tener ~16 días por…",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
@@ -2342,6 +2348,13 @@
     "titulo": "Semana del Festival de Biarritz en Buenos Aires (6 funciones en Sala Lugones) aparece en la pestaña…",
     "efimero": false,
     "cerrado": "2026-12-08"
+   },
+   "festivales/-/web-cambio/Caligari Autores": {
+    "desde": "2026-12-26",
+    "sev": "ERROR",
+    "titulo": "Caligari Autores: su web cambió desde el 22/12: 34 líneas nuevas y 5 que ya no están. Lo nuevo: «Del 7 de enero al 3 de…",
+    "efimero": true,
+    "cerrado": "2026-12-29"
    },
    "festivales/-/web-no-abre/Caligari Autores": {
     "desde": "2026-12-24",
@@ -2637,6 +2650,13 @@
     "efimero": false,
     "cerrado": "2026-12-22"
    },
+   "fuentes/ba/rancio/Cinépolis Houssay": {
+    "desde": "2026-12-18",
+    "sev": "ERROR",
+    "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 8 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
+    "efimero": false,
+    "cerrado": "2026-12-29"
+   },
    "fuentes/ba/rancio/Multiplex Belgrano": {
     "desde": "2026-12-15",
     "sev": "ERROR",
@@ -2770,13 +2790,6 @@
     "efimero": false,
     "cerrado": "2026-12-27"
    },
-   "fuentes/madrid/floja/Artistic Metropol": {
-    "desde": "2026-12-09",
-    "sev": "AVISO",
-    "titulo": "Artistic Metropol está por debajo de lo habitual: 14 funciones de 8 películas, contra ~37 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-12-10"
-   },
    "fuentes/madrid/floja/Cine Doré": {
     "desde": "2026-12-05",
     "sev": "AVISO",
@@ -2812,13 +2825,6 @@
     "efimero": false,
     "cerrado": "2026-12-10"
    },
-   "fuentes/madrid/floja/Golem Madrid": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Golem Madrid está por debajo de lo habitual: 32 funciones de 9 películas, contra ~81 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-12-23"
-   },
    "fuentes/madrid/floja/Renoir Plaza de España": {
     "desde": "2026-12-09",
     "sev": "AVISO",
@@ -2839,13 +2845,6 @@
     "titulo": "Cines Ideal: su fuente contestó 1 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
     "efimero": false,
     "cerrado": "2026-12-21"
-   },
-   "fuentes/madrid/horizonte/-": {
-    "desde": "2026-12-02",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Golem Madrid (hasta el 23/12; suele tener ~5 días por…",
-    "efimero": false,
-    "cerrado": "2026-12-22"
    },
    "fuentes/madrid/sin-hoy/Cine Doré": {
     "desde": "2026-12-24",
