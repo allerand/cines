@@ -33280,8 +33280,7 @@
     "duration": 117,
     "genre": "Comedia, Crimen",
     "title_es": "Caballo salvaje nueve",
-    "original_title": "Wild Horse Nine",
-    "sin_hints": "título y duración"
+    "original_title": "Wild Horse Nine"
   },
   "como robar un banco": {
     "url": "https://letterboxd.com/film/how-to-rob-a-bank-2026/",
@@ -41467,7 +41466,9 @@
     "year": 2025,
     "duration": 81,
     "genre": "Drama, Romance",
-    "original_title": "Drunken Noodles"
+    "clase_titulo": "exacto",
+    "original_title": "Drunken Noodles",
+    "sin_hints": "título y duración"
   },
   "recen por mí": {
     "url": "https://letterboxd.com/film/pray-for-me-pope-francis-story/",
@@ -43999,13 +44000,13 @@
     "original_title": "Caro diario"
   },
   "sucederá esta noche": {
-    "url": "",
-    "title_en": "Sucederá esta noche",
+    "url": "https://letterboxd.com/film/it-will-happen-tonight/",
+    "title_en": "It Will Happen Tonight",
     "director": "Nanni Moretti",
     "country": "Italy, Spain",
     "year": 2026,
     "duration": 103,
-    "genre": "Drama, Romance",
+    "genre": "Romance, Drama",
     "title_es": "Sucederá esta noche",
     "original_title": "Succederà questa notte"
   },
@@ -44407,7 +44408,7 @@
   "hay unos tipos abajo|1985": {
     "url": "",
     "title_en": "Hay unos tipos abajo",
-    "director": "Rafael Filippelli, Emilio Alfaro",
+    "director": "Emilio Alfaro, Rafael Filippelli",
     "country": "Argentina",
     "year": 1985,
     "duration": 89,
@@ -46128,5 +46129,16 @@
     "duration": 133,
     "genre": "Terror, Fantasía",
     "original_title": "Nosferatu"
+  },
+  "licántropo": {
+    "url": "",
+    "title_en": "Licántropo",
+    "director": "Robert Eggers",
+    "country": "United Kingdom, United States",
+    "year": 2026,
+    "duration": 121,
+    "genre": "Terror",
+    "title_es": "Licantropo",
+    "original_title": "Werwulf"
   }
 }
