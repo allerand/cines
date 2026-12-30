@@ -2001,18 +2001,6 @@
     "titulo": "Dos títulos en el mismo horario: Golem Madrid ×20, Artistic Metropol ×10, Embajadores Ercilla ×9,…",
     "efimero": false
    },
-   "fichas/madrid/sin-director/-": {
-    "desde": "2026-12-21",
-    "sev": "AVISO",
-    "titulo": "31 funciones sin director: Cines Callao (31/50).",
-    "efimero": false
-   },
-   "fichas/madrid/sin-letterboxd/-": {
-    "desde": "2026-12-21",
-    "sev": "AVISO",
-    "titulo": "31 funciones sin link de Letterboxd: Cines Callao (31/50).",
-    "efimero": false
-   },
    "fichas/madrid/sin-ningun-dato/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2029,6 +2017,24 @@
     "desde": "2026-12-03",
     "sev": "ERROR",
     "titulo": "Multiplex Belgrano: publica 466 funciones pero no scrapeó ninguna en la última corrida: la fuente no contestó. Lo que se ve es…",
+    "efimero": false
+   },
+   "fuentes/ba/faltantes/Sala Lúcida": {
+    "desde": "2026-12-30",
+    "sev": "ERROR",
+    "titulo": "Sala Lúcida: la fuente publica 10 ítems en la listing y nosotros tenemos 1 película(s). Puede estar faltando programación.",
+    "efimero": false
+   },
+   "fuentes/ba/floja/Cine Cosmos": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Cine Cosmos está por debajo de lo habitual: 8 funciones de 8 películas, contra ~32 de siempre.",
+    "efimero": false
+   },
+   "fuentes/ba/horizonte/-": {
+    "desde": "2026-11-17",
+    "sev": "AVISO",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Amorina (hasta el 31/12; suele tener ~14 días por delante).…",
     "efimero": false
    },
    "fuentes/ba/rancio/Cinépolis Houssay": {
@@ -2081,20 +2087,20 @@
    },
    "fuentes/ba/sin-funciones/CEA": {
     "desde": "2026-12-14",
-    "sev": "AVISO",
-    "titulo": "CEA lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no haya…",
+    "sev": "ERROR",
+    "titulo": "CEA: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
-    "sev": "ERROR",
-    "titulo": "Casa de la Lectura y la Escritura: lleva 19 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
+    "sev": "AVISO",
+    "titulo": "Casa de la Lectura y la Escritura lleva 20 días sin ninguna función (traía ~2 por día) y su sonda tampoco…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
     "desde": "2026-12-20",
-    "sev": "AVISO",
-    "titulo": "Centro Cultural 25 de Mayo lleva 10 días sin ninguna función (traía ~1 por día) y su sonda tampoco ve nada…",
+    "sev": "ERROR",
+    "titulo": "Centro Cultural 25 de Mayo: lleva 11 días sin ninguna función (traía ~1 por día), pero la fuente publica 5 ítems en la listing. El…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural Munro": {
@@ -2105,8 +2111,8 @@
    },
    "fuentes/ba/sin-funciones/Centro Cultural Recoleta": {
     "desde": "2026-12-28",
-    "sev": "AVISO",
-    "titulo": "Centro Cultural Recoleta lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero…",
+    "sev": "ERROR",
+    "titulo": "Centro Cultural Recoleta: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural de la Cooperación": {
@@ -2173,12 +2179,6 @@
     "desde": "2026-11-16",
     "sev": "ERROR",
     "titulo": "Cines Ideal: publica 289 funciones pero no scrapeó ninguna en la última corrida: yelmocines.es no devolvió la cartelera…",
-    "efimero": false
-   },
-   "fuentes/madrid/floja/Artistic Metropol": {
-    "desde": "2026-12-29",
-    "sev": "AVISO",
-    "titulo": "Artistic Metropol está por debajo de lo habitual: 11 funciones de 9 películas, contra ~31 de siempre.",
     "efimero": false
    },
    "fuentes/madrid/sin-funciones/Museo Reina Sofía": {
@@ -2280,13 +2280,6 @@
     "efimero": false,
     "cerrado": "2026-12-08"
    },
-   "categorias/ba/titulo-parece-ciclo/Cine Gaumont": {
-    "desde": "2026-11-20",
-    "sev": "ERROR",
-    "titulo": "Cine Gaumont: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso, 7…",
-    "efimero": false,
-    "cerrado": "2026-12-01"
-   },
    "categorias/ba/titulo-parece-ciclo/Filo Cine": {
     "desde": "2026-11-26",
     "sev": "ERROR",
@@ -2350,26 +2343,12 @@
     "efimero": false,
     "cerrado": "2026-12-14"
    },
-   "festivales/-/sin-lista/Infinito Super 8": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Infinito Super 8: 8 programas sin lista de películas («Rescates: sesión 1», «Competencia Internacional»,…",
-    "efimero": false,
-    "cerrado": "2026-12-01"
-   },
    "festivales/-/suelto/Festival Caligari": {
     "desde": "2026-12-10",
     "sev": "AVISO",
     "titulo": "Festival Caligari (1 funciones en Cine Gaumont) aparece en la pestaña Festivales con el nombre del ciclo,…",
     "efimero": false,
     "cerrado": "2026-12-21"
-   },
-   "festivales/-/suelto/Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires": {
-    "desde": "2026-11-24",
-    "sev": "AVISO",
-    "titulo": "Festival Internacional de Cine de Arquitectura y Diseño de Buenos Aires (2 funciones en Sala Lúcida)…",
-    "efimero": false,
-    "cerrado": "2026-12-01"
    },
    "festivales/-/suelto/Semana del Festival de Biarritz en Buenos Aires": {
     "desde": "2026-11-27",
@@ -2391,13 +2370,6 @@
     "titulo": "Caligari Autores: no se pudo leer su web (URLError): esta semana no se sabe si cambió la grilla.…",
     "efimero": true,
     "cerrado": "2026-12-25"
-   },
-   "festivales/-/web-no-abre/Festival de Cine Indígena BAIn": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Festival de Cine Indígena BAIn: no se pudo leer su web (HTTP 400): esta semana no se sabe si cambió la…",
-    "efimero": true,
-    "cerrado": "2026-12-01"
    },
    "festivales/-/web-no-abre/Semana de Cine Latinoamericano": {
     "desde": "2026-12-02",
@@ -2440,6 +2412,20 @@
     "titulo": "Director que no es un nombre: Cine Estudio ×1. Ejemplo (Cine Estudio): Fuga/El corazón del lobo/Islandia:…",
     "efimero": false,
     "cerrado": "2026-12-05"
+   },
+   "fichas/madrid/sin-director/-": {
+    "desde": "2026-12-21",
+    "sev": "AVISO",
+    "titulo": "31 funciones sin director: Cines Callao (31/50).",
+    "efimero": false,
+    "cerrado": "2026-12-30"
+   },
+   "fichas/madrid/sin-letterboxd/-": {
+    "desde": "2026-12-21",
+    "sev": "AVISO",
+    "titulo": "31 funciones sin link de Letterboxd: Cines Callao (31/50).",
+    "efimero": false,
+    "cerrado": "2026-12-30"
    },
    "fichas/madrid/titulo-con-copete-pegado/Cineteca Madrid": {
     "desde": "2026-11-18",
@@ -2490,13 +2476,6 @@
     "efimero": false,
     "cerrado": "2026-12-26"
    },
-   "fuentes/ba/de-cache/CCK": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "CCK: publica 9 funciones pero su fuente no contesta hace 3 días: no se pudo leer palaciolibertad.gob.ar/cine/.…",
-    "efimero": false,
-    "cerrado": "2026-12-01"
-   },
    "fuentes/ba/de-cache/Centro Cultural Borges": {
     "desde": "2026-11-16",
     "sev": "ERROR",
@@ -2532,33 +2511,12 @@
     "efimero": false,
     "cerrado": "2026-12-24"
    },
-   "fuentes/ba/faltantes/Espacio INCAA Morón": {
-    "desde": "2026-11-24",
-    "sev": "ERROR",
-    "titulo": "Espacio INCAA Morón: la fuente publica 15 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
-    "efimero": false,
-    "cerrado": "2026-12-01"
-   },
    "fuentes/ba/faltantes/MALBA": {
     "desde": "2026-11-29",
     "sev": "ERROR",
     "titulo": "MALBA: la fuente publica 16 ítems en la listing y nosotros tenemos 5 película(s). Puede estar faltando programación.",
     "efimero": false,
     "cerrado": "2026-12-04"
-   },
-   "fuentes/ba/faltantes/Sala Lúcida": {
-    "desde": "2026-12-09",
-    "sev": "ERROR",
-    "titulo": "Sala Lúcida: la fuente publica 23 ítems en la listing y nosotros tenemos 6 película(s). Puede estar faltando programación.",
-    "efimero": false,
-    "cerrado": "2026-12-13"
-   },
-   "fuentes/ba/floja/Atlas Caballito": {
-    "desde": "2026-11-27",
-    "sev": "AVISO",
-    "titulo": "Atlas Caballito está por debajo de lo habitual: 52 funciones de 48 películas, contra ~161 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-12-01"
    },
    "fuentes/ba/floja/Cacodelphia": {
     "desde": "2026-12-02",
@@ -2580,13 +2538,6 @@
     "titulo": "Centro Cultural Recoleta está por debajo de lo habitual: 2 funciones de 2 películas, contra ~7 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-25"
-   },
-   "fuentes/ba/floja/Cine Cosmos": {
-    "desde": "2026-11-18",
-    "sev": "AVISO",
-    "titulo": "Cine Cosmos está por debajo de lo habitual: 8 funciones de 8 películas, contra ~32 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-12-24"
    },
    "fuentes/ba/floja/Cine Gaumont": {
     "desde": "2026-12-09",
@@ -2615,13 +2566,6 @@
     "titulo": "Cinema Club Palermo está por debajo de lo habitual: 2 funciones de 2 películas, contra ~7 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-25"
-   },
-   "fuentes/ba/floja/Espacio INCAA Morón": {
-    "desde": "2026-11-28",
-    "sev": "AVISO",
-    "titulo": "Espacio INCAA Morón está por debajo de lo habitual: 1 función de 1 película, contra ~5 de siempre.",
-    "efimero": false,
-    "cerrado": "2026-12-01"
    },
    "fuentes/ba/floja/MALBA": {
     "desde": "2026-11-29",
@@ -2657,13 +2601,6 @@
     "titulo": "Centro Cultural Borges: su fuente contestó 4 de los últimos 7 días. Hoy anda, pero viene fallando seguido.",
     "efimero": false,
     "cerrado": "2026-12-08"
-   },
-   "fuentes/ba/horizonte/-": {
-    "desde": "2026-11-17",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Centro Cultural Recoleta (hasta el 27/12; suele tener ~18…",
-    "efimero": false,
-    "cerrado": "2026-12-28"
    },
    "fuentes/ba/rancio/Cines Pixel": {
     "desde": "2026-12-10",
@@ -2706,13 +2643,6 @@
     "titulo": "Showcase Belgrano: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
     "efimero": false,
     "cerrado": "2026-12-26"
-   },
-   "fuentes/ba/scraper-avisa/Casa del Bicentenario": {
-    "desde": "2026-11-16",
-    "sev": "AVISO",
-    "titulo": "Casa del Bicentenario publica 9 funciones, pero su scraper avisa: el listado no contesta (HTTP Error 403:…",
-    "efimero": false,
-    "cerrado": "2026-12-01"
    },
    "fuentes/ba/scraper-avisa/Cine Gaumont": {
     "desde": "2026-11-25",
@@ -2804,6 +2734,13 @@
     "titulo": "Sala Equis: publica 10 funciones pero no scrapeó ninguna en la última corrida: la home no carga: <urlopen error timed…",
     "efimero": false,
     "cerrado": "2026-12-27"
+   },
+   "fuentes/madrid/floja/Artistic Metropol": {
+    "desde": "2026-12-29",
+    "sev": "AVISO",
+    "titulo": "Artistic Metropol está por debajo de lo habitual: 11 funciones de 9 películas, contra ~31 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-30"
    },
    "fuentes/madrid/floja/Cine Doré": {
     "desde": "2026-12-05",
