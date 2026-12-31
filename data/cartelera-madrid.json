@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-31T03:59:54",
+  "updated": "2026-12-31T11:55:38",
   "fuentes": {
     "Artistic Metropol": {
-      "scrapeadas": 49,
-      "publicadas": 49
+      "scrapeadas": 50,
+      "publicadas": 50
     },
     "Cine Doré": {
       "scrapeadas": 70,
@@ -13786,6 +13786,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Artistic Metropol",
+      "fecha": "2027-01-07",
+      "hora": "11:00",
+      "title_es": "ESTUDIOS DE CINE Enero 2027",
+      "title_en": "ESTUDIOS DE CINE Enero 2027",
+      "original_title": "",
+      "director": "",
+      "country": "",
+      "year": null,
+      "duration": null,
+      "genre": "",
+      "letterboxd": "",
+      "ticket_url": "https://artisticmetropol.es/sesion/sala-2-estudios-de-cine-enero-2027/",
+      "ciclo": ""
+    },
+    {
       "cine": "Embajadores Ercilla",
       "fecha": "2027-01-07",
       "hora": "11:45",
@@ -17342,14 +17358,14 @@
       "fecha": "2027-01-27",
       "hora": "20:00",
       "title_es": "A.K. (Akira Kurosawa)",
-      "title_en": "A.K. (Akira Kurosawa)",
+      "title_en": "A. K.",
       "original_title": "A. K.",
       "director": "Chris Marker",
       "country": "Francia, Japón",
       "year": 1985,
       "duration": 75,
       "genre": "Documental",
-      "letterboxd": "",
+      "letterboxd": "https://letterboxd.com/film/a-k-1985/",
       "ticket_url": "https://www.cinetecamadrid.com/programacion/ak-akira-kurosawa-0",
       "ciclo": "El Observador Distante"
     },

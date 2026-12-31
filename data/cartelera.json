@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T03:59:54",
+  "updated": "2026-12-31T11:55:38",
   "fuentes": {
     "Amorina": {
       "scrapeadas": 1,
@@ -18,19 +18,14 @@
       "scrapeadas": 56,
       "publicadas": 56
     },
-    "Casa de la Lectura y la Escritura": {
-      "scrapeadas": 0,
-      "publicadas": 0,
-      "fuente_caida": "agendacultural15.com no contestó (JSONDecodeError)"
-    },
     "Casa del Bicentenario": {
       "scrapeadas": 0,
       "publicadas": 0,
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 25
+      "scrapeadas": 27,
+      "publicadas": 27
     },
     "Cine Cosmos": {
       "scrapeadas": 42,
@@ -84,11 +79,11 @@
       "publicadas": 64
     },
     "Cinépolis Houssay": {
-      "scrapeadas": 15,
+      "scrapeadas": 12,
       "publicadas": 15
     },
     "Cinépolis Recoleta": {
-      "scrapeadas": 40,
+      "scrapeadas": 32,
       "publicadas": 40
     },
     "Hasta Trilce": {
@@ -120,11 +115,11 @@
       "publicadas": 22
     },
     "Sala Lúcida": {
-      "scrapeadas": 5,
-      "publicadas": 5
+      "scrapeadas": 6,
+      "publicadas": 6
     },
     "Showcase Belgrano": {
-      "scrapeadas": 31,
+      "scrapeadas": 29,
       "publicadas": 31
     },
     "Universidad del Cine": {
@@ -1527,6 +1522,38 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-31",
+      "hora": "16:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2026-12-31",
+      "hora": "16:00",
+      "title_es": "Vengadores: Doomsday",
+      "title_en": "Avengers: Doomsday",
+      "original_title": "Avengers: Doomsday",
+      "director": "Joe Russo, Anthony Russo",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Acción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinépolis Houssay",
       "fecha": "2026-12-31",
       "hora": "16:00",
@@ -1546,22 +1573,6 @@
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-31",
       "hora": "16:00",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-31",
-      "hora": "16:00",
       "title_es": "Dune: Parte tres",
       "title_en": "Dune: Part Three",
       "original_title": "Dune: Part Three",
@@ -1572,22 +1583,6 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Showcase Belgrano",
-      "fecha": "2026-12-31",
-      "hora": "16:00",
-      "title_es": "Vengadores: Doomsday",
-      "title_en": "Avengers: Doomsday",
-      "original_title": "Avengers: Doomsday",
-      "director": "Joe Russo, Anthony Russo",
-      "country": "Estados Unidos",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Acción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
-      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -1815,22 +1810,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-31",
-      "hora": "18:45",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
       "cine": "Showcase Belgrano",
       "fecha": "2026-12-31",
       "hora": "18:45",
@@ -1844,6 +1823,22 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-31",
+      "hora": "18:45",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -1895,22 +1890,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-31",
-      "hora": "19:00",
-      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
-      "title_en": "The Hunger Games: Sunrise on the Reaping",
-      "original_title": "The Hunger Games: Sunrise on the Reaping",
-      "director": "Francis Lawrence",
-      "country": "Estados Unidos, Alemania",
-      "year": 2026,
-      "duration": 158,
-      "genre": "Acción, Ciencia ficción",
-      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
       "cine": "Showcase Belgrano",
       "fecha": "2026-12-31",
       "hora": "19:00",
@@ -1956,6 +1935,22 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/fantarias/",
       "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-31",
+      "hora": "19:00",
+      "title_es": "Los juegos del hambre: Amanecer en la cosecha",
+      "title_en": "The Hunger Games: Sunrise on the Reaping",
+      "original_title": "The Hunger Games: Sunrise on the Reaping",
+      "director": "Francis Lawrence",
+      "country": "Estados Unidos, Alemania",
+      "year": 2026,
+      "duration": 158,
+      "genre": "Acción, Ciencia ficción",
+      "letterboxd": "https://letterboxd.com/film/the-hunger-games-sunrise-on-the-reaping/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -2058,22 +2053,6 @@
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-31",
       "hora": "19:30",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-31",
-      "hora": "19:30",
       "title_es": "La nueva Focker",
       "title_en": "Focker-in-Law",
       "original_title": "Focker-in-Law",
@@ -2083,6 +2062,22 @@
       "duration": 105,
       "genre": "Comedia, Romance",
       "letterboxd": "https://letterboxd.com/film/focker-in-law/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-31",
+      "hora": "19:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
@@ -2295,22 +2290,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cinépolis Recoleta",
-      "fecha": "2026-12-31",
-      "hora": "22:15",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
       "cine": "Showcase Belgrano",
       "fecha": "2026-12-31",
       "hora": "22:15",
@@ -2324,6 +2303,22 @@
       "genre": "Documental",
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2026-12-31",
+      "hora": "22:15",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -2359,22 +2354,6 @@
       "ciclo": ""
     },
     {
-      "cine": "Cinépolis Houssay",
-      "fecha": "2026-12-31",
-      "hora": "22:30",
-      "title_es": "Dune: Parte tres",
-      "title_en": "Dune: Part Three",
-      "original_title": "Dune: Part Three",
-      "director": "Denis Villeneuve",
-      "country": "Estados Unidos, United Arab Emirates",
-      "year": 2026,
-      "duration": 150,
-      "genre": "Ciencia ficción, Aventura",
-      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
-      "ticket_url": "https://www.cinepolis.com.ar/",
-      "ciclo": ""
-    },
-    {
       "cine": "Cinépolis Recoleta",
       "fecha": "2026-12-31",
       "hora": "22:30",
@@ -2387,6 +2366,22 @@
       "duration": 150,
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2026-12-31",
+      "hora": "22:30",
+      "title_es": "Dune: Parte tres",
+      "title_en": "Dune: Part Three",
+      "original_title": "Dune: Part Three",
+      "director": "Denis Villeneuve",
+      "country": "Estados Unidos, United Arab Emirates",
+      "year": 2026,
+      "duration": 150,
+      "genre": "Ciencia ficción, Aventura",
+      "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
@@ -6119,6 +6114,22 @@
       "ciclo": ""
     },
     {
+      "cine": "MALBA",
+      "fecha": "2027-01-02",
+      "hora": "18:00",
+      "title_es": "El fantasma",
+      "title_en": "The Phantom",
+      "original_title": "El Fantasma",
+      "director": "Ignacio Masllorens y David Lamelas",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 96,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/the-phantom-2026-1/",
+      "ticket_url": "https://malba.org.ar/evento/el-fantasma/",
+      "ciclo": "Continúa"
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2027-01-02",
       "hora": "18:00",
@@ -7239,22 +7250,6 @@
       "ciclo": ""
     },
     {
-      "cine": "MALBA",
-      "fecha": "2027-01-02",
-      "hora": "22:00",
-      "title_es": "El maquinista de la general",
-      "title_en": "El maquinista de la general",
-      "original_title": "The General",
-      "director": "Buster Keaton + MV",
-      "country": "Estados Unidos",
-      "year": 1926,
-      "duration": 79,
-      "genre": "Comedia, Bélica",
-      "letterboxd": "",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
-    },
-    {
       "cine": "Hoyts Abasto",
       "fecha": "2027-01-02",
       "hora": "22:00",
@@ -7813,22 +7808,6 @@
       "letterboxd": "",
       "ticket_url": "https://centralticket.net/event/11741",
       "ciclo": ""
-    },
-    {
-      "cine": "MALBA",
-      "fecha": "2027-01-02",
-      "hora": "24:00",
-      "title_es": "El golem",
-      "title_en": "El golem",
-      "original_title": "Der Golem, wie er in die Welt kam",
-      "director": "P. Wegener y C. Boese + MV",
-      "country": "Alemania",
-      "year": 1920,
-      "duration": 85,
-      "genre": "Fantasía, Terror",
-      "letterboxd": "",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
     },
     {
       "cine": "Hoyts Abasto",
@@ -9653,6 +9632,22 @@
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/4515e70843c8a74070e8ec614b16b003",
       "ciclo": ""
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-03",
+      "hora": "18:00",
+      "title_es": "Biografía de Jorge Luis Borges",
+      "title_en": "Life of Jorge Luis Borges",
+      "original_title": "Biografía de Jorge Luis Borges",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 323,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
+      "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Cineclub Farus",
@@ -21815,6 +21810,22 @@
       "ciclo": ""
     },
     {
+      "cine": "MALBA",
+      "fecha": "2027-01-07",
+      "hora": "19:00",
+      "title_es": "Annemarie",
+      "title_en": "Annemarie",
+      "original_title": "Annemarie",
+      "director": "Mariana Sanguinetti",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 74,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/annemarie/",
+      "ticket_url": "https://malba.org.ar/evento/annemarie/",
+      "ciclo": "Continúa"
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-07",
       "hora": "19:00",
@@ -21877,6 +21888,22 @@
       "letterboxd": "",
       "ticket_url": "https://caligari.com.ar/autores/",
       "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-07",
+      "hora": "20:30",
+      "title_es": "Machado",
+      "title_en": "Machado",
+      "original_title": "Machado",
+      "director": "Julián Tagle",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 72,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/machado/",
+      "ticket_url": "https://malba.org.ar/evento/machado/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Cine Helios",
@@ -21959,6 +21986,38 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-08",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-08",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Gaumont",
       "fecha": "2027-01-08",
       "hora": "19:00",
@@ -21973,6 +22032,22 @@
       "letterboxd": "https://letterboxd.com/film/rope/",
       "ticket_url": "https://caligari.com.ar/autores/",
       "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-08",
+      "hora": "20:00",
+      "title_es": "Frida",
+      "title_en": "Frida",
+      "original_title": "Frida",
+      "director": "Julie Taymor",
+      "country": "Estados Unidos",
+      "year": 2002,
+      "duration": 123,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/frida/",
+      "ticket_url": "https://malba.org.ar/evento/frida/",
+      "ciclo": "Función especial"
     },
     {
       "cine": "Cacodelphia",
@@ -22053,38 +22128,6 @@
       "letterboxd": "",
       "ticket_url": "https://cinehelios.adro.studio/pelicula/45/028ce59dd00c68fd084af97edcd313a9",
       "ciclo": "Cine INCAA"
-    },
-    {
-      "cine": "MALBA",
-      "fecha": "2027-01-09",
-      "hora": "22:15",
-      "title_es": "El gato y el canario",
-      "title_en": "The Cat and the Canary",
-      "original_title": "",
-      "director": "Paul Leni + MV",
-      "country": "Estados Unidos",
-      "year": 1927,
-      "duration": 87,
-      "genre": "Comedia, Misterio",
-      "letterboxd": "https://letterboxd.com/film/the-cat-and-the-canary-1927/",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
-    },
-    {
-      "cine": "MALBA",
-      "fecha": "2027-01-09",
-      "hora": "24:00",
-      "title_es": "Nosferatu",
-      "title_en": "Nosferatu",
-      "original_title": "Nosferatu",
-      "director": "F. W. Murnau + MV",
-      "country": "Estados Unidos",
-      "year": 2024,
-      "duration": 133,
-      "genre": "Terror, Fantasía",
-      "letterboxd": "",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
     },
     {
       "cine": "Sala Lúcida",
@@ -22709,6 +22752,22 @@
       "letterboxd": "",
       "ticket_url": "",
       "ciclo": "Festival MADO"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-17",
+      "hora": "18:00",
+      "title_es": "Biografía de Jorge Luis Borges",
+      "title_en": "Life of Jorge Luis Borges",
+      "original_title": "Biografía de Jorge Luis Borges",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 323,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
+      "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Museo del Cine",
@@ -23815,6 +23874,22 @@
       "ciclo": "Caligari Autores"
     },
     {
+      "cine": "Sala Lúcida",
+      "fecha": "2027-01-27",
+      "hora": "20:00",
+      "title_es": "Holofiction",
+      "title_en": "Holofiction",
+      "original_title": "Holofiction",
+      "director": "Michal Kosakowski",
+      "country": "Alemania",
+      "year": 2025,
+      "duration": 98,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/holofiction/",
+      "ticket_url": "https://portal.salalucida.org/eventos/holofiction-e424",
+      "ciclo": ""
+    },
+    {
       "cine": "Hasta Trilce",
       "fecha": "2027-01-27",
       "hora": "21:00",
@@ -23879,22 +23954,6 @@
       "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
-      "cine": "MALBA",
-      "fecha": "2027-01-28",
-      "hora": "22:00",
-      "title_es": "Metrópolis",
-      "title_en": "Metropolis",
-      "original_title": "Metropolis",
-      "director": "Fritz Lang + MV",
-      "country": "Alemania",
-      "year": 1927,
-      "duration": 148,
-      "genre": "Drama, Ciencia ficción",
-      "letterboxd": "https://letterboxd.com/film/metropolis/",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
-    },
-    {
       "cine": "Cine Gaumont",
       "fecha": "2027-01-29",
       "hora": "19:00",
@@ -23943,22 +24002,6 @@
       "ciclo": "Cine INCAA"
     },
     {
-      "cine": "MALBA",
-      "fecha": "2027-01-29",
-      "hora": "24:00",
-      "title_es": "El gabinete del Dr. Caligari",
-      "title_en": "El gabinete del Dr. Caligari",
-      "original_title": "Das Cabinet des Dr. Caligari",
-      "director": "Robert Wiene + MV",
-      "country": "Alemania",
-      "year": 1920,
-      "duration": 76,
-      "genre": "Drama, Terror",
-      "letterboxd": "",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
-    },
-    {
       "cine": "Cacodelphia",
       "fecha": "2027-01-30",
       "hora": "11:00",
@@ -23989,6 +24032,22 @@
       "letterboxd": "",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/bd3b9e625a4e2ad2b276b5a6c54b45e6",
       "ciclo": ""
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-30",
+      "hora": "18:00",
+      "title_es": "El fantasma",
+      "title_en": "The Phantom",
+      "original_title": "El Fantasma",
+      "director": "Ignacio Masllorens y David Lamelas",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 96,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/the-phantom-2026-1/",
+      "ticket_url": "https://malba.org.ar/evento/el-fantasma/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Centro Cultural Borges",
@@ -24087,38 +24146,6 @@
       "ciclo": ""
     },
     {
-      "cine": "MALBA",
-      "fecha": "2027-01-30",
-      "hora": "22:15",
-      "title_es": "El último",
-      "title_en": "El último",
-      "original_title": "",
-      "director": "F. W. Murnau + MV",
-      "country": "",
-      "year": null,
-      "duration": null,
-      "genre": "",
-      "letterboxd": "",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
-    },
-    {
-      "cine": "MALBA",
-      "fecha": "2027-01-30",
-      "hora": "24:00",
-      "title_es": "Aelita, reina de Marte",
-      "title_en": "Aelita, reina de Marte",
-      "original_title": "Аэлита",
-      "director": "Yakov Protanazov + MV",
-      "country": "Soviet Union",
-      "year": 1924,
-      "duration": 111,
-      "genre": "Ciencia ficción, Drama",
-      "letterboxd": "",
-      "ticket_url": "https://malba.org.ar/evento/cine-mudo-musica-en-vivo",
-      "ciclo": "Cine mudo + Música en vivo"
-    },
-    {
       "cine": "Cine Helios",
       "fecha": "2027-01-31",
       "hora": "16:00",
@@ -24133,6 +24160,22 @@
       "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
       "ticket_url": "https://cinehelios.adro.studio/pelicula/45/7d2122ba70f9f809a14425001749d7c9",
       "ciclo": "Cine INCAA"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-31",
+      "hora": "18:00",
+      "title_es": "Biografía de Jorge Luis Borges",
+      "title_en": "Life of Jorge Luis Borges",
+      "original_title": "Biografía de Jorge Luis Borges",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 323,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
+      "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Sala Lúcida",
@@ -24266,17 +24309,17 @@
       "cine": "Sala Lúcida",
       "fecha": "2027-02-14",
       "hora": "18:00",
-      "title_es": "Balane 3",
-      "title_en": "Balane 3",
-      "original_title": "Balane 3",
-      "director": "Ico Costa",
-      "country": "Francia, Portugal",
+      "title_es": "Contos Do Esquecimento",
+      "title_en": "Tales of Oblivion",
+      "original_title": "Contos do esquecimento",
+      "director": "Dulce Fernandes",
+      "country": "Portugal",
       "year": 2025,
-      "duration": 98,
+      "duration": 63,
       "genre": "Documental",
-      "letterboxd": "https://letterboxd.com/film/balane-3/",
-      "ticket_url": "https://portal.salalucida.org/eventos/paraiso-e423",
-      "ciclo": "Balane 3"
+      "letterboxd": "https://letterboxd.com/film/contos-do-esquecimento/",
+      "ticket_url": "https://portal.salalucida.org/eventos/contos-do-esquecimento-e423",
+      "ciclo": ""
     },
     {
       "cine": "Centro Cultural Borges",
