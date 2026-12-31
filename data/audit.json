@@ -1905,12 +1905,6 @@
     "titulo": "Títulos con un tramo en mayúsculas (2 casos) en Cine Helios (2). Pasarlos por run._fix_caps. Por ejemplo:…",
     "efimero": false
    },
-   "categorias/madrid/director-con-numeros/-": {
-    "desde": "2026-12-24",
-    "sev": "AVISO",
-    "titulo": "Directores con años o duraciones adentro (1 caso, 2 funciones) en Cine Doré. El scraper leyó la ficha…",
-    "efimero": false
-   },
    "categorias/madrid/director-relleno/-": {
     "desde": "2026-11-16",
     "sev": "AVISO",
@@ -2007,10 +2001,22 @@
     "titulo": "18 títulos sin ningún dato (ni director, ni año, ni duración, ni Letterboxd): puede que no sean películas.…",
     "efimero": false
    },
+   "fichas/madrid/titulo-con-copete-pegado/Cine Doré": {
+    "desde": "2026-12-31",
+    "sev": "ERROR",
+    "titulo": "Cine Doré: el título en realidad es el copete del ciclo o una actividad, no una película (×2). Ejemplo: 'Cine español…",
+    "efimero": false
+   },
    "fichas/madrid/titulo-con-copete-pegado/Sala Equis": {
     "desde": "2026-12-29",
     "sev": "ERROR",
     "titulo": "Sala Equis: el título en realidad es el copete del ciclo o una actividad, no una película. Ejemplo: 'Pausa con David…",
+    "efimero": false
+   },
+   "fuentes/ba/de-cache/Cine Gaumont": {
+    "desde": "2026-12-21",
+    "sev": "ERROR",
+    "titulo": "Cine Gaumont: publica 25 funciones pero no scrapeó ninguna en la última corrida: la API no contestó el 31/12. Lo que se…",
     "efimero": false
    },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
@@ -2025,10 +2031,10 @@
     "titulo": "Sala Lúcida: la fuente publica 10 ítems en la listing y nosotros tenemos 1 película(s). Puede estar faltando programación.",
     "efimero": false
    },
-   "fuentes/ba/floja/Cine Cosmos": {
-    "desde": "2026-11-18",
+   "fuentes/ba/floja/Cinema Club Recoleta": {
+    "desde": "2026-12-31",
     "sev": "AVISO",
-    "titulo": "Cine Cosmos está por debajo de lo habitual: 8 funciones de 8 películas, contra ~32 de siempre.",
+    "titulo": "Cinema Club Recoleta está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
     "efimero": false
    },
    "fuentes/ba/horizonte/-": {
@@ -2093,8 +2099,8 @@
    },
    "fuentes/ba/sin-funciones/Casa de la Lectura y la Escritura": {
     "desde": "2026-12-15",
-    "sev": "AVISO",
-    "titulo": "Casa de la Lectura y la Escritura lleva 20 días sin ninguna función (traía ~2 por día) y su sonda tampoco…",
+    "sev": "ERROR",
+    "titulo": "Casa de la Lectura y la Escritura: lleva 21 días sin ninguna función (traía ~2 por día), y su sonda tampoco ve nada publicado. Es mucho para…",
     "efimero": false
    },
    "fuentes/ba/sin-funciones/Centro Cultural 25 de Mayo": {
@@ -2266,13 +2272,6 @@
     "efimero": false,
     "cerrado": "2026-12-26"
    },
-   "categorias/ba/titulo-parece-ciclo/Cacodelphia": {
-    "desde": "2026-11-25",
-    "sev": "ERROR",
-    "titulo": "Cacodelphia: hay títulos que parecen el nombre de un ciclo o de un festival, sin director ni ficha (1 caso). Confirmar…",
-    "efimero": false,
-    "cerrado": "2026-12-02"
-   },
    "categorias/ba/titulo-parece-ciclo/Centro Cultural 25 de Mayo": {
     "desde": "2026-11-28",
     "sev": "ERROR",
@@ -2287,19 +2286,19 @@
     "efimero": false,
     "cerrado": "2026-12-05"
    },
-   "categorias/ba/titulo-quizas-con-director/-": {
-    "desde": "2026-11-25",
-    "sev": "AVISO",
-    "titulo": "Títulos que quizás traen al director pegado (terminan en «de Nombre Apellido») (1 caso) en Cacodelphia.…",
-    "efimero": false,
-    "cerrado": "2026-12-02"
-   },
    "categorias/madrid/ciclo-escrito-distinto/-": {
     "desde": "2026-11-28",
     "sev": "AVISO",
     "titulo": "Un mismo ciclo escrito de dos maneras (1 caso) en Cine Doré. La búsqueda por ciclo los separa: unificar la…",
     "efimero": false,
     "cerrado": "2026-12-16"
+   },
+   "categorias/madrid/director-con-numeros/-": {
+    "desde": "2026-12-24",
+    "sev": "AVISO",
+    "titulo": "Directores con años o duraciones adentro (1 caso, 2 funciones) en Cine Doré. El scraper leyó la ficha…",
+    "efimero": false,
+    "cerrado": "2026-12-31"
    },
    "categorias/madrid/titulo-con-ciclo/Cineteca Madrid": {
     "desde": "2026-11-19",
@@ -2476,20 +2475,6 @@
     "efimero": false,
     "cerrado": "2026-12-26"
    },
-   "fuentes/ba/de-cache/Centro Cultural Borges": {
-    "desde": "2026-11-16",
-    "sev": "ERROR",
-    "titulo": "Centro Cultural Borges: publica 14 funciones pero su fuente no contesta hace 3 días: la API no contesta; se publica el caché de la…",
-    "efimero": false,
-    "cerrado": "2026-12-02"
-   },
-   "fuentes/ba/de-cache/Cine Gaumont": {
-    "desde": "2026-12-21",
-    "sev": "ERROR",
-    "titulo": "Cine Gaumont: publica 26 funciones pero no scrapeó ninguna en la última corrida: la API no contestó el 21/12. Lo que se…",
-    "efimero": false,
-    "cerrado": "2026-12-25"
-   },
    "fuentes/ba/de-cache/Multiplex Canning": {
     "desde": "2026-12-03",
     "sev": "ERROR",
@@ -2538,6 +2523,13 @@
     "titulo": "Centro Cultural Recoleta está por debajo de lo habitual: 2 funciones de 2 películas, contra ~7 de siempre.",
     "efimero": false,
     "cerrado": "2026-12-25"
+   },
+   "fuentes/ba/floja/Cine Cosmos": {
+    "desde": "2026-11-18",
+    "sev": "AVISO",
+    "titulo": "Cine Cosmos está por debajo de lo habitual: 8 funciones de 8 películas, contra ~32 de siempre.",
+    "efimero": false,
+    "cerrado": "2026-12-31"
    },
    "fuentes/ba/floja/Cine Gaumont": {
     "desde": "2026-12-09",
@@ -2650,13 +2642,6 @@
     "titulo": "Cine Gaumont publica 109 funciones, pero su scraper avisa: la API no contestó el 15/12.",
     "efimero": false,
     "cerrado": "2026-12-03"
-   },
-   "fuentes/ba/sin-funciones/Arthaus": {
-    "desde": "2026-12-01",
-    "sev": "AVISO",
-    "titulo": "Arthaus lleva 1 día sin ninguna función (traía ~2 por día); entra y sale del cero seguido, puede que no…",
-    "efimero": false,
-    "cerrado": "2026-12-02"
    },
    "fuentes/ba/sin-funciones/Cine Cosmos": {
     "desde": "2026-12-10",
