@@ -2013,12 +2013,6 @@
     "titulo": "Sala Equis: el título en realidad es el copete del ciclo o una actividad, no una película. Ejemplo: 'Pausa con David…",
     "efimero": false
    },
-   "fuentes/ba/de-cache/Cine Gaumont": {
-    "desde": "2026-12-21",
-    "sev": "ERROR",
-    "titulo": "Cine Gaumont: publica 25 funciones pero no scrapeó ninguna en la última corrida: la API no contestó el 31/12. Lo que se…",
-    "efimero": false
-   },
    "fuentes/ba/de-cache/Multiplex Belgrano": {
     "desde": "2026-12-03",
     "sev": "ERROR",
@@ -2037,16 +2031,22 @@
     "titulo": "Cinema Club Recoleta está por debajo de lo habitual: 2 funciones de 2 películas, contra ~6 de siempre.",
     "efimero": false
    },
-   "fuentes/ba/horizonte/-": {
-    "desde": "2026-11-17",
-    "sev": "AVISO",
-    "titulo": "Se quedan sin programación entre hoy y mañana: Amorina (hasta el 31/12; suele tener ~14 días por delante).…",
-    "efimero": false
-   },
    "fuentes/ba/rancio/Cinépolis Houssay": {
     "desde": "2026-12-18",
     "sev": "ERROR",
     "titulo": "Cinépolis Houssay: sólo 2 película(s) distinta(s) en 15 funciones. Una sala de cadena nunca tiene tan poco: se está…",
+    "efimero": false
+   },
+   "fuentes/ba/rancio/Cinépolis Recoleta": {
+    "desde": "2027-01-01",
+    "sev": "ERROR",
+    "titulo": "Cinépolis Recoleta: sólo 2 película(s) distinta(s) en 6 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
+    "efimero": false
+   },
+   "fuentes/ba/rancio/Showcase Belgrano": {
+    "desde": "2026-12-25",
+    "sev": "ERROR",
+    "titulo": "Showcase Belgrano: sólo 2 película(s) distinta(s) en 6 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
     "efimero": false
    },
    "fuentes/ba/scraper-avisa/Cinema Club Lomas de Zamora": {
@@ -2133,12 +2133,6 @@
     "titulo": "Cine Lorca: lleva 2 días sin ninguna función (traía ~8 por día). Revisá su scraper.",
     "efimero": false
    },
-   "fuentes/ba/sin-funciones/Cineclub Turdera": {
-    "desde": "2026-11-28",
-    "sev": "ERROR",
-    "titulo": "Cineclub Turdera: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
-    "efimero": false
-   },
    "fuentes/ba/sin-funciones/Filo Cine": {
     "desde": "2026-12-12",
     "sev": "ERROR",
@@ -2173,12 +2167,6 @@
     "desde": "2026-12-14",
     "sev": "ERROR",
     "titulo": "Sala Lugones: no tiene ninguna función (traía ~17 por día). Revisá su scraper.",
-    "efimero": false
-   },
-   "fuentes/ba/sin-funciones/Videoclub Ichi": {
-    "desde": "2026-12-19",
-    "sev": "ERROR",
-    "titulo": "Videoclub Ichi: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
     "efimero": false
    },
    "fuentes/madrid/de-cache/Cines Ideal": {
@@ -2475,6 +2463,13 @@
     "efimero": false,
     "cerrado": "2026-12-26"
    },
+   "fuentes/ba/de-cache/Cine Gaumont": {
+    "desde": "2026-12-21",
+    "sev": "ERROR",
+    "titulo": "Cine Gaumont: publica 25 funciones pero no scrapeó ninguna en la última corrida: la API no contestó el 31/12. Lo que se…",
+    "efimero": false,
+    "cerrado": "2027-01-01"
+   },
    "fuentes/ba/de-cache/Multiplex Canning": {
     "desde": "2026-12-03",
     "sev": "ERROR",
@@ -2594,6 +2589,13 @@
     "efimero": false,
     "cerrado": "2026-12-08"
    },
+   "fuentes/ba/horizonte/-": {
+    "desde": "2026-11-17",
+    "sev": "AVISO",
+    "titulo": "Se quedan sin programación entre hoy y mañana: Amorina (hasta el 31/12; suele tener ~14 días por delante).…",
+    "efimero": false,
+    "cerrado": "2027-01-01"
+   },
    "fuentes/ba/rancio/Cines Pixel": {
     "desde": "2026-12-10",
     "sev": "ERROR",
@@ -2629,20 +2631,6 @@
     "efimero": false,
     "cerrado": "2026-12-24"
    },
-   "fuentes/ba/rancio/Showcase Belgrano": {
-    "desde": "2026-12-25",
-    "sev": "ERROR",
-    "titulo": "Showcase Belgrano: sólo 1 película(s) distinta(s) en 1 funciones. Una sala de cadena nunca tiene tan poco: se está publicando…",
-    "efimero": false,
-    "cerrado": "2026-12-26"
-   },
-   "fuentes/ba/scraper-avisa/Cine Gaumont": {
-    "desde": "2026-11-25",
-    "sev": "AVISO",
-    "titulo": "Cine Gaumont publica 109 funciones, pero su scraper avisa: la API no contestó el 15/12.",
-    "efimero": false,
-    "cerrado": "2026-12-03"
-   },
    "fuentes/ba/sin-funciones/Cine Cosmos": {
     "desde": "2026-12-10",
     "sev": "ERROR",
@@ -2671,6 +2659,13 @@
     "efimero": false,
     "cerrado": "2026-12-29"
    },
+   "fuentes/ba/sin-funciones/Cineclub Turdera": {
+    "desde": "2026-11-28",
+    "sev": "ERROR",
+    "titulo": "Cineclub Turdera: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+    "efimero": false,
+    "cerrado": "2027-01-01"
+   },
    "fuentes/ba/sin-funciones/Club Lucero": {
     "desde": "2026-11-28",
     "sev": "AVISO",
@@ -2684,6 +2679,13 @@
     "titulo": "Hasta Trilce: lleva 3 días sin ninguna función (traía ~2 por día). Revisá su scraper.",
     "efimero": false,
     "cerrado": "2026-12-13"
+   },
+   "fuentes/ba/sin-funciones/Videoclub Ichi": {
+    "desde": "2026-12-19",
+    "sev": "ERROR",
+    "titulo": "Videoclub Ichi: lleva 3 días sin ninguna función (traía ~1 por día). Revisá su scraper.",
+    "efimero": false,
+    "cerrado": "2027-01-01"
    },
    "fuentes/ba/sin-hoy/Cacodelphia": {
     "desde": "2026-12-24",
