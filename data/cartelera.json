@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T04:05:51",
+  "updated": "2027-01-01T12:12:50",
   "fuentes": {
     "Arthaus": {
       "scrapeadas": 9,
@@ -20,8 +20,8 @@
       "fuente_caida": "el listado no contesta (HTTP Error 403: Forbidden); sólo queda lo que haya en data/cb_manual.json"
     },
     "Centro Cultural Borges": {
-      "scrapeadas": 0,
-      "publicadas": 25
+      "scrapeadas": 27,
+      "publicadas": 27
     },
     "Cine Cosmos": {
       "scrapeadas": 41,
@@ -74,9 +74,13 @@
       "scrapeadas": 64,
       "publicadas": 64
     },
+    "Cinépolis Houssay": {
+      "scrapeadas": 2,
+      "publicadas": 2
+    },
     "Cinépolis Recoleta": {
-      "scrapeadas": 4,
-      "publicadas": 4
+      "scrapeadas": 2,
+      "publicadas": 6
     },
     "Hasta Trilce": {
       "scrapeadas": 8,
@@ -91,8 +95,8 @@
       "publicadas": 225
     },
     "MALBA": {
-      "scrapeadas": 33,
-      "publicadas": 33
+      "scrapeadas": 42,
+      "publicadas": 42
     },
     "Multiplex Belgrano": {
       "scrapeadas": 0,
@@ -111,8 +115,8 @@
       "publicadas": 6
     },
     "Showcase Belgrano": {
-      "scrapeadas": 1,
-      "publicadas": 1
+      "scrapeadas": 5,
+      "publicadas": 6
     },
     "Universidad del Cine": {
       "scrapeadas": 1,
@@ -247,6 +251,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=13",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2027-01-01",
+      "hora": "18:40",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -423,6 +443,22 @@
       "genre": "Ciencia ficción, Aventura",
       "letterboxd": "https://letterboxd.com/film/dune-part-three/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=63",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2027-01-01",
+      "hora": "19:00",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -730,6 +766,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Showcase Belgrano",
+      "fecha": "2027-01-01",
+      "hora": "19:30",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinépolis Recoleta",
       "fecha": "2027-01-01",
       "hora": "19:30",
@@ -842,6 +894,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2027-01-01",
+      "hora": "19:45",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinemark Palermo",
       "fecha": "2027-01-01",
       "hora": "19:55",
@@ -887,6 +955,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.hoyts.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2027-01-01",
+      "hora": "20:00",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -1066,6 +1150,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Showcase Belgrano",
+      "fecha": "2027-01-01",
+      "hora": "21:45",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
+      "ciclo": ""
+    },
+    {
       "cine": "Cinemark Palermo",
       "fecha": "2027-01-01",
       "hora": "21:50",
@@ -1175,6 +1275,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Showcase Belgrano",
+      "fecha": "2027-01-01",
+      "hora": "22:00",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.todoshowcase.com/",
       "ciclo": ""
     },
     {
@@ -1402,6 +1518,22 @@
       "ciclo": ""
     },
     {
+      "cine": "Cinépolis Recoleta",
+      "fecha": "2027-01-01",
+      "hora": "22:30",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinepolis.com.ar/",
+      "ciclo": ""
+    },
+    {
       "cine": "Hoyts Abasto",
       "fecha": "2027-01-01",
       "hora": "22:40",
@@ -1447,6 +1579,22 @@
       "genre": "Acción, Aventura",
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinemark.com.ar/",
+      "ciclo": ""
+    },
+    {
+      "cine": "Cinépolis Houssay",
+      "fecha": "2027-01-01",
+      "hora": "22:40",
+      "title_es": "Jumanji: En el mundo real",
+      "title_en": "JUMANJI: EN EL MUNDO REAL",
+      "original_title": "Jumanji: Open World",
+      "director": "Jake Kasdan",
+      "country": "Estados Unidos",
+      "year": 2026,
+      "duration": 121,
+      "genre": "Aventura, Comedia",
+      "letterboxd": "",
+      "ticket_url": "https://www.cinepolis.com.ar/",
       "ciclo": ""
     },
     {
@@ -3912,6 +4060,22 @@
       "letterboxd": "https://letterboxd.com/film/avengers-doomsday/",
       "ticket_url": "https://www.cinespixel.com.ar/Peliculas?codPelicula=13",
       "ciclo": ""
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-02",
+      "hora": "18:00",
+      "title_es": "El fantasma",
+      "title_en": "The Phantom",
+      "original_title": "El Fantasma",
+      "director": "Ignacio Masllorens y David Lamelas",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 96,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/the-phantom-2026-1/",
+      "ticket_url": "https://malba.org.ar/evento/el-fantasma/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Cacodelphia",
@@ -7640,6 +7804,22 @@
       "letterboxd": "https://letterboxd.com/film/you-can-see-everything/",
       "ticket_url": "https://cineartecacodelphia.com.ar/pelicula/86/4515e70843c8a74070e8ec614b16b003",
       "ciclo": ""
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-03",
+      "hora": "18:00",
+      "title_es": "Biografía de Jorge Luis Borges",
+      "title_en": "Life of Jorge Luis Borges",
+      "original_title": "Biografía de Jorge Luis Borges",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 323,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
+      "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Cineclub Farus",
@@ -20586,6 +20766,22 @@
       "ciclo": ""
     },
     {
+      "cine": "MALBA",
+      "fecha": "2027-01-07",
+      "hora": "19:00",
+      "title_es": "Annemarie",
+      "title_en": "Annemarie",
+      "original_title": "Annemarie",
+      "director": "Mariana Sanguinetti",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 74,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/annemarie/",
+      "ticket_url": "https://malba.org.ar/evento/annemarie/",
+      "ciclo": "Continúa"
+    },
+    {
       "cine": "Cine Helios",
       "fecha": "2027-01-07",
       "hora": "19:00",
@@ -20648,6 +20844,22 @@
       "letterboxd": "",
       "ticket_url": "https://caligari.com.ar/autores/",
       "ciclo": "Caligari Autores - Ciclo Hitchcock"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-07",
+      "hora": "20:30",
+      "title_es": "Machado",
+      "title_en": "Machado",
+      "original_title": "Machado",
+      "director": "Julián Tagle",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 72,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/machado/",
+      "ticket_url": "https://malba.org.ar/evento/machado/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Cine Helios",
@@ -20778,6 +20990,22 @@
       "ciclo": "Caligari Autores - Ciclo Hitchcock"
     },
     {
+      "cine": "MALBA",
+      "fecha": "2027-01-08",
+      "hora": "20:00",
+      "title_es": "Frida",
+      "title_en": "Frida",
+      "original_title": "Frida",
+      "director": "Julie Taymor",
+      "country": "Estados Unidos",
+      "year": 2002,
+      "duration": 123,
+      "genre": "Drama, Romance",
+      "letterboxd": "https://letterboxd.com/film/frida/",
+      "ticket_url": "https://malba.org.ar/evento/frida/",
+      "ciclo": "Función especial"
+    },
+    {
       "cine": "Cacodelphia",
       "fecha": "2027-01-08",
       "hora": "21:00",
@@ -20826,6 +21054,38 @@
       "ciclo": "Cine INCAA"
     },
     {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-09",
+      "hora": "19:00",
+      "title_es": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "title_en": "Alfredo Arias, the man of a thousand and one heads",
+      "original_title": "Alfredo Arias, el hombre de las mil y una cabezas",
+      "director": "Alejandro Martín Arias",
+      "country": "Argentina, Francia",
+      "year": 2022,
+      "duration": 70,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/alfredo-arias-el-hombre-de-las-mil-y-una-cabezas/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/652",
+      "ciclo": ""
+    },
+    {
+      "cine": "Centro Cultural Borges",
+      "fecha": "2027-01-09",
+      "hora": "19:00",
+      "title_es": "Fantarias",
+      "title_en": "Fantarias",
+      "original_title": "Fantarias",
+      "director": "Romina Richi",
+      "country": "Argentina",
+      "year": 2022,
+      "duration": 63,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/fantarias/",
+      "ticket_url": "https://centroculturalborges.gob.ar/evento/653",
+      "ciclo": ""
+    },
+    {
       "cine": "Cine Gaumont",
       "fecha": "2027-01-09",
       "hora": "19:00",
@@ -20856,6 +21116,22 @@
       "letterboxd": "",
       "ticket_url": "https://cinehelios.adro.studio/pelicula/45/028ce59dd00c68fd084af97edcd313a9",
       "ciclo": "Cine INCAA"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-10",
+      "hora": "18:00",
+      "title_es": "Biografía de Jorge Luis Borges",
+      "title_en": "Life of Jorge Luis Borges",
+      "original_title": "Biografía de Jorge Luis Borges",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 323,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
+      "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Sala Lúcida",
@@ -21480,6 +21756,22 @@
       "letterboxd": "",
       "ticket_url": "",
       "ciclo": "Festival MADO"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-17",
+      "hora": "18:00",
+      "title_es": "Biografía de Jorge Luis Borges",
+      "title_en": "Life of Jorge Luis Borges",
+      "original_title": "Biografía de Jorge Luis Borges",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 323,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
+      "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Museo del Cine",
@@ -22746,6 +23038,22 @@
       "ciclo": ""
     },
     {
+      "cine": "MALBA",
+      "fecha": "2027-01-30",
+      "hora": "18:00",
+      "title_es": "El fantasma",
+      "title_en": "The Phantom",
+      "original_title": "El Fantasma",
+      "director": "Ignacio Masllorens y David Lamelas",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 96,
+      "genre": "",
+      "letterboxd": "https://letterboxd.com/film/the-phantom-2026-1/",
+      "ticket_url": "https://malba.org.ar/evento/el-fantasma/",
+      "ciclo": "Continúa"
+    },
+    {
       "cine": "Centro Cultural Borges",
       "fecha": "2027-01-30",
       "hora": "19:00",
@@ -22856,6 +23164,22 @@
       "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
       "ticket_url": "https://cinehelios.adro.studio/pelicula/45/7d2122ba70f9f809a14425001749d7c9",
       "ciclo": "Cine INCAA"
+    },
+    {
+      "cine": "MALBA",
+      "fecha": "2027-01-31",
+      "hora": "18:00",
+      "title_es": "Biografía de Jorge Luis Borges",
+      "title_en": "Life of Jorge Luis Borges",
+      "original_title": "Biografía de Jorge Luis Borges",
+      "director": "Mariano Llinás",
+      "country": "Argentina",
+      "year": 2026,
+      "duration": 323,
+      "genre": "Documental",
+      "letterboxd": "https://letterboxd.com/film/biografia-de-jorge-luis-borges/",
+      "ticket_url": "https://malba.org.ar/evento/biografia-de-jorge-luis-borges/",
+      "ciclo": "Continúa"
     },
     {
       "cine": "Sala Lúcida",
