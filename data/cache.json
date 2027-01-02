@@ -17285,13 +17285,15 @@
     "genre": "Thriller, Drama"
   },
   "el ser querido": {
-    "url": "https://letterboxd.com/film/the-beloved-2026/",
-    "title_en": "The Beloved",
+    "url": "",
+    "title_en": "El ser querido",
     "director": "Rodrigo Sorogoyen",
     "country": "Spain, France",
     "year": 2026,
-    "duration": 135,
-    "genre": "Drama"
+    "duration": 136,
+    "genre": "Drama",
+    "original_title": "El ser querido",
+    "sin_hints": "título"
   },
   "la constelación del perro": {
     "url": "https://letterboxd.com/film/the-dog-stars/",
@@ -38537,7 +38539,7 @@
     "year": null,
     "duration": null,
     "sin_ficha": "ninguna película se llama así",
-    "fecha": "2026-12-29",
+    "fecha": "2027-01-02",
     "con_duracion": false,
     "desempate": ""
   },
@@ -39177,15 +39179,17 @@
     "genre": "Drama, Thriller"
   },
   "sanguine": {
-    "url": "https://letterboxd.com/film/species-2026/",
+    "url": "https://letterboxd.com/film/sanguine-2026/",
     "title_en": "Species",
     "director": "Marion Le Corroller",
     "country": "France, Belgium",
     "year": 2026,
     "duration": 103,
     "genre": "Terror, Ciencia ficción",
+    "clase_titulo": "exacto",
     "title_es": "Species (Sanguine)",
-    "original_title": "Sanguine"
+    "original_title": "Sanguine",
+    "sin_hints": "título y duración"
   },
   "un hombre en un puente": {
     "url": "https://letterboxd.com/film/un-hombre-en-un-puente/",
@@ -44409,7 +44413,7 @@
   "hay unos tipos abajo|1985": {
     "url": "",
     "title_en": "Hay unos tipos abajo",
-    "director": "Emilio Alfaro, Rafael Filippelli",
+    "director": "Rafael Filippelli, Emilio Alfaro",
     "country": "Argentina",
     "year": 1985,
     "duration": 89,
@@ -44749,7 +44753,7 @@
     "duration": 127,
     "genre": "Drama, Romance",
     "title_es": "Cobarde",
-    "original_title": "Coward"
+    "original_title": "Les braves"
   },
   "club nipón-ninja scroll de yoshiaki kawajiri 1993": {
     "url": "",
